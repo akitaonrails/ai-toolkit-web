@@ -10,12 +10,12 @@ export const book = {
   repo: 'https://github.com/akitaonrails/ai-book-2026',
   issues: 'https://github.com/akitaonrails/ai-book-2026/issues',
   // The version as the owner names it on the page; the release it points to.
-  label: '1.1',
-  tag: 'v1.1.0',
-  released: '2026-11-18',
+  label: '1.1.1',
+  tag: 'v1.1.1',
+  released: '2026-12-07',
   editions: [
-    { id: 'en', file: 'Competent-Enough', pages: 517 },
-    { id: 'pt', file: 'Competente-o-Suficiente', pages: 531 },
+    { id: 'en', file: 'Competent-Enough', pages: 513 },
+    { id: 'pt', file: 'Competente-o-Suficiente', pages: 527 },
   ],
   // Amazon product pages, released 2026-10-17. English has hardcover and Kindle; Portuguese also has paperback.
   amazon: {
