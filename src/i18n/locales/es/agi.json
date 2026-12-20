@@ -94,7 +94,7 @@
       "points": [
         "La prueba forzada de Navier-Stokes de OpenAI usó unos 10.000 agentes durante 88 horas, alrededor de 15 millones de dólares en cómputo. Levent Alpöge, de Anthropic, y Claude produjeron una prueba de Riemann en Lean 4 de 17,4 millones de líneas llena de andamiaje muerto que los matemáticos aún deben desenredar.",
         "Ambos resultados son logros computacionales reales, conseguidos mediante fuerza bruta industrial sobre un verificador formal. Lean y los verificadores automáticos avisan de inmediato cuando un paso es válido, así que lanzar millones de dólares de cómputo al espacio de búsqueda termina cerrando un hueco.",
-        "El efecto práctico en la ingeniería diaria es casi nulo. El software aeroespacial y meteorológico ya simula fluidos con aproximaciones de CFD, y la teoría de números ya diseñó algoritmos asumiendo que la Hipótesis de Riemann se cumple. Probarla cambia cero líneas de RSA o Bitcoin.",
+        "El efecto práctico en la ingeniería diaria es casi nulo. El software aeroespacial ya simula fluidos con CFD, y la teoría de números ya diseñó algoritmos asumiendo la Hipótesis de Riemann. La fuerza bruta guiada necesita un verificador paso a paso que la criptografía niega: incluso el pánico por retículos en Lean en diciembre de 2026 dejó intactos RSA, AES y Bitcoin.",
         "En mi opinión, cerrar el tramo final de un problema trazado durante 167 años pertenece a otra categoría frente a Bernhard Riemann inventando la hipótesis en 1859. Terminar un camino pavimentado con miles de agentes impresiona; originar el marco es otra cosa."
       ],
       "sources": {
@@ -113,7 +113,7 @@
         "2025 abarató la misma inteligencia: mixture of experts, prompt caching, contexto más largo. 2026 la puso dentro de agentes que buscan, corren tests y corrigen lo que adivinaron mal.",
         "En noviembre de 2024, Reuters informó que el preentrenamiento rendía cada vez menos en los grandes laboratorios. Un mes después, Ilya Sutskever dijo que el preentrenamiento \"como lo conocemos va a terminar\", porque solo hay un internet.",
         "El AI Index de Stanford midió que la brecha entre el primer y el décimo modelo en Chatbot Arena se redujo del 11,9 % al 5,4 % en un año. En mi Benchmark v5, los 16 modelos comerciales Tier A construyeron la misma app Rails sin ningún empujón.",
-        "Bajo ese techo, los modelos locales siguen acercándose. Epoch AI sitúa los modelos de pesos abiertos unos cuatro meses detrás de la frontera en 2026, y en una sola RTX 5090 ya corrí Qwen3.8 Flash-Next (Basalt) e Inkling 2 Mini logrando 100/100 en mi canario exigente."
+        "Bajo ese techo, los modelos locales siguen acercándose. Epoch AI sitúa los modelos de pesos abiertos unos cuatro meses detrás de la frontera en 2026, y en una sola RTX 5090 Muse Glimmer 1.5 (30B, Apache 2.0) de Meta logró 100,0/100 en las 18 tareas multilingües de mi benchmark v3 sin descarga a RAM."
       ],
       "quote": "Un LLM solo es un loro caro. Un LLM con un agente es lo bastante competente para trabajar de verdad.",
       "quoteOriginal": "LLM sozinho é um papagaio caro. LLM com agente é competente o suficiente pra trabalhar de verdade.",
@@ -152,7 +152,7 @@
       "points": [
         "Jensen Huang declaró que \"la AGI llegó\" por un modelo entrenado con unos 100.000 de los chips que él vende. Es el vendedor de palas anunciando oro.",
         "El resultado de OpenAI en Navier-Stokes fue fuerza bruta: unos 10.000 agentes en paralelo durante 88 horas y millones de dólares. Es escala industrial.",
-        "La palabra sostiene cifras enormes: OpenAI valorada en 852.000 millones de dólares, Anthropic pidiendo su IPO a 965.000 millones, casi 700.000 millones de capex de las Big Tech en 2026. Y los acuerdos van en círculo: Nvidia financia los datacenters que compran chips de Nvidia.",
+        "La palabra sostiene cifras enormes: OpenAI valorada en 852.000 millones de dólares, Anthropic cerrando su salida al Nasdaq cerca de 1,5 billones, casi 700.000 millones de capex de Big Tech en 2026. Y los acuerdos giran en círculo: fabricantes de chips y nubes compran acciones de los laboratorios que compran sus chips.",
         "Cuando \"mira qué revolucionario\" deja de funcionar, el discurso pasa a \"mira qué peligroso\". El hype y el apocalipsis son el mismo discurso de venta."
       ],
       "quote": "Exige pruebas. Exige que arriesguen algo propio. Pregunta quién gana con tu miedo y con tu entusiasmo.",
@@ -160,7 +160,7 @@
         "huang": "Fox Business: Huang, \"la AGI llegó\"",
         "marcus": "Gary Marcus: \"por decreto corporativo\"",
         "openaiRound": "CNBC: OpenAI a 852.000 M$",
-        "anthropicIpo": "Fortune: Anthropic pide su IPO",
+        "anthropicIpo": "Anthropic: su salida al Nasdaq cierra cerca de 1,5 billones de dólares",
         "nvidiaDeal": "CNBC: Nvidia financia el datacenter de OpenAI",
         "capex": "CNBC: el capex en IA de las Big Tech en 2026"
       }
@@ -259,7 +259,7 @@
       "alt": "Filas de racks de datacenter etiquetadas Hoy a la izquierda, un solo chip pequeño etiquetado Necesario a la derecha y una flecha verde entre ellos etiquetada Menos cómputo y Menor precio.",
       "points": [
         "Los hyperscalers gastan más de 650.000 millones de dólares este año, y cerca de 7 de los 12 GW de datacenters planeados en EE. UU. para 2026 están retrasados o cancelados.",
-        "Modelos más baratos y locales ya igualan el resultado. En mi Benchmark v5, los 16 modelos Tier A aprobaron mientras el costo varió 95x (de 0,15 dólares en GPT-6 Luna a 14,19 dólares en Grok 4.7), y modelos abiertos como Qwen3.8 Flash-Next e Inkling 2 Mini ya alcanzan 100/100 en una RTX 5090.",
+        "Modelos más baratos y locales ya igualan el resultado. En mi Benchmark v5, los 16 modelos Tier A aprobaron con una diferencia de costo de 95x (0,15 a 14,19 dólares), Muse Glimmer 1.5 (30B) de Meta logró 100,0/100 en local en una RTX 5090, y delegar bucles acotados de Opus a una GPU local redujo el gasto de API un 37,9 %.",
         "Lo que hace falta ahora es optimización masiva: mucho menos cómputo por tarea y precios que bajen drásticamente. Eso cambiaría más que cualquier anuncio de AGI."
       ]
     }

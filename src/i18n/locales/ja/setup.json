@@ -57,15 +57,15 @@
   },
   "models": {
     "title": "お気に入りのモデル",
-    "lede": "主要なモデルはすべてベンチマークでテストしていますが、普段の選択は単純です。AnthropicかOpenAIのProプランを契約していれば、十分にまかなえます。",
+    "lede": "主要なモデルはすべてベンチマークで検証していますが、2026年末には上位のコーディング品質がプロバイダー間で収束しました。Google、Anthropic、OpenAIの有料プランならどれでも十分使えます。",
     "items": [
       {
         "title": "普段使い",
-        "text": "最新のOpusか最新のGPT Solを、effortはmediumで。私の作業の9割ほどはこれで足ります。"
+        "text": "少ないトークン消費と丁寧なテストでGemini 4 Neonが普段のターミナルの主役になり、重い監査にはClaude Opus 5.5、さらにGPT-6.2 SolやGPT-6.1 Terraを併用しています。"
       },
       {
-        "title": "控えのモデル",
-        "text": "Kimi K3とGLM 5.3を、それぞれのサブスクリプションプランで。ClaudeやGPTがクォータに達したらどちらかに切り替え、文脈はai-memoryが引き継ぎます。"
+        "title": "ローテーションとローカル",
+        "text": "クォータに達したときはそれぞれのプランのKimi K3.1 ProとGLM 5.3に加え、手元のRTX 5090のVRAMだけで動くMetaのApache 2.0モデルMuse Glimmer 1.5（30B）を使い、文脈はai-memoryが引き継ぎます。"
       }
     ],
     "benchmark": "これらの選択の裏にあるベンチマーク",

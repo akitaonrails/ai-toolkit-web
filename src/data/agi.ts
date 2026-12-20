@@ -40,7 +40,7 @@ export const agi = {
       { id: 'alphaevolve', href: 'https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/' },
       { id: 'navier', href: 'https://www.newscientist.com/article/2588063-openai-has-solved-the-navier-stokes-millennium-problem-using-15m-of-ai-effort/' },
     ] },
-    { id: 'proofs', figure: 'agi-proofs', posts: ['riemannProof', 'misleadingAds', 'llmLimits'], stats: [
+    { id: 'proofs', figure: 'agi-proofs', posts: ['darioControl', 'riemannProof', 'misleadingAds', 'llmLimits'], stats: [
       { key: 'agents', n: 10000 },
       { key: 'lines', n: 17.4e6, format: { notation: 'compact', maximumFractionDigits: 1 } },
     ], sources: [
@@ -49,7 +49,7 @@ export const agi = {
       { id: 'sutherland', href: 'https://math.mit.edu/~drew/grh/' },
       { id: 'clay', href: 'https://www.claymath.org/millennium-problems/' },
     ] },
-    { id: 'plateau', figure: 'agi-plateau', posts: ['competentEnough', 'benchmarkLatest', 'benchmarkHomeHw', 'inkling2Mini'], sources: [
+    { id: 'plateau', figure: 'agi-plateau', posts: ['retro2026', 'museGlimmer', 'competentEnough', 'benchmarkLatest'], sources: [
       { id: 'reuters', href: 'https://www.reuters.com/technology/artificial-intelligence/openai-rivals-seek-new-path-smarter-ai-current-methods-hit-limitations-2024-11-11/' },
       { id: 'sutskever', href: 'https://www.youtube.com/watch?v=WQQdd6qGxNs' },
       { id: 'aiIndex', href: 'https://hai.stanford.edu/ai-index/2025-ai-index-report/technical-performance' },
@@ -60,11 +60,11 @@ export const agi = {
       { id: 'alphazero', href: 'https://arxiv.org/abs/1712.01815' },
       { id: 'r1', href: 'https://arxiv.org/abs/2501.12948' },
     ] },
-    { id: 'marketing', figure: 'agi-money-loop', posts: ['jensenHuang', 'misleadingAds', 'fableSoap', 'businessModels'], sources: [
+    { id: 'marketing', figure: 'agi-money-loop', posts: ['darioControl', 'jensenHuang', 'misleadingAds', 'fableSoap'], sources: [
       { id: 'huang', href: 'https://www.foxbusiness.com/technology/nvidia-ceo-jensen-huang-declares-agi-has-arrived-after-openai-unveils-gpt-6-astra' },
       { id: 'marcus', href: 'https://garymarcus.substack.com/p/sad-to-see-jensen-huang-claim-that' },
       { id: 'openaiRound', href: 'https://www.cnbc.com/2026/03/31/openai-funding-round-ipo.html' },
-      { id: 'anthropicIpo', href: 'https://fortune.com/2026/06/01/anthropic-confidentially-files-ipo-965-billion-valuation/' },
+      { id: 'anthropicIpo', href: 'https://www.anthropic.com/news/ipo-close' },
       { id: 'nvidiaDeal', href: 'https://www.cnbc.com/2026/08/17/nvidia-financing-open-ai-data-center-ohio.html' },
       { id: 'capex', href: 'https://www.cnbc.com/2026/02/06/google-microsoft-meta-amazon-ai-cash.html' },
     ] },
@@ -80,7 +80,7 @@ export const agi = {
       { id: 'opm', href: 'https://www.nextgov.com/cybersecurity/2015/07/opm-215m-impacted-by-background-check-breach/207786/' },
       { id: 'saltTyphoon', href: 'https://www.cisa.gov/news-events/news/joint-statement-fbi-and-cisa-peoples-republic-china-prc-targeting-commercial-telecommunications' },
     ] },
-    { id: 'doom', network: true, posts: ['misleadingAds', 'akitaCaved', 'highestScore'], sources: [
+    { id: 'doom', network: true, posts: ['darioControl', 'misleadingAds', 'akitaCaved', 'highestScore'], sources: [
       { id: 'pirateWires', href: 'https://tech.yahoo.com/ai/meta-ai/articles/ex-anthropic-researcher-warned-ai-082244257.html' },
       { id: 'timeline', href: 'https://officechai.com/ai/questions-arise-over-anthropic-quitter-jacob-coxons-neutrality-and-ties-to-ai-safety-pr-groups-after-mega-viral-x-post/' },
       { id: 'sacks', href: 'https://www.benzinga.com/markets/tech/26/09/61753920/david-sacks-jacob-coxon-anthropic-ai-safety' },
@@ -97,6 +97,6 @@ export const agi = {
       { id: 'lighthill', href: 'http://www.chilton-computing.org.uk/inf/literature/reports/lighthill_report/p001.htm' },
     ] },
     { id: 'tool', figure: 'agi-tool', posts: ['shipMore', 'llmsFail', 'marathon'], sources: [], x: 'https://x.com/AkitaOnRails/status/2103930940179226812' },
-    { id: 'efficiency', figure: 'agi-efficiency', posts: ['benchmarkLatest', 'benchmarkHomeHw', 'inkling2Mini', 'fableSoap'], sources: [] },
+    { id: 'efficiency', figure: 'agi-efficiency', posts: ['museGlimmer', 'hybridQwen4', 'benchmarkLatest', 'fableSoap'], sources: [] },
   ] satisfies AgiSection[],
 };

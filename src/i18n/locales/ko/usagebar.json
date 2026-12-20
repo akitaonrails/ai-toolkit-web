@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "ai-usagebar: 상단 바에서 보는 AI 할당량",
-    "description": "ai-usagebar는 Claude, Codex, Copilot, Z.AI, OpenRouter 외 19개 AI 제공업체의 할당량, 잔액, 초기화 시간을 Linux, macOS, Windows에서 보여 줍니다."
+    "description": "ai-usagebar는 Claude, Codex, Copilot, Z.AI, OpenRouter 외 33개 AI 제공업체의 할당량, 잔액, 초기화 시간을 Linux, macOS, Windows에서 보여 줍니다."
   },
   "hero": {
     "title": "AI가 바닥나기 전에 얼마나 남았는지 확인",
-    "lede": "ai-usagebar는 요금제마다 사용량을 제공업체에서 읽어서, 이미 보고 있는 곳에 띄웁니다. 상단 바, 터미널 UI, 시스템 트레이. claudebar를 Rust로 옮기며 시작했고, 지금은 제공업체 24곳을 지원합니다.",
+    "lede": "ai-usagebar는 요금제마다 사용량을 제공업체에서 읽어서, 이미 보고 있는 곳에 띄웁니다. 상단 바, 터미널 UI, 시스템 트레이. claudebar를 Rust로 옮기며 시작했고, 지금은 제공업체 38곳을 지원합니다.",
     "primary": "설치",
     "shotAlt": "Omarchy 상단 바 아래로 열린 ai-usagebar 패널: Z.AI GLM Coding Pro의 세션, 주간, 월간 MCP 할당량이 1%이고 각각의 초기화 시간, 그리고 Claude, Codex, Z.AI, OpenRouter, Kimi 탭."
   },
@@ -71,7 +71,7 @@
     ]
   },
   "providers": {
-    "title": "제공업체 24곳",
+    "title": "제공업체 38곳",
     "lede": "명령줄과 TUI는 전부 지원합니다. 데스크톱 지원 범위는 연동마다 다르고, 표는 README에 있습니다."
   },
   "install": {

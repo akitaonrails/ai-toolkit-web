@@ -43,7 +43,7 @@
         "Los tribunales de EE. UU. resolvieron lo básico en 1992 (Sega v. Accolade) y en 2000 (Sony v. Connectix): desensamblar código para entender cómo funciona es uso legítimo (fair use).",
         "Las herramientas están maduras, y muchas son gratis. La NSA liberó Ghidra en 2019, el mismo año en que se publicó la decompilación de Super Mario 64.",
         "Los decompiladores con LLM escriben código más legible que los comerciales, con un 52 % menos de corrección funcional (DecompileBench, 2025). Los asistentes que se usan de verdad ponen nombres a las variables sobre lo que produjeron Ghidra o IDA.",
-        "REA, con cerca de 200.000 estrellas en GitHub, le da esas mismas herramientas a tu agente. Necesitas el binario, las herramientas instaladas y muchos tokens: su propia prueba con SQLite llevó 42 llamadas a herramientas y 300.000 tokens de entrada. Su documentación te pide no decir nunca que clona un programa."
+        "REA, con más de 500.000 estrellas en GitHub, le da esas mismas herramientas a tu agente. Necesitas el binario, las herramientas instaladas y muchos tokens: su propia prueba con SQLite llevó 42 llamadas a herramientas y 300.000 tokens de entrada. Su documentación te pide no decir nunca que clona un programa."
       ],
       "sources": {
         "phoenix": "Phoenix y la BIOS de PC en sala limpia",

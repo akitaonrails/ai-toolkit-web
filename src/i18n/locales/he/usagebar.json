@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "ai-usagebar: מכסת ה-AI בסרגל העליון",
-    "description": "ai-usagebar מציג מכסה, יתרה וזמני איפוס של Claude, Codex, Copilot, Z.AI, OpenRouter ועוד 19 ספקי AI, על Linux, macOS ו-Windows, ישר בסרגל העליון."
+    "description": "ai-usagebar מציג מכסה, יתרה וזמני איפוס של Claude, Codex, Copilot, Z.AI, OpenRouter ועוד 33 ספקי AI, על Linux, macOS ו-Windows, ישר בסרגל העליון."
   },
   "hero": {
     "title": "לדעת כמה AI נשאר לכם, לפני שהוא נגמר",
-    "lede": "ai-usagebar קורא מהספק את השימוש בכל מנוי ומציג אותו במקום שאתם כבר מסתכלים עליו: הסרגל העליון, ממשק טרמינל או מגש המערכת. הוא התחיל כפורט של claudebar ל-Rust, והיום הוא מכסה 24 ספקים.",
+    "lede": "ai-usagebar קורא מהספק את השימוש בכל מנוי ומציג אותו במקום שאתם כבר מסתכלים עליו: הסרגל העליון, ממשק טרמינל או מגש המערכת. הוא התחיל כפורט של claudebar ל-Rust, והיום הוא מכסה 38 ספקים.",
     "primary": "התקנה",
     "shotAlt": "הפאנל של ai-usagebar פתוח מתחת לסרגל העליון של Omarchy: Z.AI GLM Coding Pro עם מכסות של סשן, שבועיות וכלי MCP חודשיים על 1%, זמני האיפוס שלהן, ולשוניות ל-Claude, Codex, Z.AI, OpenRouter ו-Kimi."
   },
@@ -71,7 +71,7 @@
     ]
   },
   "providers": {
-    "title": "24 ספקים",
+    "title": "38 ספקים",
     "lede": "שורת הפקודה וממשק הטרמינל תומכים בכולם. הכיסוי בדסקטופ משתנה לפי האינטגרציה; הטבלה נמצאת ב-README."
   },
   "install": {

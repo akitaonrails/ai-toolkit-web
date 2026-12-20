@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "ai-usagebar: AI quota in your top bar",
-    "description": "ai-usagebar shows quota, balance and reset times for Claude, Codex, Copilot, Z.AI, OpenRouter and 19 more AI providers, on Linux, macOS and Windows."
+    "description": "ai-usagebar shows quota, balance and reset times for Claude, Codex, Copilot, Z.AI, OpenRouter and 33 more AI providers, on Linux, macOS and Windows."
   },
   "hero": {
     "title": "Know how much AI you have left, before it runs out",
-    "lede": "ai-usagebar reads each plan's usage from the provider and shows it where you already look: the top bar, a terminal UI or the system tray. It began as a Rust port of claudebar and now covers 24 providers.",
+    "lede": "ai-usagebar reads each plan's usage from the provider and shows it where you already look: the top bar, a terminal UI or the system tray. It began as a Rust port of claudebar and now covers 38 providers.",
     "primary": "Install",
     "shotAlt": "The ai-usagebar panel open under the Omarchy top bar: Z.AI GLM Coding Pro with session, weekly and monthly MCP quotas at 1%, their reset times, and tabs for Claude, Codex, Z.AI, OpenRouter and Kimi."
   },
@@ -71,7 +71,7 @@
     ]
   },
   "providers": {
-    "title": "24 providers",
+    "title": "38 providers",
     "lede": "The command line and the TUI support all of them. Desktop coverage varies by integration; the README has the table."
   },
   "install": {

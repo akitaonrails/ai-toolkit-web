@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "ai-usagebar：AIのクォータをトップバーに",
-    "description": "ai-usagebarは、Claude、Codex、Copilot、Z.AI、OpenRouterほか19のAIプロバイダーのクォータ、残高、リセット時刻をLinux、macOS、Windowsで表示します。"
+    "description": "ai-usagebarは、Claude、Codex、Copilot、Z.AI、OpenRouterほか33のAIプロバイダーのクォータ、残高、リセット時刻をLinux、macOS、Windowsで表示します。"
   },
   "hero": {
     "title": "AIがあとどれだけ使えるか、尽きる前に知る",
-    "lede": "ai-usagebarは各プランの使用量をプロバイダーから読み取り、いつも見ている場所に表示します。トップバー、ターミナルUI、システムトレイです。claudebarのRust移植として始まり、今は24のプロバイダーに対応しています。",
+    "lede": "ai-usagebarは各プランの使用量をプロバイダーから読み取り、いつも見ている場所に表示します。トップバー、ターミナルUI、システムトレイです。claudebarのRust移植として始まり、今は38のプロバイダーに対応しています。",
     "primary": "インストール",
     "shotAlt": "Omarchyのトップバーの下に開いたai-usagebarのパネル：Z.AI GLM Coding Proのセッション、週間、月間MCPのクォータがいずれも1%で、それぞれのリセット時刻と、Claude、Codex、Z.AI、OpenRouter、Kimiのタブ。"
   },
@@ -71,7 +71,7 @@
     ]
   },
   "providers": {
-    "title": "24のプロバイダー",
+    "title": "38のプロバイダー",
     "lede": "コマンドラインとTUIはすべてに対応しています。デスクトップでの対応は連携先によって違うので、READMEの表を見てください。"
   },
   "install": {

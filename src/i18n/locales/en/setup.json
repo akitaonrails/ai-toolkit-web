@@ -57,15 +57,15 @@
   },
   "models": {
     "title": "My favorite models",
-    "lede": "I test every major model in my benchmark, but day to day the choice is simple. If you pay for an Anthropic or OpenAI subscription on the Pro plan, you are well served.",
+    "lede": "I test every major model in my benchmark, and by late 2026 top coding quality converged across providers. Any paid Google, Anthropic or OpenAI plan serves you well.",
     "items": [
       {
         "title": "The daily driver",
-        "text": "The latest Opus or the latest GPT Sol, at medium effort. That covers about 90% of what I do."
+        "text": "Gemini 4 Neon took over my daily terminal for its lean token footprint and thorough tests, alongside Claude Opus 5.5 for heavy audits and GPT-6.2 Sol or GPT-6.1 Terra."
       },
       {
-        "title": "In the rotation",
-        "text": "Kimi K3 and GLM 5.3, on their own subscription plans. When Claude or GPT hits its quota, I switch to one of them, and ai-memory brings the context along."
+        "title": "In the rotation and local",
+        "text": "Kimi K3.1 Pro and GLM 5.3 on their own plans when a quota trips, plus Meta's Apache 2.0 Muse Glimmer 1.5 (30B) running 100% locally in VRAM on my RTX 5090, with ai-memory carrying the context."
       }
     ],
     "benchmark": "The benchmark behind these choices",

@@ -30,7 +30,7 @@ export const limits = {
       { id: 'rea', href: 'https://github.com/morluto/rea' },
       { id: 'reaCost', href: 'https://github.com/morluto/rea/tree/main/experiments/analysis-efficiency' },
     ] },
-    { id: 'retro', figure: 'limits-retro', posts: ['racingLaunchers', 'launcherSdk', 'adobeRe', 'driveclub'], sources: [
+    { id: 'retro', figure: 'limits-retro', posts: ['reaRecomp', 'reaQwen4', 'racingLaunchers', 'launcherSdk', 'adobeRe'], sources: [
       { id: 'zelda', href: 'https://github.com/Zelda64Recomp/Zelda64Recomp' },
       { id: 'shadps4', href: 'https://github.com/shadps4-emu/shadPS4' },
       { id: 'kotaku', href: 'https://kotaku.com/zelda-and-banjo-recompiled-devs-go-to-war-with-ai-vibe-coded-slopcomps-2000739936' },
@@ -46,7 +46,7 @@ export const limits = {
       { id: 'gimp', href: 'https://developer.gimp.org/core/roadmap/' },
       { id: 'pantone', href: 'https://petapixel.com/2022/10/28/you-have-to-pay-a-subscription-to-use-pantone-colors-in-photoshop-now' },
     ] },
-    { id: 'cost', figure: 'limits-bun', posts: ['adobeRe'], stats: [
+    { id: 'cost', figure: 'limits-bun', posts: ['frankMegaLessons', 'frankMegaRust', 'adobeRe'], stats: [
       { key: 'cost', n: 165000, format: { style: 'currency', currency: 'USD', notation: 'compact', maximumSignificantDigits: 3 } },
       { key: 'days', n: 11 },
       { key: 'agents', n: 64 },

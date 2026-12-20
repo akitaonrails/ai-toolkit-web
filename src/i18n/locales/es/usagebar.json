@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "ai-usagebar: cuota de IA en tu barra",
-    "description": "ai-usagebar muestra cuota, saldo y reinicios de Claude, Codex, Copilot, Z.AI, OpenRouter y otros 19 proveedores de IA, en Linux, macOS y Windows."
+    "description": "ai-usagebar muestra cuota, saldo y reinicios de Claude, Codex, Copilot, Z.AI, OpenRouter y otros 33 proveedores de IA, en Linux, macOS y Windows."
   },
   "hero": {
     "title": "Sabe cuánta IA te queda antes de que se acabe",
-    "lede": "ai-usagebar lee el uso de cada plan desde el proveedor y lo muestra donde ya miras: la barra superior, una interfaz de terminal o la bandeja del sistema. Empezó como un port a Rust de claudebar y hoy cubre 24 proveedores.",
+    "lede": "ai-usagebar lee el uso de cada plan desde el proveedor y lo muestra donde ya miras: la barra superior, una interfaz de terminal o la bandeja del sistema. Empezó como un port a Rust de claudebar y hoy cubre 38 proveedores.",
     "primary": "Instalar",
     "shotAlt": "El panel de ai-usagebar abierto bajo la barra superior de Omarchy: Z.AI GLM Coding Pro con cuotas de sesión, semanal y herramientas MCP mensuales al 1 %, sus horas de reinicio y pestañas para Claude, Codex, Z.AI, OpenRouter y Kimi."
   },
@@ -71,7 +71,7 @@
     ]
   },
   "providers": {
-    "title": "24 proveedores",
+    "title": "38 proveedores",
     "lede": "La línea de comandos y la TUI los soportan todos. La cobertura de escritorio varía según la integración; la tabla está en el README."
   },
   "install": {

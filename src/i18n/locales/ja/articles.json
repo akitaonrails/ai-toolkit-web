@@ -27,7 +27,7 @@
     },
     "inkling2Mini": {
       "title": "Qwen 3.8 27Bの新たな対抗馬：Inkling 2 Mini",
-      "summary": "Thinking Machines Labのループ型Inkling 2 MiniをRTX 5090とStrix HaloでQwen3.8 Flash-Nextと比較。高難度カナリア100/100、RAMオフロードゼロ、TTFT 2.1秒。"
+      "summary": "Thinking Machines Labのループ型Inkling 2 MiniをRTX 5090とStrix HaloでQwen3.8 Flash-Nextと比較。18課題で94.3、2.2倍高速、RAMオフロードゼロ。"
     },
     "benchmarkPart1": {
       "title": "新LLMベンチマークv4、パート1：進め方",
@@ -292,6 +292,54 @@
     "jevBenchmark": {
       "title": "Jev系のAI判定・分類モデルで最良なのはどれか？",
       "summary": "クラウドとオープンモデルで22,000件超の分類を検証。オープンウェイト2モデルが99.4%で首位タイ、Microsoft Decision-1は97.6%でJevに並びより安価でした。"
+    },
+    "reaRecomp": {
+      "title": "REAでレトロゲームをリコンプするには？",
+      "summary": "14本のランチャーを作り、LLM主導のリコンプ2件で挙動のズレを経験したあと、16のOSSプロジェクトを調査してREA・機械的リフター・ハードウェアオラクルの正しい構成を整理しました。"
+    },
+    "artexSecurity": {
+      "title": "ARTEXでWebアプリのセキュリティを検査する",
+      "summary": "自律エージェントによって秘匿による安全は終わりました。Rails、WordPress、Vaultwardenに対するARTEX検証、Opus 5.5の制限、ローカルLLMでのステージング監査。"
+    },
+    "macosOnLinux": {
+      "title": "WindowsとLinuxでmacOSアプリを動かす",
+      "summary": "WSMをWSMLへフォークし、Metal-over-Vulkan加速を使ってLinuxとHyprlandのネイティブWaylandウィンドウでmacOS Tahoeアプリを実行。実メモリ消費とXcodeの限界も計測。"
+    },
+    "qwen4Champion": {
+      "title": "オープンソースLLMベンチマーク：新王者Qwen 4 35B",
+      "summary": "RTX 5090とStrix HaloでQwen4-35B-A3Bを検証し、llama.cppをStrata・Basaltと比較。多言語18課題で99.9/100を出し、llama.cppが総合勝利。"
+    },
+    "darioControl": {
+      "title": "ダリオはいかにして支配のために世界を脅すか",
+      "summary": "LLMがS字曲線の天井に張り付き、Anthropicが1.5兆ドルのNasdaq上場を守るなか、Leanの力技証明が現代暗号の解読と無関係である理由と規制の堀の作り方。"
+    },
+    "reaQwen4": {
+      "title": "REAのリバースエンジニアリングにQwen 4 35Bを使ってみた",
+      "summary": "RTX 5090で48時間かけてベア・ナックルIIIをGodotへ移植。Qwen 4は捏造こそしなかったものの、Opusが優先度キューを作るまで目に見える進捗を出せませんでした。"
+    },
+    "frankMediaGen": {
+      "title": "Frank Media Generation：セルフホスト版ミニNano Bananaを作った",
+      "summary": "Strix Halo上のComfyUIでMiniMax H3 33Bを回すRust＋Topcoat製ラッパー。ウォーム時2K生成が32.5秒、API費用ゼロ。"
+    },
+    "frankMegaRust": {
+      "title": "Frank MegaをRailsからRust/Topcoatへ書き直した",
+      "summary": "FrankMegaをRails 8からRustとTopcoatへ午後のうちに互換コンテナとして移植。イメージ7分の1、起動11倍高速、待機メモリ24分の1。"
+    },
+    "hybridQwen4": {
+      "title": "Claude/GPTで統括しQwen 4 35Bへ委譲するのは割に合うか？",
+      "summary": "ai-memoryでClaude Opus 5.5を統括役に、RTX 5090上のQwen4-35B-A3Bを実装役にしたA/B実験。同等のコード品質でコスト37.9%減、キャッシュ読込46.4%減。"
+    },
+    "museGlimmer": {
+      "title": "Muse Glimmer 1.5：ローカルオープンウェイトの新王者",
+      "summary": "MetaのApache 2.0モデルMuse Glimmer 1.5 30BをRTX 5090上のBasaltで検証。18課題で100.0/100を30.7分で完走し、Qwen 4の2倍速・トークン61%減・RAMオフロードゼロ。"
+    },
+    "frankMegaLessons": {
+      "title": "Frank Mega、Ruby on RailsからRust/Topcoatへ：得られた教訓",
+      "summary": "盲目的な1対1移植でRustが2.6万行に膨らんだ理由、Railsの各機能を置き換える定番crate、12テーブルから7テーブルへの整理、移行時のエージェント指示法。"
+    },
+    "retro2026": {
+      "title": "2026年振り返り：明日がないかのようにAIを使い倒した1年",
+      "summary": "2026年の二言語記事165本とGitHubコントリビューション15,000件超の総まとめ。エージェントマラソン、S字曲線の天井、Gemini 4とMuse Glimmer 1.5、OSSツールと無料の本。"
     }
   },
   "related": {

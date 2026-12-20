@@ -65,7 +65,7 @@ const featured = withText([
   { id: 'newsletter', hue: 'mauve', href: '/newsletter/', image: poster('newsletter', 'newsletter-pipeline') },
 ] as const, raw<{ kicker: string; title: string; text: string; cta: string }[]>('carousel.items'));
 const slides = [{ id: 'slide-intro' }, ...featured.map((f) => ({ id: `slide-${f.id}` }))];
-const posts = pick('skills', 'shipMore', 'dayToDay', 'protect', 'aiMemory2', 'cleanCode');
+const posts = pick('retro2026', 'skills', 'shipMore', 'dayToDay', 'protect', 'aiMemory2');
 ---
 <Base description={t('meta.description')}>
   <section class="hero motif motif-sunburst" data-exit>

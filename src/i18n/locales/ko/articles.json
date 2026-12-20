@@ -27,7 +27,7 @@
     },
     "inkling2Mini": {
       "title": "Qwen 3.8 27B의 새 도전자: Inkling 2 Mini",
-      "summary": "Thinking Machines Lab의 루프 구조 Inkling 2 Mini를 RTX 5090과 Strix Halo에서 Qwen3.8 Flash-Next와 비교: 고난도 카나리아 100/100, RAM 오프로드 제로, 2.1초 TTFT."
+      "summary": "Thinking Machines Lab의 루프 구조 Inkling 2 Mini를 RTX 5090과 Strix Halo에서 Qwen3.8 Flash-Next와 비교: 18개 과제 94.3점, 2.2배 빠른 속도, RAM 오프로드 제로."
     },
     "benchmarkPart1": {
       "title": "새 LLM 벤치마크 v4, 1부: 과정",
@@ -292,6 +292,54 @@
     "jevBenchmark": {
       "title": "Jev 계열 AI 결정·분류 모델 중 무엇이 가장 좋을까?",
       "summary": "클라우드와 오픈 모델에서 22,000건 넘게 분류를 측정했습니다. 오픈 웨이트 2종이 99.4%로 공동 1위였고 Microsoft Decision-1은 97.6%로 Jev와 동점이면서 더 저렴했습니다."
+    },
+    "reaRecomp": {
+      "title": "REA로 레트로 게임을 리컴프하는 방법",
+      "summary": "런처 14개를 만들고 LLM 주도 리컴프 두 건에서 동작 왜곡을 겪은 뒤, 오픈 소스 프로젝트 16개를 분석해 REA·기계적 리프터·하드웨어 오라클의 정석 구조를 정리했습니다."
+    },
+    "artexSecurity": {
+      "title": "ARTEX로 웹 앱 보안 점검하기",
+      "summary": "자율 에이전트가 모호함에 기댄 보안을 끝냈습니다. Rails, WordPress, Vaultwarden 앱에 ARTEX를 실행해 Opus 5.5 가드레일을 확인하고 로컬 LLM으로 스테이징 배포를 감사하는 법."
+    },
+    "macosOnLinux": {
+      "title": "Windows와 Linux에서 macOS 앱 실행하기",
+      "summary": "WSM을 WSML로 포크해 Metal-over-Vulkan 가속으로 Linux와 Hyprland의 네이티브 Wayland 창에서 macOS Tahoe 앱을 띄우고 실제 RAM 오버헤드와 Xcode 한계를 측정했습니다."
+    },
+    "qwen4Champion": {
+      "title": "오픈 소스 LLM 벤치마크: 새 챔피언 Qwen 4 35B",
+      "summary": "RTX 5090과 Strix Halo에서 Qwen4-35B-A3B로 llama.cpp를 Strata·Basalt와 비교: 다국어 18개 과제 99.9/100 달성 및 llama.cpp의 종합 승리."
+    },
+    "darioControl": {
+      "title": "다리오는 통제권을 얻으려 어떻게 세상을 위협하는가",
+      "summary": "LLM이 S곡선 천장에 닿고 Anthropic이 나스닥 1.5조 달러 가치를 방어하는 상황에서, Lean 무차별 대입 증명이 현대 암호 해독과 무관한 이유와 규제 해자 전략."
+    },
+    "reaQwen4": {
+      "title": "REA 역공학 프로젝트에 Qwen 4 35B 투입해 보기",
+      "summary": "RTX 5090에서 48시간 동안 베어 너클 3를 Godot로 이식한 실험: Qwen 4는 지어내지 않았지만 Opus가 우선순위 큐를 짜 준 뒤에야 눈에 보이는 진전을 냈습니다."
+    },
+    "frankMediaGen": {
+      "title": "Frank Media Generation: 셀프 호스팅 미니 Nano Banana 만들기",
+      "summary": "Strix Halo에서 ComfyUI로 MiniMax H3 33B를 돌리는 Rust·Topcoat 래퍼: 웜 상태에서 2K 생성 32.5초, API 비용 제로."
+    },
+    "frankMegaRust": {
+      "title": "Frank Mega를 Rails에서 Rust/Topcoat로 다시 썼다",
+      "summary": "FrankMega를 하루 오후 만에 Rails 8에서 Rust와 Topcoat로 호환 컨테이너 교체: 이미지 크기 7분의 1, 부팅 11배 단축, 유휴 메모리 24분의 1."
+    },
+    "hybridQwen4": {
+      "title": "Claude/GPT로 오케스트레이션하고 Qwen 4 35B에 위임하기: 가치가 있을까?",
+      "summary": "ai-memory에서 Claude Opus 5.5를 오케스트레이터로, RTX 5090의 Qwen4-35B-A3B를 작업자로 묶은 통제 A/B 실험: 동등한 코드 품질, 비용 37.9% 절감, 캐시 읽기 46.4% 감소."
+    },
+    "museGlimmer": {
+      "title": "Muse Glimmer 1.5: 로컬 오픈 웨이트 모델의 새로운 왕",
+      "summary": "Meta의 Apache 2.0 Muse Glimmer 1.5 30B를 RTX 5090 Basalt에서 검증: 18개 과제 30.7분 만에 100.0/100, Qwen 4보다 2배 빠르고 토큰 61% 절감에 RAM 오프로드 제로."
+    },
+    "frankMegaLessons": {
+      "title": "Frank Mega, Ruby on Rails에서 Rust/Topcoat로: 배운 교훈",
+      "summary": "맹목적인 1:1 대칭 이식이 Rust 코드를 2만 6천 줄로 불린 이유, Rails 하위 시스템을 대체하는 커뮤니티 크레이트, 테이블 12개를 7개로 줄인 과정과 마이그레이션 프롬프트 요령."
+    },
+    "retro2026": {
+      "title": "나의 2026년 회고: 내일이 없는 것처럼 파고든 AI",
+      "summary": "2026년 이중 언어 글 165편과 GitHub 기여 15,000건 이상 총정리: 코딩 에이전트 마라톤, S곡선 정체기, Gemini 4와 Muse Glimmer 1.5, 오픈 소스 도구와 무료 책."
     }
   },
   "related": {

@@ -87,7 +87,7 @@
     "items": [
       {
         "tagline": "AI가 얼마나 남았는지 확인",
-        "text": "상단 바 위젯, 터미널 UI, 네이티브 트레이 앱으로 Claude, Codex, GitHub Copilot, Z.AI, OpenRouter 외 19개 제공업체의 할당량, 잔액, 초기화 시간을 보여 줍니다.",
+        "text": "상단 바 위젯, 터미널 UI, 네이티브 트레이 앱으로 Claude, Codex, GitHub Copilot, Z.AI, OpenRouter 외 33개 제공업체의 할당량, 잔액, 초기화 시간을 보여 줍니다.",
         "points": [
           "Omarchy Quattro, Waybar, GNOME, KDE Plasma 6, macOS, Windows",
           "할당량 사용 한도가 97%를 넘으면 데스크톱 알림",

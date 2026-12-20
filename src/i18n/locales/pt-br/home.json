@@ -87,7 +87,7 @@
     "items": [
       {
         "tagline": "Saiba quanto de IA ainda sobra",
-        "text": "Um widget pra barra superior, uma interface de terminal e apps nativos de bandeja que mostram cota, saldo e horário de reset de Claude, Codex, GitHub Copilot, Z.AI, OpenRouter e mais 19 provedores.",
+        "text": "Um widget pra barra superior, uma interface de terminal e apps nativos de bandeja que mostram cota, saldo e horário de reset de Claude, Codex, GitHub Copilot, Z.AI, OpenRouter e mais 33 provedores.",
         "points": [
           "Omarchy Quattro, Waybar, GNOME, KDE Plasma 6, macOS e Windows",
           "Um alerta no desktop quando uma janela de uso passa de 97%",

@@ -5,11 +5,11 @@ import type { RepoId } from './site';
 
 const distrobox = tally.projects.find((p) => p.name === 'distrobox-gaming');
 export const games = {
-  docs: 96,
+  docs: 207,
   commits: distrobox?.commits ?? 0,
   since: '2026-04-11', // first commit of distrobox-gaming
   menuGames: 52,
-  readOn: '2026-09-23',
+  readOn: '2026-12-20',
 };
 
 /** Fun to Drive, a small browser game vibe coded with AI agents (github.com/akitaonrails/playmate-fun-to-drive).

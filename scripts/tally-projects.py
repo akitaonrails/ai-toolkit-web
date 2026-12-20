@@ -35,6 +35,9 @@ EXCLUDE = {
     'frank_fbi': ['suspects'],          # sample emails under investigation
     'frank_yomik': ['fonts'],           # a vendored font repository
     'FrankGeary': ['help'],             # upstream Geary's translated help pages
+    'FrankMDFast': ['tests/fixtures'],  # sample fixture corpus
+    'ai-book-2026': ['inventory'],      # generated blog-post and link inventories
+    'frank-japanese': ['data', 'static/spoken-japanese.mjs', 'static/kanji-data.mjs'],  # vocabulary and kanji datasets
 }
 # The blog counts posts instead of lines: in 2026 most of its added lines are edits and translations of old posts.
 BLOG = 'akitaonrails-hugo'
@@ -44,7 +47,7 @@ NOISE = ['*package-lock.json', '*yarn.lock', '*pnpm-lock.yaml', '*Cargo.lock', '
          '*.snap', '*.ipynb', '*.lock', '*.po', '*.pot', '*.eml', '*.sgf', '*.ttf', '*.otf', '*.ufo/*', '*/fonts/*', 'fonts/*', '*.pdf', '*.png', '*.jpg', '*.webp', '*.gif', '*.mp3', '*.mp4',
          'node_modules/*', '*/node_modules/*', 'vendor/*', '*/vendor/*', 'dist/*', '*/dist/*', 'target/*', '*/target/*',
          'public/*', '*/public/*', '*/assets/gen/*', 'resources/_gen/*', '*.sum']
-PROSE = ['*.md', '*.markdown', '*.txt', '*.rst', '*.adoc']
+PROSE = ['*.md', '*.markdown', '*.qmd', '*.txt', '*.rst', '*.adoc']
 
 
 def sh(*args, cwd=None):

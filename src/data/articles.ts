@@ -86,6 +86,18 @@ export const articles = {
   trainedOwnModel: { path: '/en/2026/10/14/i-trained-my-own-ai-model-spoiler-its-just-for-study/', ptPath: '/2026/10/14/treinei-meu-proprio-modelo-de-ia-spoiler-e-so-pra-estudo/', date: '2026-10-14', hue: 'copper' },
   btrfsNotExt4: { path: '/en/2026/10/12/linux-users-always-choose-btrfs-not-ext4/', ptPath: '/2026/10/12/usuarios-linux-sempre-escolham-btrfs-nao-ext4/', date: '2026-10-12', hue: 'cerulean' },
   jevBenchmark: { path: '/en/2026/10/10/which-jev-like-ai-decision-classifier-model-is-best/', ptPath: '/2026/10/10/qual-modelo-de-decisao-classificador-de-ia-tipo-jev-e-melhor/', date: '2026-10-10', hue: 'mauve' },
+  reaRecomp: { path: '/en/2026/12/01/how-to-recomp-retro-games-with-rea/', ptPath: '/2026/12/01/como-fazer-recomp-de-jogos-com-rea/', date: '2026-12-01', hue: 'copper' },
+  artexSecurity: { path: '/en/2026/12/03/checking-your-web-apps-security-with-artex/', ptPath: '/2026/12/03/checando-seguranca-de-seus-web-apps-com-artex/', date: '2026-12-03', hue: 'copper' },
+  macosOnLinux: { path: '/en/2026/12/03/running-macos-apps-on-windows-and-linux/', ptPath: '/2026/12/03/rodando-apps-de-macos-em-windows-e-linux/', date: '2026-12-03', hue: 'cerulean' },
+  qwen4Champion: { path: '/en/2026/12/04/llm-open-source-benchmark-qwen-4-35b-the-new-champion/', ptPath: '/2026/12/04/llm-open-source-benchmark-qwen-4-35b-o-novo-campeao/', date: '2026-12-04', hue: 'mauve' },
+  darioControl: { path: '/en/2026/12/07/how-dario-threatens-the-world-to-get-his-control/', ptPath: '/2026/12/07/como-dario-ameaca-o-mundo-pra-conseguir-seu-controle/', date: '2026-12-07', hue: 'pennant' },
+  reaQwen4: { path: '/en/2026/12/07/trying-qwen-4-35b-on-a-reverse-engineering-project-with-rea/', ptPath: '/2026/12/07/tentando-usar-qwen-4-35bi-num-projeto-de-engenharia-reversa-com-rea/', date: '2026-12-07', hue: 'copper' },
+  frankMediaGen: { path: '/en/2026/12/09/frank-media-generation-i-built-a-self-hosted-mini-nano-banana/', ptPath: '/2026/12/09/frank-media-generation-fiz-um-mini-nano-banana-self-hosted/', date: '2026-12-09', hue: 'copper' },
+  frankMegaRust: { path: '/en/2026/12/10/i-rewrote-my-frank-mega-from-rails-to-rust-topcoat/', ptPath: '/2026/12/10/reescrevi-meu-frank-mega-de-rails-pra-rust-topcoat/', date: '2026-12-10', hue: 'amethyst' },
+  hybridQwen4: { path: '/en/2026/12/15/orchestrating-with-claude-gpt-and-delegating-to-qwen-4-35b-is-it-worth-it/', ptPath: '/2026/12/15/orchestrando-com-claude-gpt-e-delegando-pra-qwen-4-35bi-vale-a-pena/', date: '2026-12-15', hue: 'mauve' },
+  museGlimmer: { path: '/en/2026/12/19/muse-glimmer-1-5-the-new-king-of-local-open-weight-models/', ptPath: '/2026/12/19/muse-glimmer-1-5-o-novo-topo-dos-open-weight-locais/', date: '2026-12-19', hue: 'mauve' },
+  frankMegaLessons: { path: '/en/2026/12/20/frank-mega-from-ruby-on-rails-to-rust-topcoat-lessons-learned/', ptPath: '/2026/12/20/frank-mega-de-ruby-on-rails-a-rust-topcoat-licoes-aprendidas/', date: '2026-12-20', hue: 'amethyst' },
+  retro2026: { path: '/en/2026/12/20/my-2026-retrospective-ai-like-there-was-no-tomorrow/', ptPath: '/2026/12/20/minha-retrospectiva-2026-ia-como-se-nao-houvesse-amanha/', date: '2026-12-20', hue: 'amethyst' },
 } satisfies Record<string, Omit<Article, 'id'> & { ptPath: string }>;
 
 export type ArticleId = keyof typeof articles;
@@ -98,12 +110,12 @@ export const related = {
   usagebar: ['usagebarPost', 'memorySwitch', 'tuiPost', 'toolkitTips'],
   ghpending: ['ghpendingPost', 'githubBlock', 'bend2', 'skills'],
   tclock: ['dayToDay', 'bend2', 'tuiPost', 'skills'],
-  workflow: ['skills', 'shipMore', 'hotTake', 'openSourceAi', 'marathon'],
-  games: ['launcherSdk', 'racingLaunchers', 'cmr1Launcher', 'racingGames', 'emuDistrobox'],
-  omarchy: ['vibecodedSecurity', 'btrfsNotExt4', 'omarchyDualGpu', 'omarchyThinkpad', 'nwOmarchy'],
-  orchestration: ['hotTake', 'typesafe', 'toolkitTips'],
+  workflow: ['retro2026', 'hybridQwen4', 'artexSecurity', 'skills', 'shipMore', 'hotTake'],
+  games: ['reaRecomp', 'reaQwen4', 'launcherSdk', 'racingLaunchers', 'cmr1Launcher', 'racingGames'],
+  omarchy: ['macosOnLinux', 'vibecodedSecurity', 'btrfsNotExt4', 'omarchyDualGpu', 'omarchyThinkpad'],
+  orchestration: ['hybridQwen4', 'hotTake', 'typesafe', 'toolkitTips'],
   memory: ['aiMemory2', 'memorySwitch', 'memoryPost'],
-  jail: ['jailUpdate', 'protect'],
+  jail: ['artexSecurity', 'jailUpdate', 'protect'],
 } satisfies Record<string, ArticleId[]>;
 
 /** The LLM Benchmark v4 numbers, from the Part 1 and Part 2 posts and the latest update. */

@@ -27,7 +27,7 @@
     },
     "inkling2Mini": {
       "title": "A New Challenger to Qwen 3.8 27B: Inkling 2 Mini",
-      "summary": "Thinking Machines Lab's looped Inkling 2 Mini against Qwen3.8 Flash-Next on an RTX 5090 and Strix Halo: 100/100 on the hard canary, zero RAM offload and 2.1 s TTFT."
+      "summary": "Thinking Machines Lab's looped Inkling 2 Mini against Qwen3.8 Flash-Next on an RTX 5090 and Strix Halo: 94.3 across 18 adversarial tasks, 2.2x faster and zero RAM offload."
     },
     "benchmarkPart1": {
       "title": "New LLM Benchmark v4, Part 1: the process",
@@ -292,6 +292,54 @@
     "jevBenchmark": {
       "title": "Which Jev-like AI Decision/Classifier Model Is Best?",
       "summary": "Over 22,000 classifications across hosted and open decision models: two open-weight models tied at 99.4% while Microsoft Decision-1 matched Jev at 97.6% for less."
+    },
+    "reaRecomp": {
+      "title": "How to Recomp Retro Games with REA?",
+      "summary": "After building 14 launchers and watching two LLM-driven recomps drift, I studied 16 open-source recompilation projects to map out the right architecture with REA, mechanical lifters and hardware oracles."
+    },
+    "artexSecurity": {
+      "title": "Checking Your Web Apps' Security with ARTEX",
+      "summary": "Autonomous agents ended security by obscurity: testing ARTEX against Rails, WordPress and Vaultwarden apps, hitting Opus 5.5's guardrails and auditing deploys on staging with local LLMs."
+    },
+    "macosOnLinux": {
+      "title": "Running macOS Apps on Windows and Linux",
+      "summary": "Forking WSM into WSML to run macOS Tahoe apps in native rootless Wayland windows on Linux and Hyprland with Metal-over-Vulkan acceleration, plus real RAM overhead and Xcode limits."
+    },
+    "qwen4Champion": {
+      "title": "LLM Open Source Benchmark: Qwen 4 35B, the New Champion",
+      "summary": "Qwen4-35B-A3B tested on an RTX 5090 and Strix Halo comparing llama.cpp against Strata and Basalt: 99.9/100 across 18 multi-language tasks and an end-to-end win for llama.cpp."
+    },
+    "darioControl": {
+      "title": "How Dario Threatens the World to Get His Control",
+      "summary": "With LLMs flat on the S-curve and Anthropic defending a $1.5T Nasdaq IPO, why brute-forcing Lean proofs has zero correlation with breaking modern cryptography and how regulatory moats get pitched."
+    },
+    "reaQwen4": {
+      "title": "Trying to Use Qwen 4 35B on a Reverse Engineering Project with REA",
+      "summary": "Forty-eight hours porting Streets of Rage 3 to Godot on an RTX 5090: Qwen 4 hallucinated nothing, and only delivered visible progress after Opus built it a priority queue."
+    },
+    "frankMediaGen": {
+      "title": "Frank Media Generation: I Built a Self-Hosted Mini-Nano Banana",
+      "summary": "A Rust and Topcoat wrapper around ComfyUI running MiniMax H3 33B on Strix Halo like a self-hosted Nano Banana: 32.5 seconds warm at 2K with zero API cost."
+    },
+    "frankMegaRust": {
+      "title": "I Rewrote My Frank Mega, from Rails to Rust/Topcoat",
+      "summary": "Rewriting FrankMega from Rails 8 to Rust and Topcoat in one afternoon as a drop-in container swap: 7x smaller image, 11x faster boot and 24x less idle memory."
+    },
+    "hybridQwen4": {
+      "title": "Orchestrating with Claude/GPT and Delegating to Qwen 4 35B: Is It Worth It?",
+      "summary": "A controlled A/B experiment on ai-memory pairing Claude Opus 5.5 as orchestrator with local Qwen4-35B-A3B on an RTX 5090: matching code quality, 37.9% lower cost and 46.4% fewer cached reads."
+    },
+    "museGlimmer": {
+      "title": "Muse Glimmer 1.5: The New King of Local Open-Weight Models",
+      "summary": "Meta's Apache 2.0 Muse Glimmer 1.5 30B on Basalt on an RTX 5090: 100.0/100 across 18 tasks in 30.7 minutes, twice as fast as Qwen 4 with 61% fewer tokens and zero RAM offload."
+    },
+    "frankMegaLessons": {
+      "title": "Frank Mega, from Ruby on Rails to Rust/Topcoat: Lessons Learned",
+      "summary": "Why blind 1:1 parity bloated the Rust port to 26,000 lines, which community crates replace Rails subsystems, trimming 12 tables to 7 and how to prompt agents on migrations."
+    },
+    "retro2026": {
+      "title": "My 2026 Retrospective: AI Like There Was No Tomorrow",
+      "summary": "Roundup of 165 dual-language posts and over 15,000 GitHub contributions in 2026: the coding-agent marathon, the S-curve plateau, Gemini 4 and Muse Glimmer 1.5, open-source tools and my free book."
     }
   },
   "related": {

@@ -27,7 +27,7 @@
     },
     "inkling2Mini": {
       "title": "Un nuevo rival para Qwen 3.8 27B: Inkling 2 Mini",
-      "summary": "Inkling 2 Mini de Thinking Machines Lab frente a Qwen3.8 Flash-Next en RTX 5090 y Strix Halo: 100/100 en el canario exigente, cero descarga a RAM y 2,1 s de TTFT."
+      "summary": "Inkling 2 Mini de Thinking Machines Lab frente a Qwen3.8 Flash-Next en RTX 5090 y Strix Halo: 94,3 en las 18 tareas exigentes, 2,2x más rápido y cero descarga a RAM."
     },
     "benchmarkPart1": {
       "title": "Nuevo LLM Benchmark v4, parte 1: el proceso",
@@ -292,6 +292,54 @@
     "jevBenchmark": {
       "title": "¿Qué modelo clasificador o de decisión de IA tipo Jev es mejor?",
       "summary": "Más de 22.000 clasificaciones entre modelos alojados y abiertos: dos modelos de pesos abiertos empataron en 99,4 % mientras Microsoft Decision-1 igualó a Jev en 97,6 % por menos dinero."
+    },
+    "reaRecomp": {
+      "title": "¿Cómo recompilar juegos retro con REA?",
+      "summary": "Tras crear 14 lanzadores y ver desviarse dos intentos de recompilación con LLMs, estudié 16 proyectos abiertos para trazar la arquitectura adecuada con REA, lifters mecánicos y oráculos de hardware."
+    },
+    "artexSecurity": {
+      "title": "Comprobando la seguridad de tus apps web con ARTEX",
+      "summary": "Los agentes autónomos acabaron con la seguridad por oscuridad: probando ARTEX contra apps Rails, WordPress y Vaultwarden, topando con los límites de Opus 5.5 y auditando despliegues en staging con LLMs locales."
+    },
+    "macosOnLinux": {
+      "title": "Ejecutando apps de macOS en Windows y Linux",
+      "summary": "Fork de WSM en WSML para correr apps de macOS Tahoe en ventanas Wayland nativas sobre Linux y Hyprland con aceleración Metal sobre Vulkan, midiendo consumo real de RAM y límites de Xcode."
+    },
+    "qwen4Champion": {
+      "title": "LLM Open Source Benchmark: Qwen 4 35B, el nuevo campeón",
+      "summary": "Qwen4-35B-A3B probado en una RTX 5090 y Strix Halo comparando llama.cpp frente a Strata y Basalt: 99,9/100 en 18 tareas multilingües y victoria de punta a punta para llama.cpp."
+    },
+    "darioControl": {
+      "title": "Cómo Dario amenaza al mundo para conseguir su control",
+      "summary": "Con los LLMs planos en la curva S y Anthropic defendiendo un IPO de 1,5 billones en el Nasdaq, por qué probar teoremas en Lean a fuerza bruta no guarda relación con romper la criptografía moderna."
+    },
+    "reaQwen4": {
+      "title": "Probando Qwen 4 35B en un proyecto de ingeniería inversa con REA",
+      "summary": "Cuarenta y ocho horas portando Streets of Rage 3 a Godot en una RTX 5090: Qwen 4 no inventó nada y solo entregó avances visibles después de que Opus le armara una cola de prioridades."
+    },
+    "frankMediaGen": {
+      "title": "Frank Media Generation: construí un mini-Nano Banana autoalojado",
+      "summary": "Un envoltorio en Rust y Topcoat sobre ComfyUI ejecutando MiniMax H3 33B en Strix Halo como un Nano Banana propio: 32,5 segundos en caliente a 2K y cero costo de API."
+    },
+    "frankMegaRust": {
+      "title": "Reescribí mi Frank Mega, de Rails a Rust/Topcoat",
+      "summary": "Reescritura de FrankMega de Rails 8 a Rust y Topcoat en una tarde como reemplazo directo de contenedor: imagen 7x menor, arranque 11x más rápido y 24x menos memoria en reposo."
+    },
+    "hybridQwen4": {
+      "title": "Orquestando con Claude/GPT y delegando en Qwen 4 35B: ¿vale la pena?",
+      "summary": "Experimento A/B controlado en ai-memory combinando Claude Opus 5.5 como orquestador con Qwen4-35B-A3B local en una RTX 5090: misma calidad de código, 37,9 % menos de costo y 46,4 % menos lecturas en caché."
+    },
+    "museGlimmer": {
+      "title": "Muse Glimmer 1.5: el nuevo rey de los modelos locales de pesos abiertos",
+      "summary": "Muse Glimmer 1.5 30B (Apache 2.0) de Meta sobre Basalt en una RTX 5090: 100,0/100 en 18 tareas en 30,7 minutos, el doble de rápido que Qwen 4 con un 61 % menos de tokens y cero uso de RAM."
+    },
+    "frankMegaLessons": {
+      "title": "Frank Mega, de Ruby on Rails a Rust/Topcoat: lecciones aprendidas",
+      "summary": "Por qué la paridad 1:1 a ciegas infló el port en Rust a 26.000 líneas, qué crates reemplazan subsistemas de Rails, reduciendo de 12 tablas a 7 y cómo guiar a los agentes en migraciones."
+    },
+    "retro2026": {
+      "title": "Mi retrospectiva de 2026: IA como si no hubiera un mañana",
+      "summary": "Balance de 165 artículos bilingües y más de 15.000 contribuciones en GitHub en 2026: el maratón con agentes, la meseta de la curva S, Gemini 4 y Muse Glimmer 1.5, código abierto y mi libro gratuito."
     }
   },
   "related": {

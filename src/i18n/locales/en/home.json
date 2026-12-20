@@ -87,7 +87,7 @@
     "items": [
       {
         "tagline": "Know how much AI you have left",
-        "text": "A top-bar widget, a terminal UI and native tray apps that show quota, balance and reset time for Claude, Codex, GitHub Copilot, Z.AI, OpenRouter and 19 more providers.",
+        "text": "A top-bar widget, a terminal UI and native tray apps that show quota, balance and reset time for Claude, Codex, GitHub Copilot, Z.AI, OpenRouter and 33 more providers.",
         "points": [
           "Omarchy Quattro, Waybar, GNOME, KDE Plasma 6, macOS and Windows",
           "A desktop alert when a quota window crosses 97%",

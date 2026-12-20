@@ -1,8 +1,10 @@
-// Provider names as ai-usagebar itself prints them (VendorId::display_name in src/vendor.rs), checked at v1.22.0.
+// Provider names as ai-usagebar itself prints them (VendorId::display_name in src/vendor.rs), checked at v1.61.0.
 export const providers = [
-  'Claude', 'Anthropic API', 'Codex', 'GitHub Copilot', 'Z.AI', 'OpenRouter', 'DeepSeek', 'Kimi', 'Kilo', 'Novita',
-  'Moonshot', 'Grok', 'SuperGrok', 'Grok Bot', 'Antigravity', 'Cursor', 'MiniMax', 'Kiro', 'Nous Research',
-  'OpenCode Go', 'Command Code', 'Ollama Cloud', 'OrcaRouter', 'Model Studio',
+  'Claude', 'Anthropic API', 'Codex', 'GitHub Copilot', 'Z.AI', 'OpenRouter', 'Cline', 'DeepSeek', 'DeepInfra',
+  'Kimi', 'Kilo', 'Novita', 'Synthetic', 'Moonshot', 'Grok', 'SuperGrok', 'Grok Bot', 'Antigravity', 'Cursor',
+  'MiniMax', 'Kiro', 'Nous Research', 'OpenCode Go', 'Command Code', 'Ollama Cloud', 'OrcaRouter', 'Model Studio',
+  'Lyceum', 'Experiential Labs', 'MartLLM', 'Venice', 'OpenKodo', 'Fireworks', 'Devin', 'Muse Code', 'Droid',
+  'DeepRelay', 'Mistral',
 ];
 
 // Install commands per platform, from the README's Install section.

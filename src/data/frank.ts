@@ -12,14 +12,14 @@ export interface FrankProject { id: string; repo: RepoId; stack: string; posts: 
 export const frank = {
   github: 'https://github.com/akitaonrails?tab=repositories&q=frank',
   // Public repositories whose name starts with "frank", counted with `gh repo list akitaonrails`.
-  count: 14,
-  countDate: '2026-09-24',
+  count: 20,
+  countDate: '2026-12-20',
   projects: [
     { id: 'frankmd', repo: 'frankmd', stack: 'Rails 8 · Docker', posts: ['frankmdPost'] },
     { id: 'sherlock', repo: 'sherlock', stack: 'Rust · Tauri · Ollama', posts: ['sherlockPost', 'neverDone'] },
     { id: 'yomik', repo: 'yomik', stack: 'Python · Ollama · Flutter · Chromium', posts: ['mangaSolution', 'yomikFail'] },
     { id: 'mangaplus', repo: 'mangaplus', stack: 'Rust · Tauri · SvelteKit', posts: ['mangaSolution'] },
-    { id: 'mega', repo: 'mega', stack: 'Rails 8.1 · SQLite', posts: ['megaPost'] },
+    { id: 'mega', repo: 'mega', stack: 'Rust · Topcoat · SQLite', posts: ['frankMegaLessons', 'frankMegaRust', 'megaPost'] },
     { id: 'scanlation', repo: 'scanlation', stack: 'Tauri · Linux, macOS, Windows', posts: ['dayToDay'] },
   ] satisfies FrankProject[],
   // Smaller ones, shown as compact cards.

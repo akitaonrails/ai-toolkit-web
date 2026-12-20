@@ -87,7 +87,7 @@
     "items": [
       {
         "tagline": "AIがあとどれだけ使えるかを知る",
-        "text": "トップバーのウィジェット、ターミナルUI、ネイティブのトレイアプリで、Claude、Codex、GitHub Copilot、Z.AI、OpenRouterほか19のプロバイダーのクォータ、残高、リセット時刻を表示します。",
+        "text": "トップバーのウィジェット、ターミナルUI、ネイティブのトレイアプリで、Claude、Codex、GitHub Copilot、Z.AI、OpenRouterほか33のプロバイダーのクォータ、残高、リセット時刻を表示します。",
         "points": [
           "Omarchy Quattro、Waybar、GNOME、KDE Plasma 6、macOS、Windowsに対応",
           "クォータの利用枠が97%を超えるとデスクトップに通知",

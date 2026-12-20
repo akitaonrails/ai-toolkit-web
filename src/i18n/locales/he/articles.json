@@ -27,7 +27,7 @@
     },
     "inkling2Mini": {
       "title": "מתחרה חדש ל-Qwen 3.8 27B: Inkling 2 Mini",
-      "summary": "Inkling 2 Mini של Thinking Machines Lab מול Qwen3.8 Flash-Next על RTX 5090 ו-Strix Halo: ציון 100/100 במבחן הקשה, אפס העברה ל-RAM ו-2.1 שניות TTFT."
+      "summary": "Inkling 2 Mini של Thinking Machines Lab מול Qwen3.8 Flash-Next על RTX 5090 ו-Strix Halo: ציון 94.3 ב-18 משימות מאתגרות, מהיר פי 2.2 ואפס פריקה ל-RAM."
     },
     "benchmarkPart1": {
       "title": "בנצ׳מרק ה-LLM החדש v4, חלק 1: התהליך",
@@ -292,6 +292,54 @@
     "jevBenchmark": {
       "title": "איזה מודל החלטה וסיווג AI בסגנון Jev הוא הטוב ביותר?",
       "summary": "יותר מ-22,000 סיווגים במודלים בענן ובמודלים פתוחים: שני מודלים פתוחים הגיעו לתיקו של 99.4%, בעוד Microsoft Decision-1 השווה ל-Jev ב-97.6% במחיר נמוך יותר."
+    },
+    "reaRecomp": {
+      "title": "איך לעשות recomp למשחקי רטרו עם REA?",
+      "summary": "אחרי בניית 14 משגרים ושני ניסיונות recomp מבוססי LLM שסטו מהמקור, למדתי 16 פרויקטי קוד פתוח כדי למפות את הארכיטקטורה הנכונה עם REA, מתרגמים מכניים ואורקלים של חומרה."
+    },
+    "artexSecurity": {
+      "title": "בדיקת אבטחת אפליקציות ה-Web שלכם עם ARTEX",
+      "summary": "סוכנים אוטונומיים חיסלו את האבטחה דרך ערפול: בדיקת ARTEX מול אפליקציות Rails, WordPress ו-Vaultwarden, מגבלות Opus 5.5 וביקורת אוטומטית ב-staging עם מודלים מקומיים."
+    },
+    "macosOnLinux": {
+      "title": "הרצת אפליקציות macOS על Windows ו-Linux",
+      "summary": "פיצול WSM ל-WSML כדי להריץ אפליקציות macOS Tahoe בחלונות Wayland טבעיים בלינוקס ו-Hyprland עם האצת Metal מעל Vulkan, כולל מדידת זיכרון אמיתית ומגבלות Xcode."
+    },
+    "qwen4Champion": {
+      "title": "בנצ׳מרק קוד פתוח: Qwen 4 35B, האלוף החדש",
+      "summary": "בדיקת Qwen4-35B-A3B על RTX 5090 ו-Strix Halo בהשוואה בין llama.cpp ל-Strata ו-Basalt: ציון 99.9/100 ב-18 משימות רב-לשוניות וניצחון מקצה לקצה ל-llama.cpp."
+    },
+    "darioControl": {
+      "title": "איך דריו מאיים על העולם כדי להשיג שליטה",
+      "summary": "כשמודלי ה-LLM שטוחים בקצה עקומת ה-S ו-Anthropic מגינה על שווי של 1.5 טריליון דולר בנאסד״ק, למה להוכחות Lean בכוח גס אין שום קשר לשבירת הצפנה מודרנית."
+    },
+    "reaQwen4": {
+      "title": "ניסיון להשתמש ב-Qwen 4 35B בפרויקט הנדסה לאחור עם REA",
+      "summary": "ארבעים ושמונה שעות של הסבת Streets of Rage 3 ל-Godot על RTX 5090: Qwen 4 לא המציא דבר, אך התקדם באופן נראה לעין רק אחרי ש-Opus בנה עבורו תור עדיפויות."
+    },
+    "frankMediaGen": {
+      "title": "Frank Media Generation: בניתי מיני-Nano Banana באירוח עצמי",
+      "summary": "מעטפת ב-Rust ו-Topcoat מעל ComfyUI שמריצה את MiniMax H3 33B על Strix Halo כמו Nano Banana מקומי: 32.5 שניות ב-2K ובאפס עלות API."
+    },
+    "frankMegaRust": {
+      "title": "שכתבתי את Frank Mega מ-Rails ל-Rust/Topcoat",
+      "summary": "שכתוב FrankMega מ-Rails 8 ל-Rust ו-Topcoat באחר צהריים אחד כהחלפת קונטיינר תואמת: תמונה קטנה פי 7, עלייה מהירה פי 11 ופי 24 פחות זיכרון במנוחה."
+    },
+    "hybridQwen4": {
+      "title": "תזמור עם Claude/GPT והאצלה ל-Qwen 4 35B: האם זה משתלם?",
+      "summary": "ניסוי A/B מבוקר ב-ai-memory שמשלב את Claude Opus 5.5 כמתזמר עם Qwen4-35B-A3B מקומי על RTX 5090: איכות קוד זהה, חיסכון של 37.9% בעלות ו-46.4% פחות קריאות מטמון."
+    },
+    "museGlimmer": {
+      "title": "Muse Glimmer 1.5: המלך החדש של המודלים הפתוחים המקומיים",
+      "summary": "Muse Glimmer 1.5 30B של Meta ברישיון Apache 2.0 על Basalt ב-RTX 5090: ציון 100.0/100 ב-18 משימות תוך 30.7 דקות, מהיר פי שניים מ-Qwen 4 עם 61% פחות טוקנים ואפס שימוש ב-RAM."
+    },
+    "frankMegaLessons": {
+      "title": "Frank Mega, מ-Ruby on Rails ל-Rust/Topcoat: לקחים",
+      "summary": "למה תאימות 1:1 עיוורת ניפחה את גרסת ה-Rust ל-26 אלף שורות, אילו חבילות קהילתיות מחליפות רכיבי Rails, צמצום 12 טבלאות ל-7 ואיך להנחות סוכנים בהגירות."
+    },
+    "retro2026": {
+      "title": "סיכום 2026 שלי: AI כאילו אין מחר",
+      "summary": "סיכום של 165 פוסטים דו-לשוניים ויותר מ-15,000 תרומות ב-GitHub ב-2026: מרתון הסוכנים, הפלאטו של עקומת ה-S, Gemini 4 ו-Muse Glimmer 1.5, כלי קוד פתוח והספר החינמי שלי."
     }
   },
   "related": {

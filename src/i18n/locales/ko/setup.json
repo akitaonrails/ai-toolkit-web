@@ -57,15 +57,15 @@
   },
   "models": {
     "title": "제가 좋아하는 모델",
-    "lede": "주요 모델은 전부 벤치마크로 테스트하지만, 평소 선택은 간단합니다. Anthropic이나 OpenAI의 Pro 요금제를 쓰고 있다면 충분합니다.",
+    "lede": "주요 모델을 모두 벤치마크로 검증해 보니 2026년 말에는 최상위 코딩 품질이 제공업체 전반에서 수렴했습니다. Google, Anthropic, OpenAI 유료 요금제라면 어느 쪽이든 충분합니다.",
     "items": [
       {
         "title": "매일 쓰는 모델",
-        "text": "최신 Opus나 최신 GPT Sol을 medium effort로 씁니다. 제 작업의 90% 정도는 이걸로 됩니다."
+        "text": "토큰 소모가 적고 테스트를 꼼꼼히 작성하는 Gemini 4 Neon이 일상 터미널의 주력이 됐고, 무거운 감사에는 Claude Opus 5.5, 여기에 GPT-6.2 Sol이나 GPT-6.1 Terra를 함께 씁니다."
       },
       {
-        "title": "교대로 쓰는 모델",
-        "text": "Kimi K3와 GLM 5.3, 각자의 구독 요금제로 씁니다. Claude나 GPT가 할당량에 걸리면 이쪽으로 바꾸고, 맥락은 ai-memory가 가져옵니다."
+        "title": "교대 모델과 로컬",
+        "text": "할당량에 걸리면 각자 구독 중인 Kimi K3.1 Pro와 GLM 5.3으로 넘어가고, RTX 5090 VRAM 안에서 100% 로컬로 도는 Meta의 Apache 2.0 Muse Glimmer 1.5(30B)도 함께 쓰며 맥락은 ai-memory가 이어 줍니다."
       }
     ],
     "benchmark": "이 선택 뒤에 있는 벤치마크",
