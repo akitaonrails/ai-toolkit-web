@@ -18,21 +18,36 @@ interface Props {
   description?: string;
   /** Extra schema.org objects for this page (FAQPage, ...). */
   schema?: Record<string, unknown>[];
+  /** Override schema.org WebPage subtype (e.g. CollectionPage). */
+  pageType?: string;
   noindex?: boolean;
 }
 const { t, locale, dir, htmlLang, href } = useI18n(Astro);
-const { title, description = t('site.description'), schema = [], noindex = false } = Astro.props;
+const { title, description = t('site.description'), schema = [], pageType = 'WebPage', noindex = false } = Astro.props;
 const tagline = t('site.tagline');
 const fullTitle = title ? `${title} | ${site.name}` : t('site.homeTitle');
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const home = new URL(href('/'), Astro.site).href;
+const ogImageUrl = new URL(ogImage.src, Astro.site).href;
+const ogAlt = t('site.ogAlt');
 
 // The same page in every language, for <link rel="alternate" hreflang> and the language switcher.
 const barePath = stripLocale(Astro.url.pathname);
 const alternates = localeCodes.map((l) => ({ hreflang: locales[l].htmlLang, url: new URL(localizePath(l, barePath), Astro.site).href }));
 // Hebrew, Japanese and Korean need their own fonts; only those pages download them.
 const localeFonts = { he: fontsHe, ja: fontsJa, ko: fontsKo }[locale as string];
-const structuredData = siteGraph({ home, canonical: canonical.href, htmlLang, tagline, description, fullTitle, extra: schema });
+const structuredData = noindex ? null : siteGraph({
+  home,
+  canonical: canonical.href,
+  htmlLang,
+  tagline,
+  description,
+  fullTitle,
+  pageTitle: title,
+  pageType,
+  ogImage: ogImageUrl,
+  extra: schema,
+});
 
 // First-visit language detection, from navigator.languages (there is no edge redirect; see astro.config.mjs).
 // Only English pages run it. An `nf_lang` cookie, set by the language switcher, means the visitor already chose.
@@ -47,11 +62,11 @@ const detect = locale === defaultLocale && !noindex && localeCodes.length > 1
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {!noindex && <link rel="canonical" href={canonical} />}
     {!noindex && alternates.length > 1 && alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.url} />)}
     {!noindex && alternates.length > 1 && <link rel="alternate" hreflang="x-default" href={new URL(barePath, Astro.site).href} />}
     {localeFonts && <link rel="stylesheet" href={localeFonts} />}
-    <meta name="robots" content={noindex ? 'noindex' : 'index, follow, max-image-preview:large'} />
+    <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -63,17 +78,26 @@ const detect = locale === defaultLocale && !noindex && localeCodes.length > 1
     {localeCodes.filter((l) => l !== locale).map((l) => <meta property="og:locale:alternate" content={locales[l].og} />)}
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={new URL(ogImage.src, Astro.site)} />
+    {!noindex && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={t('site.ogAlt')} />
+    <meta property="og:image:alt" content={ogAlt} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@AkitaOnRails" />
+    <meta name="twitter:creator" content="@AkitaOnRails" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta name="twitter:image:alt" content={ogAlt} />
     <meta name="author" content={site.author} />
-    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+    {structuredData && <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />}
     {detect && (
       <script is:inline define:vars={{ detect, defaultLocale }}>
-        if (!/(?:^|; )nf_lang=/.test(document.cookie)) {
+        if (
+          !/bot|crawler|spider|slurp|headless|lighthouse|preview|google-inspectiontool|bingpreview|duckduckbot|yandex|baiduspider|facebookexternalhit|twitterbot|linkedinbot|whatsapp|telegrambot|slackbot|discordbot/i.test(navigator.userAgent || '') &&
+          !/(?:^|; )nf_lang=/.test(document.cookie)
+        ) {
           for (const lang of navigator.languages || [navigator.language]) {
             const hit = detect[String(lang).toLowerCase().split('-')[0]];
             if (!hit) continue;

@@ -28,12 +28,24 @@ const languageRedirects = () => ({
   },
 });
 
+const buildDate = new Date().toISOString();
+
 export default defineConfig({
   site: siteUrl,
   trailingSlash: 'always',
   i18n: { defaultLocale, locales: Object.keys(languages), routing: { prefixDefaultLocale: false } },
   integrations: [
-    sitemap({ i18n: { defaultLocale, locales: htmlLang }, filter: (page) => !page.includes('/404') && !page.includes('/deck/') }),
+    sitemap({
+      i18n: { defaultLocale, locales: htmlLang },
+      filter: (page) => !page.includes('/404') && !page.includes('/deck/'),
+      serialize: (item) => {
+        const defaultLink = item.links?.find((l) => l.lang === htmlLang[defaultLocale]);
+        const links = defaultLink && !item.links.some((l) => l.lang === 'x-default')
+          ? [...item.links, { lang: 'x-default', url: defaultLink.url }]
+          : item.links;
+        return { ...item, lastmod: buildDate, ...(links ? { links } : {}) };
+      },
+    }),
     languageRedirects(),
   ],
   vite: { plugins: [tailwindcss()] },

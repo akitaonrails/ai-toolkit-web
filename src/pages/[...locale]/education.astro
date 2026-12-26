@@ -10,6 +10,7 @@ import NextPages from '@/components/NextPages.astro';
 import CtaBand from '@/components/CtaBand.astro';
 import { repoUrl } from '@/data/site';
 import { languageSites, workshop, educationStats, localizedUrl } from '@/data/education';
+import { appList } from '@/lib/schema';
 import { localePaths, useI18n, withText } from '@/i18n';
 import japaneseShot from '@/assets/img/shots/education/japanese-story-reader.jpg';
 import koreanShot from '@/assets/img/shots/education/korean-story-reader.jpg';
@@ -31,8 +32,28 @@ const next = withText(
   [{ hue: 'cerulean', href: '/retro/' }, { hue: 'jade', href: '/students/' }, { hue: 'copper', href: '/games/' }] as const,
   raw<Text[]>('next'),
 );
+const schema = [
+  appList([
+    ...languageSites.map((s) => ({
+      name: t(`languages.items.${s.id}.name`),
+      description: t(`languages.items.${s.id}.summary`),
+      url: localizedUrl(s, locale),
+      repo: repoUrl(s.repo),
+      category: 'EducationalApplication',
+      os: 'Web',
+    })),
+    {
+      name: t('workshop.title'),
+      description: t('workshop.lede'),
+      url: workshopUrl,
+      repo: repoUrl(workshop.repo),
+      category: 'EducationalApplication',
+      os: 'Web',
+    },
+  ]),
+];
 ---
-<Base title={t('meta.title')} description={t('meta.description')}>
+<Base title={t('meta.title')} description={t('meta.description')} pageType="CollectionPage" schema={schema}>
   <PageHero pavilion="education" hue="patina" kicker={t('kicker.education')} title={t('hero.title')} lede={t('hero.lede')}>
     <a href="#languages" class="btn btn-primary">{t('hero.primary')}</a>
     <a href="#workshop" class="btn btn-ghost">{t('hero.secondary')}</a>

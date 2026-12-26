@@ -11,6 +11,7 @@ import NextPages from '@/components/NextPages.astro';
 import CtaBand from '@/components/CtaBand.astro';
 import { repoUrl } from '@/data/site';
 import { retroProjects, retroStats } from '@/data/retro';
+import { appList } from '@/lib/schema';
 import { localePaths, useI18n, withText } from '@/i18n';
 import eightBitTimeline from '@/assets/img/shots/retro/infinite-8bit-timeline.jpg';
 import eightBitLibrary from '@/assets/img/shots/retro/infinite-8bit-library.jpg';
@@ -29,8 +30,45 @@ const next = withText(
   [{ hue: 'copper', href: '/games/' }, { hue: 'patina', href: '/education/' }, { hue: 'amethyst', href: '/workflow/' }] as const,
   raw<Text[]>('next'),
 );
+const schema = [
+  appList([
+    {
+      name: t('eightbit.title'),
+      description: t('eightbit.lede', { machines: number(retroStats.eightBitMachines), titles: number(retroStats.eightBitTitles) }),
+      url: retroProjects.infinite8bit.url,
+      repo: repoUrl(retroProjects.infinite8bit.repo),
+      category: 'UtilitiesApplication',
+      os: 'Web',
+    },
+    {
+      name: t('pc.title'),
+      description: t('pc.lede', { exhibits: number(retroStats.pcExhibits), disks: number(retroStats.pcDisks) }),
+      url: retroProjects.infinitePc.url,
+      repo: repoUrl(retroProjects.infinitePc.repo),
+      category: 'UtilitiesApplication',
+      os: 'Web',
+    },
+    {
+      name: t('mac.title'),
+      description: t('mac.lede', { extras: number(retroStats.macExtras) }),
+      url: repoUrl(retroProjects.infiniteMac.repo),
+      repo: repoUrl(retroProjects.infiniteMac.repo),
+      category: 'UtilitiesApplication',
+      os: 'Web, Docker',
+    },
+    {
+      name: t('box86.title'),
+      description: t('box86.lede', { presets: number(retroStats.boxPresets), recipes: number(retroStats.boxRecipes) }),
+      url: retroProjects.box86Enhanced.releases,
+      repo: repoUrl(retroProjects.box86Enhanced.repo),
+      category: 'UtilitiesApplication',
+      os: 'Linux, Windows',
+      type: 'SoftwareApplication',
+    },
+  ]),
+];
 ---
-<Base title={t('meta.title')} description={t('meta.description')}>
+<Base title={t('meta.title')} description={t('meta.description')} pageType="CollectionPage" schema={schema}>
   <PageHero pavilion="retro" hue="cerulean" kicker={t('kicker.retro')} title={t('hero.title')} lede={t('hero.lede')}>
     <a href={retroProjects.infinite8bit.url} class="btn btn-primary">{t('hero.primary')}</a>
     <a href={retroProjects.infinitePc.url} class="btn btn-ghost">{t('hero.secondary')}</a>

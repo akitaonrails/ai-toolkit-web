@@ -16,6 +16,18 @@
   for = "/book/read/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+    X-Robots-Tag = "noindex, nofollow"
+
+# Print-only HTML slide decks compiled into public/pdf/*.pdf.
+[[headers]]
+  for = "/deck/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/*/deck/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
 
 [[headers]]
   for = "/media/*"

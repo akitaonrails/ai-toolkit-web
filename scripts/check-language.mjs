@@ -1,8 +1,9 @@
-// Language switch regression check (PR #9). Run after `npm run build`.
+// Language switch regression check (PR #9) + bot redirect protection. Run after `npm run build`.
 // 1. dist/_redirects carries no Netlify `Language=` rules: Netlify cached those 302s without varying on the
 //    `nf_lang` cookie, so a visitor who picked English was sent back to their browser's language.
-// 2. In a Portuguese browser, the first visit to an English page goes to /pt-br/ (the inline detector in Base.astro).
-// 3. Picking English in the switcher sticks across a reload and on another page.
+// 2. A search crawler (Googlebot) with a non-English locale stays on `/` and is never redirected.
+// 3. In a Portuguese human browser, the first visit to an English page goes to /pt-br/ (the inline detector in Base.astro).
+// 4. Picking English in the switcher sticks across a reload and on another page.
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
@@ -29,9 +30,20 @@ const server = createServer(async (request, response) => {
 await new Promise((ready) => server.listen(0, '127.0.0.1', ready));
 const origin = `http://127.0.0.1:${server.address().port}`;
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM ?? '/usr/bin/chromium' });
+const humanUA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const botUA = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)';
 
 try {
-  const context = await browser.newContext({ locale: 'pt-BR' });
+  // Bots must never be bounced off canonical English URLs.
+  const botContext = await browser.newContext({ locale: 'pt-BR', userAgent: botUA });
+  const botPage = await botContext.newPage();
+  await botPage.goto(`${origin}/`, { waitUntil: 'networkidle' });
+  assert.equal(new URL(botPage.url()).pathname, '/', 'Googlebot stays on the English canonical URL');
+  assert.equal(await botPage.getAttribute('html', 'lang'), 'en');
+  await botContext.close();
+
+  // Human browsers get redirected on first visit and keep their explicit language choice.
+  const context = await browser.newContext({ locale: 'pt-BR', userAgent: humanUA });
   const page = await context.newPage();
   const path = () => new URL(page.url()).pathname;
 
@@ -47,7 +59,7 @@ try {
   await page.goto(`${origin}/games/`);
   assert.equal(path(), '/games/', 'English sticks on another page');
   assert.equal(await page.getAttribute('html', 'lang'), 'en');
-  console.log('language: first visit detected, English choice sticks');
+  console.log('language: bots stay on canonical URL, first visit detected, English choice sticks');
 } finally {
   await browser.close();
   server.close();

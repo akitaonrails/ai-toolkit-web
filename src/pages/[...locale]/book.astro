@@ -17,6 +17,7 @@ import { articles, articleUrl } from '@/data/articles';
 import bookEn from '@/assets/img/book/book-en.png';
 import bookPt from '@/assets/img/book/book-pt.png';
 import { book, bookFile, bookEdition, bookVersion, type BookFormat } from '@/data/book';
+import { bookSchema } from '@/lib/schema';
 import { localePaths, useI18n, withText } from '@/i18n';
 export const getStaticPaths = localePaths;
 
@@ -41,8 +42,21 @@ const stats = [
 ];
 const version = t('downloads.version', { version: bookVersion, date: date(book.released) });
 const next = withText([{ hue: 'cerulean', href: '/limits/' }, { hue: 'pennant', href: '/agi/' }] as const, raw<Text[]>('next'));
+const isbns = { en: '9798162395362', pt: '9798162465683' } as const;
+const bookLd = bookSchema({
+  name: t(`editions.${mine.id}.title`),
+  description: t('meta.description'),
+  url: new URL(Astro.url.pathname, Astro.site).href,
+  isbn: isbns[mine.id],
+  inLanguage: mine.id === 'pt' ? 'pt-BR' : 'en',
+  pages: mine.pages,
+  version: bookVersion,
+  datePublished: book.released,
+  image: new URL(covers[mine.id].src, Astro.site).href,
+  sameAs: [book.repo, mineStore.url],
+});
 ---
-<Base title={t('meta.title')} description={t('meta.description')}>
+<Base title={t('meta.title')} description={t('meta.description')} schema={[bookLd]}>
   <PageHero
     pavilion="book"
     hue="jade"

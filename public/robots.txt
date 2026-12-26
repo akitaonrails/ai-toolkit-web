@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /book/read/
 
 Sitemap: https://ailair.akitaonrails.com/sitemap-index.xml
