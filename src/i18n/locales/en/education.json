@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Education: languages and kids' workshop",
+    "description": "Free bilingual sites for Japanese, Korean and Mandarin using illustrated children's books and study audio, plus Computer Workshop for parents and kids."
+  },
+  "hero": {
+    "title": "Study material I wish I had when I was young.",
+    "lede": "Three bilingual reading rooms for Japanese, Korean and Mandarin built around illustrated children's stories and slow audio, plus a hands-on computer workshop for parents to explore with kids. Everything is free, open source and runs in the browser.",
+    "primary": "Browse the language sites",
+    "secondary": "Computer Workshop"
+  },
+  "why": {
+    "title": "Why AI changes self-study",
+    "lede": "Most AI headlines talk about replacing workers. For me, one of the best uses of these tools is building patient, graded study material that never existed when I was growing up.",
+    "paragraphs": [
+      "When I was young in Brazil, finding graded children's books in Japanese, Korean or Mandarin with matching slow audio and clear reading aids was nearly impossible. You either had dry grammar textbooks or native material meant for adults.",
+      "With coding agents, image models and speech synthesis, one person can now assemble full reading rooms: dozens of classic folktales graded from beginner to intermediate, illustrated page by page, paired with study-pace audio and interactive dictionaries. Every site is open source so anyone can fix a wording, improve a pronunciation or add new lessons."
+    ],
+    "stats": {
+      "languages": "language reading rooms, in English and Portuguese",
+      "stories": "illustrated folktales and readings with study-pace audio",
+      "labs": "interactive labs for parents and children in Computer Workshop"
+    },
+    "statsNote": "Counted across the repositories on {date}."
+  },
+  "languages": {
+    "title": "Language reading rooms",
+    "lede": "Each site teaches the writing system first, then puts you straight into illustrated children's books and classic folktales with study-pace audio, from beginner up to intermediate.",
+    "contribute": "Contribute on GitHub",
+    "items": {
+      "japanese": {
+        "badge": "{stories} illustrated tales, {levels} reading levels",
+        "name": "Frank Japanese",
+        "summary": "A calm Japanese reading room in English and Portuguese. Learn Hiragana, Katakana and your first kanji, then read 53 illustrated folktales and classic short stories with VOICEVOX audio.",
+        "points": [
+          "53 illustrated stories across four reading levels, from Momotaro to Akutagawa, Miyazawa Kenji and Dazai",
+          "Toggleable furigana above kanji, plus ear-first mora beat hints and VOICEVOX study-pace audio for every passage",
+          "Kanji cards with meaning, radical, parts and on/kun readings, plus a browser-saved personal vocabulary list"
+        ],
+        "open": "Open Frank Japanese",
+        "shotAlt": "Frank Japanese reading Momotaro, the Peach Boy: a watercolor illustration of the grandmother beside a peach floating down a stream, paired with a passage audio player and large Japanese text with furigana.",
+        "caption": "Momotaro in Frank Japanese: watercolor art, passage audio, pronunciation guide and toggleable furigana."
+      },
+      "korean": {
+        "badge": "{stories} illustrated tales, {levels} reading levels",
+        "name": "Frank Korean",
+        "summary": "A bilingual English and Portuguese site built around Hangul syllable blocks and 65 illustrated Korean folktales, from short picture-book reads to classic legends.",
+        "points": [
+          "65 illustrated retellings across four levels, from ages 5 to 6 picture books up to legends for 13 and older",
+          "Pre-synthesized Sherpa-ONNX study-pace audio on every passage, with sound-change rules and pronunciation hints",
+          "Tap any highlighted word for its meaning, examples and a saved vocabulary review list in your browser"
+        ],
+        "open": "Open Frank Korean",
+        "shotAlt": "Frank Korean reading Chunhyang and the royal inspector: a watercolor illustration of Chunhyang on a swing beside a pavilion, next to the passage audio player, Korean text and pronunciation toggle.",
+        "caption": "Chunhyang in Frank Korean: illustrated passages, tap-to-inspect vocabulary and study-pace audio."
+      },
+      "mandarin": {
+        "badge": "{stories} illustrated readings, {levels} age bands",
+        "name": "Frank Mandarin",
+        "summary": "Simplified characters and Mainland Standard Mandarin in English and Portuguese, pairing 34 illustrated fables and classic episodes with toggleable pinyin, tone arrows and clear audio.",
+        "points": [
+          "34 illustrated readings across four bands, from short fables like The frog in the well to episodes from the four classic novels",
+          "Toggleable pinyin above characters, pitch-arrow tone hints and pre-synthesized Sherpa-ONNX AISHELL-3 audio",
+          "Tap words to hear them in isolation, reveal English or Portuguese translations on demand and save words for recall"
+        ],
+        "open": "Open Frank Mandarin",
+        "shotAlt": "Frank Mandarin reading The frog in the well: a watercolor frog looking up from a stone well, beside an audio player, simplified Chinese text with pinyin above every character and a Show English toggle.",
+        "caption": "The frog in the well in Frank Mandarin: pinyin, tone hints, audio and on-demand translation."
+      }
+    }
+  },
+  "workshop": {
+    "title": "Computer Workshop",
+    "lede": "A hands-on static web app for parents to sit beside their children and teach how a computer actually works, from switches and logic gates up to memory, a CPU and simple code.",
+    "homeAlt": "Computer Workshop main screen: Part 1 of 5, The last ferry, showing Lumi, Tico and Nori around a purple Glowbox workbench where kids plug in a battery and lamp, with EN/PT-BR and Grown-up guide buttons at the top.",
+    "homeCaption": "The Glowbox story workbench: kids help Lumi, Tico and Nori wire a simple computer piece by piece.",
+    "labAlt": "Computer Workshop lesson 3 of 21, Two keys open the gate: interactive toggles for Lumi's key and Tico's key next to an illustrated dock gate and a sidebar listing the 21 lessons.",
+    "labCaption": "Lesson 3 of 21: kids predict and test an AND gate before moving on to memory and drawing trails.",
+    "forParentsTitle": "Built for parents and kids together",
+    "forParents": "Designed for ages {minAge} to {maxAge} in English and Brazilian Portuguese, with {labs} interactive practice labs. Every lesson includes a Grown-up guide with setup ideas, plain explanations and questions to ask your child.",
+    "points": [
+      "Build a Glowbox step by step: switches, logic gates, memory, a clockwork CPU and drawing code, with progress saved locally",
+      "21 interactive practice labs grouped from lighting the station to sending signals, keeping messages and drawing a path home",
+      "A Grown-up guide inside every lesson so parents with no engineering background can still explain what is happening",
+      "Zero build step and no accounts: open it directly on GitHub Pages or run a local web server"
+    ],
+    "open": "Open Computer Workshop",
+    "sample": "Try lesson 3: Two keys",
+    "source": "Contribute on GitHub"
+  },
+  "contribute": {
+    "title": "Help make these lessons better",
+    "text": "Every project here is a work in progress on GitHub. If you are a parent, teacher, native speaker or learner and spot an awkward translation, a confusing step, a missing furigana or pinyin reading, or an idea for a new story or lab, open an issue or send a pull request."
+  },
+  "next": [
+    {
+      "title": "Retro computing",
+      "text": "8-bit micros, classic PCs and automated emulator setups."
+    },
+    {
+      "title": "AI and students",
+      "text": "Why foundations matter more than ever when learning."
+    },
+    {
+      "title": "Games",
+      "text": "My game collection as code and my racing launchers."
+    }
+  ]
+}

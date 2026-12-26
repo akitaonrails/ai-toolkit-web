@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "레트로 컴퓨팅: 8비트, PC, 86Box",
+    "description": "Infinite 8-Bit, Infinite PC, Infinite Mac 포크, 86Box-Enhanced. 수백 개의 자동 테스트로 사전 설정하고 검증한 클래식 컴퓨터 모음."
+  },
+  "hero": {
+    "title": "어릴 때 살 수 없었던 컴퓨터들을 한꺼번에 켭니다.",
+    "lede": "8비트 마이크로컴퓨터, 클래식 IBM PC, 옛 Mac을 돌리는 브라우저 박물관과 마법사 및 무인 OS 설치기를 더한 86Box 포크입니다. 주말 내내 BIOS 파일과 씨름하지 않고 클릭 한 번으로 바로 써 보도록 만들었습니다.",
+    "primary": "Infinite 8-Bit 열기",
+    "secondary": "Infinite PC 열기"
+  },
+  "story": {
+    "title": "TK2000을 꿈꾸던 시절에서 모든 에뮬레이터 자동화까지",
+    "lede": "브라질에서 어릴 때 저는 늘 TK2000이나 CP 400을 갖고 싶었지만 살 형편이 안 됐습니다. 이제는 브라우저 탭만 열면 그 컴퓨터들을 모두 나란히 켜 두고 놀 수 있습니다.",
+    "paragraphs": [
+      "브라질 시장 보호 시대에 자라면서 Microdigital TK2000과 Prológica CP 400 Color는 가게 진열장 너머의 꿈이었습니다. 에뮬레이터가 그 기계들을 되살렸지만, 수십 개의 ROM, 메모리 설정, 플로피 형식, 운영체제를 손으로 맞추는 일은 여전히 번거롭고 깨지기 쉬웠습니다.",
+      "AI 코딩 에이전트가 이 작업의 비용을 바꿨습니다. 설정 파일을 하나씩 고치는 대신 무인 OS 빌더와 수백 개의 실제 자동 테스트를 작성해 헤드리스 Chromium이나 86Box에서 모든 구성을 부팅하고, 키보드 입력과 디스크 교체, 저장 복원까지 미리 검증합니다."
+    ],
+    "stats": {
+      "eightBit": "Infinite 8-Bit의 클래식 8비트 시스템",
+      "pc": "Infinite PC의 브라우저 PC 전시 (1981~2000)",
+      "presets": "86Box-Enhanced의 삽화 시대별 PC 프리셋",
+      "recipes": "86Box-Enhanced의 무인 OS 설치 레시피"
+    },
+    "statsNote": "{date} 기준 각 저장소에서 집계했습니다."
+  },
+  "links": {
+    "contribute": "GitHub에서 기여하기"
+  },
+  "eightbit": {
+    "title": "Infinite 8-Bit",
+    "lede": "1977년부터 1992년까지의 클래식 8비트 컴퓨터 {machines}종을 WebAssembly와 WebGL2로 브라우저에서 바로 부팅하고, 엄선한 타이틀 {titles}개를 즉시 마운트합니다.",
+    "timelineAlt": "Infinite 8-Bit의 3D 대화형 타임라인 화면. 1981년 책상 위 BBC Micro Model B와 벽면 카세트 포스터, 하단 연도 슬라이더.",
+    "timelineCaption": "3D 대화형 타임라인: 1977년부터 1992년까지 둘러보고 클릭 한 번으로 전원을 켭니다.",
+    "libraryAlt": "Infinite 8-Bit의 Commodore 64 CRT 화면 아래 열린 패키지 선반. The Last Ninja와 함께 Impossible Mission, Turrican II, Boulder Dash, Maniac Mansion이 보인다.",
+    "libraryCaption": "패키지 선반 캐러셀: 테이프, 플로피, 카트리지를 눌러 오목한 CRT 화면에서 바로 실행합니다.",
+    "hardwareAlt": "Commodore 64의 Machine Details 서랍. 본체와 메인보드 분해도, 기술 사양, The 8-Bit Guy 다큐멘터리 링크를 표시한다.",
+    "hardwareCaption": "하드웨어 내부: 메인보드 분해도, 사양표, 기종별 다큐멘터리 링크를 함께 담았습니다.",
+    "points": [
+      "Commodore PET, VIC-20, C64, C128, ZX81, ZX Spectrum, BBC Micro, Apple IIe, Atari 800XL, MSX1/MSX2, Amstrad CPC, TRS-80과 브라질 호환기 시대(Unitron AP II / TK2000 II, Prológica CP-400 Color)까지 20종",
+      "3D 모니터 베젤과 조절 가능한 WebGL2 CRT 셰이더, 드라이브 작동음, 탈착식 하드웨어 확장 카드",
+      "브라우저 저장소에 빈 플로피와 카세트를 포맷해 저장하고, 클립보드 BASIC 붙여넣기와 3D 회전 가상 키보드 재매핑 지원",
+      "전 시스템 대상 JavaScript 테스트, WASM 코어 스모크 테스트, 실제 Chromium 부팅 점검으로 검증"
+    ],
+    "open": "infinite8bit.org 열기"
+  },
+  "pc": {
+    "title": "Infinite PC",
+    "lede": "1981년부터 2000년까지의 IBM 호환 PC를 v86과 PCem으로 브라우저에서 실행합니다. 사전 구성된 전시 {exhibits}종과 준비된 디스크, CD 이미지 {disks}개를 제공합니다.",
+    "timelineAlt": "Infinite PC의 1995년 3D 타임라인. 나무 책상 위 베이지색 Windows 95 데스크톱 PC, CRT 모니터, 스피커, 마우스, CD 더미.",
+    "timelineCaption": "Infinite PC의 1995년 책상: Pentium 133을 누르면 브라우저에서 바로 Windows 95가 부팅됩니다.",
+    "drawerAlt": "Infinite PC 안에서 실행 중인 Windows 3.1 Program Manager와 Microsoft Word 2.0c 다중 디스크 교체기가 열린 Software library 서랍.",
+    "drawerCaption": "다중 디스크 소프트웨어 서랍: 플로피와 ISO를 마운트하고 설치 중 디스크를 교체하며 개인 하드 디스크에 저장합니다.",
+    "points": [
+      "PC DOS 1.00, Windows 1.01부터 2000, OS/2 Warp 3과 4, Red Hat Linux 4.2, Linux-Mandrake 6.1, 386BSD, FreeBSD 3.5.1, Solaris 2.6까지 27종 전시",
+      "브라우저에 저장되는 개인 하드 디스크, 빈 플로피 생성기, 다중 디스크 교체기, 구형 브라우저용 FrogFind 웹 브리지",
+      "73개 단위 테스트와 모든 전시의 부팅, 로그인, 이동식 미디어, IndexedDB 복원을 검증하는 Chromium 자동 감사"
+    ],
+    "open": "infinitepc.org 열기"
+  },
+  "mac": {
+    "title": "Infinite Mac (홈랩 포크)",
+    "lede": "Infinite PC와 Infinite 8-Bit 모두 Mihai Parparita의 Infinite Mac에서 영감을 받았습니다. 제 포크는 집 NAS나 Docker에서 자체 호스팅하도록 바꾸고 재현 가능한 빌드로 역사적 OS {extras}종을 추가했습니다.",
+    "catalogAlt": "Infinite Mac 카탈로그 화면. Mac OS 8.1, BeOS Release 3, MkLinux DR3, Mac OS 8.5, Mac OS 8.5.1에 Customize와 Run 버튼이 표시되어 있다.",
+    "catalogCaption": "자체 호스팅 포크의 확장 카탈로그. 클래식 Mac OS, BeOS, Unix 계열 시스템을 함께 제공합니다.",
+    "openstepAlt": "Infinite Mac 브라우저 에뮬레이터에서 실행 중인 OPENSTEP 4.1. File Viewer 창, Workspace 메뉴, NeXT 독 아이콘이 보인다.",
+    "openstepCaption": "포크의 헤드리스 디스크 빌더로 재현 빌드해 브라우저에서 돌리는 OPENSTEP 4.1.",
+    "points": [
+      "원본 플랫폼의 공로는 모두 Mihai Parparita와 infinitemac.org에 있습니다",
+      "Cloudflare Workers와 R2 파이프라인을 로컬 workerd와 Docker로 대체해 개인 NAS에서 전체 라이브러리를 호스팅 가능",
+      "헤드리스 디스크 빌더로 역사적 OS 11종을 재현 추가: A/UX 1.1.1~3.1.1, OPENSTEP 4.1, MkLinux DR3, BeOS R4.5.1과 4.5.2, Mac OS 8.5.1과 9.2.1, NetBSD 1.6.2"
+    ],
+    "upstream": "infinitemac.org 방문",
+    "fork": "GitHub 포크 보기"
+  },
+  "box86": {
+    "title": "86Box-Enhanced",
+    "lede": "사용 편의성, 마법사, 자동화에 집중한 86Box 포크입니다. 삽화가 붙은 시대별 PC {presets}종 중 하나를 고르면 호환되지 않는 OS를 자동으로 비활성화하고, 무인 레시피 {recipes}개로 만든 라이브러리에서 바로 부팅합니다.",
+    "computerAlt": "86Box-Enhanced 마법사의 컴퓨터 선택 화면. 1998~1999년 데스크톱 목록과 Pentium II 450 + Voodoo2 SLI 삽화 및 상세 사양을 표시한다.",
+    "computerCaption": "마법사 1단계: 시대별 하드웨어와 전용 삽화를 갖춘 67종의 엄선 PC 중 하나를 고릅니다.",
+    "osAlt": "86Box-Enhanced 마법사의 OS 선택 화면. 사전 설치된 Windows 98 SE, Me, NT 4.0, 2000, Red Hat Linux가 강조되고 비호환 OS는 회색으로 표시된다.",
+    "osCaption": "마법사 2단계: 비호환 시스템은 이유와 함께 비활성화되며 사전 설치 마스터는 몇 초 만에 복제됩니다.",
+    "codeTitle": "Arch Linux (AUR)",
+    "points": [
+      "1981년 IBM PC부터 2000년 Celeron, Pentium II 데스크톱까지 메인보드, CPU, 그래픽, 사운드, 드라이브를 미리 맞춘 67개 프리셋",
+      "지원하지 않는 OS는 이유 툴팁과 함께 비활성화되며, Download ROMs 버튼 한 번으로 SHA-256 검증된 86Box ROM 세트를 내려받음",
+      "26개의 무인 레시피가 DOS, Windows 1.0~XP, OS/2 Warp, BeOS, Red Hat Linux를 재사용 라이브러리에 자동 설치 (16코어 이상에서 최대 4개 병렬 또는 필요 시 설치)",
+      "GitHub Releases에서 Linux x86_64/arm64 AppImage, Arch AUR 패키지, Windows x64 포터블 zip 제공"
+    ],
+    "releases": "릴리스 내려받기",
+    "upstream": "원본 86Box"
+  },
+  "testing": {
+    "title": "여기서 AI 자동화가 중요한 이유",
+    "lede": "오래된 컴퓨터 한 대를 설정하는 일은 즐겁습니다. 하지만 코드가 바뀔 때마다 백 개 넘는 하드웨어와 OS 조합을 확인하는 일은 사람의 인내심이 바닥나는 지점이자 자동 테스트가 빛나는 영역입니다.",
+    "points": [
+      "Infinite 8-Bit는 20개 전 시스템에서 WASM 코어 스모크 테스트, 미디어 포맷 스위트, 헤드리스 Chromium 부팅 점검을 자동 실행",
+      "Infinite PC는 깨끗한 Chromium 컨텍스트에서 모든 전시의 부팅, 로그인, 플로피와 CD 교체, DHCP 네트워크, Blob 기반 IndexedDB 복원을 감사",
+      "86Box-Enhanced는 26개 무인 레시피와 카탈로그 호환성 검사로 실제 설치를 끝까지 검증해 모든 프리셋이 첫 시도에 부팅",
+      "Infinite Mac의 헤드리스 빌더는 여러 장짜리 역사적 Unix 및 Mac OS 설치를 일회성 수작업 대신 반복 가능한 스크립트로 전환"
+    ]
+  },
+  "contribute": {
+    "title": "기계를 써 보고 GitHub에서 기여하세요",
+    "text": "이 페이지의 저장소는 모두 오픈 소스입니다. 오래된 디스크가 부팅되지 않거나, 키보드 배열이 어색하거나, 추가하고 싶은 고전 타이틀이 있거나, 새 86Box 프리셋을 직접 테스트하고 싶다면 Issue나 Pull Request를 보내 주세요."
+  },
+  "next": [
+    {
+      "title": "게임",
+      "text": "코드로 관리하는 게임 컬렉션과 레이싱 런처."
+    },
+    {
+      "title": "교육",
+      "text": "이중 언어 읽기 방과 Computer Workshop."
+    },
+    {
+      "title": "워크플로",
+      "text": "이 저장소들을 만들고 테스트하는 에이전트와 스킬."
+    }
+  ]
+}

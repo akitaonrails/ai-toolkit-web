@@ -23,6 +23,7 @@ Each page is a pavilion: its color (`hue` in `nav`), the pattern its hero wears 
 | Hall of Opinions: AGI | `/agi/` | pennant | sunburst | a 1939-Futurama stage with a weary robot head and a crowd |
 | Hall of Opinions: the limits of LLMs | `/limits/` | cerulean | waves | a hall of mirrors with wrong reflections |
 | Hall of Opinions: students | `/students/` | jade | blueprint | an academy classroom, a student writing by hand |
+| The Schoolhouse | `/education/` | patina | fans | arched bookshelves with illustrated storybooks, brass headphones and a glowing kids' workbench |
 | Press room | `/writing/` | mauve | chevrons | a rotary press and a typewriter |
 | Press House | `/newsletter/` | mauve | radio | a gloomy robot at a radio desk, a mail chute |
 | Broadcast Tower | `/podcasts/` | jade | waves | a needle tower sending radio rings |
@@ -32,6 +33,7 @@ Each page is a pavilion: its color (`hue` in `nav`), the pattern its hero wears 
 | Hall of Machines: post office | `/ghpending/` | jade | fans | pneumatic tubes and cubbyholes |
 | Hall of Machines: clock tower | `/clock-tui/` | pennant | chevrons | a deco clock tower with segment digits |
 | The Arcade | `/games/` | copper | checker | arcade cabinets under a copper neon arch |
+| Retro Museum | `/retro/` | cerulean | blueprint | vintage 8-bit microcomputers and 90s beige desktop PCs under a cerulean deco arch |
 | Control Room | `/setup/` | patina | gears | a curved desk with two monitors and a porthole |
 | Lost and found | 404 | brass | waves | an empty lagoon, a blank signpost, a shrugging robot |
 

@@ -57,6 +57,14 @@
       "label": "משחקים",
       "note": "אוסף המשחקים שלי כקוד, על Omarchy"
     },
+    "retro": {
+      "label": "רטרו",
+      "note": "מוזיאוני דפדפן ל-8 ביט, PC ומאק, לצד 86Box-Enhanced"
+    },
+    "education": {
+      "label": "חינוך",
+      "note": "קריאה ביפנית, קוריאנית ומנדרינית, וסדנת Computer Workshop"
+    },
     "follow": {
       "label": "עקבו"
     },
@@ -102,6 +110,8 @@
     "newsletter": "ניוזלטר",
     "podcasts": "פודקאסטים",
     "games": "אחרי שעות העבודה",
+    "retro": "מחשוב רטרו",
+    "education": "חינוך",
     "setup": "הסטאפ"
   },
   "code": {

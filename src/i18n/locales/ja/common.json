@@ -57,6 +57,14 @@
       "label": "ゲーム",
       "note": "コードで管理するゲームコレクション、Omarchyで"
     },
+    "retro": {
+      "label": "レトロ",
+      "note": "8ビット・PC・Macのブラウザ博物館と86Box-Enhanced"
+    },
+    "education": {
+      "label": "教育",
+      "note": "日本語・韓国語・中国語の読書室とComputer Workshop"
+    },
     "follow": {
       "label": "フォロー"
     },
@@ -102,6 +110,8 @@
     "newsletter": "ニュースレター",
     "podcasts": "ポッドキャスト",
     "games": "仕事のあとで",
+    "retro": "レトロコンピューティング",
+    "education": "教育",
     "setup": "環境"
   },
   "code": {

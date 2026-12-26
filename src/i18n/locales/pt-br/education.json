@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Educação: idiomas e oficina infantil",
+    "description": "Sites gratuitos e bilíngues de japonês, coreano e mandarim com livros infantis ilustrados e áudio, além da Oficina do Computador para pais e filhos."
+  },
+  "hero": {
+    "title": "Material de estudo que eu queria ter tido quando era jovem.",
+    "lede": "Três salas de leitura bilíngues para japonês, coreano e mandarim baseadas em livros infantis ilustrados e áudio em ritmo de estudo, mais uma oficina prática de computadores para pais explorarem com crianças. Tudo gratuito, open source e direto no navegador.",
+    "primary": "Ver os sites de idiomas",
+    "secondary": "Oficina do Computador"
+  },
+  "why": {
+    "title": "Por que a IA muda o estudo por conta própria",
+    "lede": "A maioria das manchetes sobre IA fala em substituir trabalhadores. Para mim, um dos melhores usos dessas ferramentas é gerar material de estudo paciente e graduado que não existia quando eu era jovem.",
+    "paragraphs": [
+      "Quando eu cresci no Brasil, achar livros infantis graduados em japonês, coreano ou mandarim com áudio lento acompanhando e guias claros de leitura era quase impossível. Você tinha apostilas secas de gramática ou material nativo feito para adultos.",
+      "Com agentes de código, modelos de imagem e síntese de voz, uma pessoa só consegue montar salas de leitura inteiras: dezenas de contos clássicos do iniciante ao intermediário, ilustrados página por página, com áudio em ritmo de estudo e dicionários interativos. Cada site é open source para qualquer um corrigir uma tradução, melhorar uma pronúncia ou sugerir novas lições."
+    ],
+    "stats": {
+      "languages": "salas de leitura de idiomas, em inglês e português",
+      "stories": "contos e leituras ilustradas com áudio em ritmo de estudo",
+      "labs": "laboratórios interativos para pais e filhos na Oficina do Computador"
+    },
+    "statsNote": "Contados nos repositórios em {date}."
+  },
+  "languages": {
+    "title": "Salas de leitura de idiomas",
+    "lede": "Cada site ensina o sistema de escrita primeiro e já coloca você dentro de livros infantis ilustrados e contos clássicos com áudio em ritmo de estudo, do iniciante ao intermediário.",
+    "contribute": "Contribuir no GitHub",
+    "items": {
+      "japanese": {
+        "badge": "{stories} contos ilustrados, {levels} níveis de leitura",
+        "name": "Frank Japanese",
+        "summary": "Uma sala de leitura tranquila de japonês em inglês e português. Aprenda Hiragana, Katakana e seus primeiros kanjis, depois leia 53 contos populares e histórias clássicas ilustradas com áudio VOICEVOX.",
+        "points": [
+          "53 histórias ilustradas em quatro níveis de leitura, de Momotaro a Akutagawa, Miyazawa Kenji e Dazai",
+          "Furigana opcional acima dos kanjis, dicas de ritmo de moras voltadas ao ouvido e áudio VOICEVOX em ritmo de estudo em cada trecho",
+          "Cartões de kanji com significado, radical, partes e leituras on/kun, além de lista pessoal de vocabulário salva no navegador"
+        ],
+        "open": "Abrir Frank Japanese",
+        "shotAlt": "Frank Japanese exibindo Momotaro, o menino do pêssego: ilustração em aquarela da avó ao lado de um pêssego descendo o rio, acompanhada do reprodutor de áudio e texto japonês grande com furigana.",
+        "caption": "Momotaro no Frank Japanese: arte em aquarela, áudio por trecho, guia de pronúncia e furigana opcional."
+      },
+      "korean": {
+        "badge": "{stories} contos ilustrados, {levels} níveis de leitura",
+        "name": "Frank Korean",
+        "summary": "Um site bilíngue em inglês e português focado nos blocos silábicos do Hangul e em 65 recontos ilustrados de fábulas e lendas coreanas, dos livros curtos infantis aos clássicos.",
+        "points": [
+          "65 recontos ilustrados em quatro níveis, de livros infantis para 5 a 6 anos até lendas clássicas para 13 anos ou mais",
+          "Áudio Sherpa-ONNX pré-sintetizado em ritmo de estudo em cada passagem, com regras de mudança sonora e dicas de pronúncia",
+          "Toque em qualquer palavra destacada para ver significado, exemplos e salvar na lista de revisão do navegador"
+        ],
+        "open": "Abrir Frank Korean",
+        "shotAlt": "Frank Korean exibindo Chunhyang e o inspetor real: ilustração em aquarela de Chunhyang no balanço perto de um pavilhão, ao lado do reprodutor de áudio, texto em coreano e botão de pronúncia.",
+        "caption": "Chunhyang no Frank Korean: passagens ilustradas, vocabulário ao toque e áudio em ritmo de estudo."
+      },
+      "mandarin": {
+        "badge": "{stories} leituras ilustradas, {levels} faixas de idade",
+        "name": "Frank Mandarin",
+        "summary": "Caracteres simplificados e mandarim padrão em inglês e português, reunindo 34 fábulas ilustradas e episódios clássicos com pinyin opcional, setas de tons e áudio claro.",
+        "points": [
+          "34 leituras ilustradas em quatro faixas, de fábulas curtas como O sapo no poço a episódios dos quatro romances clássicos",
+          "Pinyin opcional acima dos caracteres, dicas visuais de tom com setas de altura e áudio Sherpa-ONNX AISHELL-3 pré-sintetizado",
+          "Toque nas palavras para ouvi-las isoladas, revele traduções sob demanda e salve vocabulário para revisar depois"
+        ],
+        "open": "Abrir Frank Mandarin",
+        "shotAlt": "Frank Mandarin exibindo O sapo no poço: ilustração em aquarela de um sapo olhando para cima de dentro de um poço de pedra, ao lado do reprodutor de áudio, texto em chinês simplificado com pinyin acima de cada caractere e botão de tradução.",
+        "caption": "O sapo no poço no Frank Mandarin: pinyin, dicas de tons, áudio e tradução sob demanda."
+      }
+    }
+  },
+  "workshop": {
+    "title": "Oficina do Computador",
+    "lede": "Uma aplicação web estática e prática para pais sentarem ao lado dos filhos e ensinarem como um computador funciona de verdade, de chaves e portas lógicas até memória, CPU e código simples.",
+    "homeAlt": "Tela principal da Oficina do Computador: Parte 1 de 5, A última balsa, mostrando Lumi, Tico e Nori ao redor de uma bancada roxa Caixa-Luz onde a criança encaixa bateria e lâmpada, com botões de idioma e Guia para adultos no topo.",
+    "homeCaption": "A bancada da Caixa-Luz: as crianças ajudam Lumi, Tico e Nori a montar um computador simples peça por peça.",
+    "labAlt": "Lição 3 de 21 da Oficina do Computador, Duas chaves abrem o portão: botões interativos para as chaves de Lumi e Tico ao lado de um portão ilustrado e a barra lateral com as 21 lições.",
+    "labCaption": "Lição 3 de 21: as crianças preveem e testam uma porta AND antes de avançar para memória e trilhas de desenho.",
+    "forParentsTitle": "Feito para pais e filhos explorarem juntos",
+    "forParents": "Pensado para crianças de {minAge} a {maxAge} anos em português e inglês, com {labs} laboratórios práticos interativos. Toda lição traz um Guia para adultos com ideias de preparo, explicações simples e perguntas para fazer à criança.",
+    "points": [
+      "Monte uma Caixa-Luz passo a passo: chaves, portas lógicas, memória, uma CPU de engrenagens e código de desenho, com progresso salvo no navegador",
+      "21 laboratórios interativos organizados desde iluminar a estação até enviar sinais, guardar mensagens e desenhar o caminho de volta",
+      "Um Guia para adultos em cada lição para que pais sem formação em engenharia também consigam explicar o que está acontecendo",
+      "Sem etapa de build e sem cadastro: abra direto no GitHub Pages ou rode com um servidor local simples"
+    ],
+    "open": "Abrir Oficina do Computador",
+    "sample": "Testar lição 3: Duas chaves",
+    "source": "Contribuir no GitHub"
+  },
+  "contribute": {
+    "title": "Ajude a melhorar essas lições",
+    "text": "Todos os projetos aqui estão em desenvolvimento aberto no GitHub. Se você é pai, mãe, professor, falante nativo ou estudante e notar uma tradução estranha, um passo confuso, uma leitura de furigana ou pinyin faltando, ou tiver ideia de um novo conto ou laboratório, abra uma issue ou envie um pull request."
+  },
+  "next": [
+    {
+      "title": "Computação retrô",
+      "text": "Micros de 8 bits, PCs clássicos e emuladores automatizados."
+    },
+    {
+      "title": "IA e estudantes",
+      "text": "Por que os fundamentos importam mais do que nunca ao aprender."
+    },
+    {
+      "title": "Games",
+      "text": "Minha coleção de games como código e meus launchers de corrida."
+    }
+  ]
+}

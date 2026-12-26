@@ -30,10 +30,12 @@ export const nav: NavLink[] = [
   { id: 'agi', href: '/agi/', hue: 'pennant' },
   { id: 'limits', href: '/limits/', hue: 'cerulean' },
   { id: 'students', href: '/students/', hue: 'jade' },
+  { id: 'education', href: '/education/', hue: 'patina' },
   { id: 'writing', href: '/writing/', hue: 'mauve' },
   { id: 'newsletter', href: '/newsletter/', hue: 'mauve' },
   { id: 'podcasts', href: '/podcasts/', hue: 'jade' },
   { id: 'games', href: '/games/', hue: 'copper' },
+  { id: 'retro', href: '/retro/', hue: 'cerulean' },
   { id: 'setup', href: '/setup/', hue: 'patina' },
 ];
 /** Every page is a pavilion at the fair: its color (the hue above), the pattern its hero wears (a `.motif-*` class in
@@ -45,6 +47,7 @@ export const pavilions: Record<string, { motif: Motif; poster: string }> = {
   book: { motif: 'shelves', poster: 'poster-book' },
   agi: { motif: 'sunburst', poster: 'poster-agi' },
   students: { motif: 'blueprint', poster: 'poster-students' },
+  education: { motif: 'fans', poster: 'poster-education' },
   limits: { motif: 'waves', poster: 'poster-limits' },
   writing: { motif: 'chevrons', poster: 'poster-writing' },
   workflow: { motif: 'gears', poster: 'poster-workflow' },
@@ -55,6 +58,7 @@ export const pavilions: Record<string, { motif: Motif; poster: string }> = {
   newsletter: { motif: 'radio', poster: 'poster-newsletter' },
   podcasts: { motif: 'waves', poster: 'poster-podcasts' },
   games: { motif: 'checker', poster: 'poster-games' },
+  retro: { motif: 'blueprint', poster: 'poster-retro' },
   setup: { motif: 'gears', poster: 'poster-setup' },
   notfound: { motif: 'waves', poster: 'poster-404' },
 };
@@ -66,7 +70,7 @@ export const toolIds = ['usagebar', 'ghpending', 'tclock', 'frank'];
     `label` is the catalog key of the button. Tools also lists the external sites after its own pages. */
 export const navGroups: { id: string; label: string; ids: string[]; external?: boolean }[] = [
   { id: 'tools', label: 'nav.tools.label', ids: toolIds, external: true },
-  { id: 'learn', label: 'nav.learn.label', ids: ['book', 'agi', 'limits', 'students', 'writing'] },
+  { id: 'learn', label: 'nav.learn.label', ids: ['book', 'agi', 'limits', 'students', 'education', 'writing'] },
 ];
 
 /** Repositories whose stars and latest release the build reads (src/data/github.ts). The list is JSON so the

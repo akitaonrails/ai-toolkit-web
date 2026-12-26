@@ -1,0 +1,121 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHero from '@/components/PageHero.astro';
+import Section from '@/components/Section.astro';
+import Shot from '@/components/Shot.astro';
+import Stats from '@/components/Stats.astro';
+import Callout from '@/components/Callout.astro';
+import RepoMeta from '@/components/RepoMeta.astro';
+import NextPages from '@/components/NextPages.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { repoUrl } from '@/data/site';
+import { languageSites, workshop, educationStats, localizedUrl } from '@/data/education';
+import { localePaths, useI18n, withText } from '@/i18n';
+import japaneseShot from '@/assets/img/shots/education/japanese-story-reader.jpg';
+import koreanShot from '@/assets/img/shots/education/korean-story-reader.jpg';
+import mandarinShot from '@/assets/img/shots/education/mandarin-story-reader.jpg';
+import workshopHomeShot from '@/assets/img/shots/education/workshop-home.jpg';
+import workshopGatesShot from '@/assets/img/shots/education/workshop-gates.jpg';
+export const getStaticPaths = localePaths;
+
+const { t, raw, date, number, locale } = useI18n(Astro, 'education');
+const languageShots = {
+  japanese: japaneseShot,
+  korean: koreanShot,
+  mandarin: mandarinShot,
+} as const;
+const workshopUrl = localizedUrl(workshop, locale);
+const workshopSampleUrl = locale === 'pt-br' ? workshop.samplePt : workshop.sampleEn;
+type Text = { title: string; text: string };
+const next = withText(
+  [{ hue: 'cerulean', href: '/retro/' }, { hue: 'jade', href: '/students/' }, { hue: 'copper', href: '/games/' }] as const,
+  raw<Text[]>('next'),
+);
+---
+<Base title={t('meta.title')} description={t('meta.description')}>
+  <PageHero pavilion="education" hue="patina" kicker={t('kicker.education')} title={t('hero.title')} lede={t('hero.lede')}>
+    <a href="#languages" class="btn btn-primary">{t('hero.primary')}</a>
+    <a href="#workshop" class="btn btn-ghost">{t('hero.secondary')}</a>
+  </PageHero>
+
+  <Section title={t('why.title')} lede={t('why.lede')} hue="patina" fill id="why">
+    <div class="grid gap-10 lg:grid-cols-[1.25fr_1fr] items-start">
+      <div class="grid gap-4 text-[1.06rem]">
+        {raw<string[]>('why.paragraphs').map((p) => <p>{p}</p>)}
+      </div>
+      <div>
+        <Stats cols={1} items={[
+          { n: educationStats.languages, label: t('why.stats.languages') },
+          { n: educationStats.stories, label: t('why.stats.stories') },
+          { n: educationStats.labs, label: t('why.stats.labs') },
+        ]} />
+        <p class="mt-4 font-sign text-sm text-muted">{t('why.statsNote', { date: date(educationStats.readOn) })}</p>
+      </div>
+    </div>
+  </Section>
+
+  <Section title={t('languages.title')} lede={t('languages.lede')} hue="patina" tint id="languages">
+    <div class="grid gap-16">
+      {languageSites.map((site, i) => (
+        <article class="edu-card grid gap-8 lg:grid-cols-2 items-start" id={`lang-${site.id}`}>
+          <div class:list={[i % 2 === 1 && 'lg:order-2']}>
+            <Shot
+              src={languageShots[site.id]}
+              alt={t(`languages.items.${site.id}.shotAlt`)}
+              caption={t(`languages.items.${site.id}.caption`)}
+              zoom={false}
+            />
+          </div>
+          <div class:list={[i % 2 === 1 && 'lg:order-1']}>
+            <p class="font-sign text-sm font-bold text-muted uppercase tracking-wider">
+              {t(`languages.items.${site.id}.badge`, { stories: number(site.stories), levels: number(site.levels) })}
+            </p>
+            <h3 class="font-card font-semibold text-2xl mt-2">{t(`languages.items.${site.id}.name`)}</h3>
+            <p class="mt-3 text-muted">{t(`languages.items.${site.id}.summary`)}</p>
+            <ul class="ticks mt-5">
+              {raw<string[]>(`languages.items.${site.id}.points`).map((p) => <li>{p}</li>)}
+            </ul>
+            <div class="mt-7 flex flex-wrap gap-3">
+              <a href={localizedUrl(site, locale)} class="btn btn-primary">{t(`languages.items.${site.id}.open`)}</a>
+              <a href={repoUrl(site.repo)} class="btn btn-ghost">{t('languages.contribute')}</a>
+            </div>
+            <div class="mt-5"><RepoMeta id={site.repo} /></div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </Section>
+
+  <Section title={t('workshop.title')} lede={t('workshop.lede')} hue="patina" id="workshop">
+    <div class="grid gap-8 lg:grid-cols-2 items-start">
+      <Shot src={workshopHomeShot} alt={t('workshop.homeAlt')} caption={t('workshop.homeCaption')} zoom={false} />
+      <Shot src={workshopGatesShot} alt={t('workshop.labAlt')} caption={t('workshop.labCaption')} zoom={false} />
+    </div>
+    <div class="mt-10 grid gap-10 lg:grid-cols-[1.2fr_1fr] items-start">
+      <div>
+        <h3 class="font-card font-semibold text-xl">{t('workshop.forParentsTitle')}</h3>
+        <p class="mt-3 text-muted">{t('workshop.forParents', { labs: number(workshop.labs), minAge: number(workshop.minAge), maxAge: number(workshop.maxAge) })}</p>
+        <ul class="ticks mt-5">
+          {raw<string[]>('workshop.points').map((p) => <li>{p}</li>)}
+        </ul>
+      </div>
+      <div class="grid gap-5 content-start">
+        <div class="flex flex-wrap gap-3">
+          <a href={workshopUrl} class="btn btn-primary">{t('workshop.open')}</a>
+          <a href={workshopSampleUrl} class="btn btn-ghost">{t('workshop.sample')}</a>
+          <a href={repoUrl(workshop.repo)} class="btn btn-ghost">{t('workshop.source')}</a>
+        </div>
+        <RepoMeta id={workshop.repo} />
+      </div>
+    </div>
+  </Section>
+
+  <section class="wrap">
+    <Callout title={t('contribute.title')} hue="patina">
+      <p>{t('contribute.text')}</p>
+    </Callout>
+  </section>
+
+  <NextPages title={t('next.title')} items={next} />
+  <CtaBand />
+</Base>

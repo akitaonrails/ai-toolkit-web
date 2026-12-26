@@ -4,8 +4,8 @@ import { useI18n, languageLinks } from '@/i18n';
 const { t, href, locale } = useI18n(Astro);
 const languages = languageLinks(Astro.url.pathname);
 const tools = nav.filter((item) => ['workflow', 'usagebar', 'ghpending', 'tclock', 'frank'].includes(item.id));
-const learn = nav.filter((item) => ['book', 'agi', 'limits', 'students', 'writing'].includes(item.id));
-const more = nav.filter((item) => ['newsletter', 'podcasts', 'games', 'setup'].includes(item.id));
+const learn = nav.filter((item) => ['book', 'agi', 'limits', 'students', 'education', 'writing'].includes(item.id));
+const more = nav.filter((item) => ['newsletter', 'podcasts', 'games', 'retro', 'setup'].includes(item.id));
 ---
 <footer class="border-t border-line">
   <div class="footer-rule" aria-hidden="true"></div>

@@ -223,12 +223,16 @@
   "map": {
     "title": "The fair map",
     "lede": "Every page of this site is a pavilion. Information is at Plaza 42, in the middle, where else.",
-    "alt": "A map of the site drawn as a 1960s fairground: walkways lead from Plaza 42 in the middle to the Book Tower, the Hall of Opinions, the Hall of Machines, the Workshop, the Broadcast Tower, the Press House, the Control Room and the Arcade, with a monorail loop and a lagoon.",
+    "alt": "A map of the site drawn as a 1960s fairground: walkways lead from Plaza 42 in the middle to the Book Tower, the Schoolhouse, the Hall of Opinions, the Hall of Machines, the Workshop, the Broadcast Tower, the Press House, the Control Room, the Arcade and the Retro Museum, with a monorail loop and a lagoon.",
     "note": "The map scrolls sideways; every pavilion is also in the menu.",
     "places": {
       "book": {
         "name": "Book Tower",
         "note": "Competent Enough, free"
+      },
+      "schoolhouse": {
+        "name": "The Schoolhouse",
+        "note": "Languages and kids' workshop"
       },
       "opinions": {
         "name": "Hall of Opinions",
@@ -257,6 +261,10 @@
       "arcade": {
         "name": "The Arcade",
         "note": "Games, after hours"
+      },
+      "museum": {
+        "name": "Retro Museum",
+        "note": "8-bit, PCs and 86Box"
       },
       "plaza": {
         "name": "Information"

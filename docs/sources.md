@@ -266,3 +266,24 @@ Asked for by the owner on 2026-10-13. The book is *Competent Enough* (English) /
 
 **Gap signal.** A new tag in the book repository: update `tag`, `released`, the page counts, `label`, and the `preview.text` note that says what the version changed; re-render the 3D covers when the cover changes.
 
+## 15. Education (`/education/`)
+
+Added on 2026-12-26. Covers three bilingual language reading rooms (Frank Japanese at `https://japanese.akitaonrails.com/`, Frank Korean at `https://korean.akitaonrails.com/`, Frank Mandarin at `https://mandarin.akitaonrails.com/`) and Computer Workshop (`https://akitaonrails.github.io/frank-computer-workshop/`). Structure in `src/data/education.ts`, words in `en/education.json`, screenshots in `src/assets/img/shots/education/` captured live via headless Chromium on 2026-12-26.
+
+**Counts, read 2026-12-26 from local checkouts:**
+- `~/Projects/frank-japanese` (`akitaonrails/frank-japanese`): 53 stories in `content/stories/` across 4 reading levels; VOICEVOX study-pace audio, furigana, mora beats, kanji cards, EN/PT-BR.
+- `~/Projects/frank-korean` (`akitaonrails/frank-korean`): 65 stories in `content/stories/` across 4 reading levels; Sherpa-ONNX (Mimic 3 KSS) study-pace audio, Hangul syllable blocks, sound-change rules, EN/PT-BR.
+- `~/Projects/frank-mandarin` (`akitaonrails/frank-mandarin`): 34 stories in `content/stories/` across 4 age bands; Sherpa-ONNX AISHELL-3 audio, toggleable pinyin, pitch-arrow tone hints, EN/PT-BR.
+- `~/Projects/frank-children-computer` (`akitaonrails/frank-computer-workshop`): Glowbox workbench + 21 interactive practice labs for ages 8 to 11 with a Grown-up guide on every lesson, EN/PT-BR.
+
+## 16. Retro Computing (`/retro/`)
+
+Added on 2026-12-26. Covers Infinite 8-Bit (`https://infinite8bit.org/`), Infinite PC (`https://infinitepc.org/`), my Infinite Mac homelab fork (`akitaonrails/infinite-mac`, crediting Mihai Parparita's `https://infinitemac.org/`), and 86Box-Enhanced (`akitaonrails/86Box-Enhanced`, fork of `https://86box.net/`). Structure in `src/data/retro.ts`, words in `en/retro.json`, screenshots in `src/assets/img/shots/retro/` converted from each repository's README screenshots on 2026-12-26.
+
+**Counts, read 2026-12-26 from local checkouts:**
+- `~/Projects/infinite-8bit` (`akitaonrails/infinite-8bit`): 20 classic 8-bit microcomputers in `src/catalog.json` (1977 to 1992, including Brazil's Unitron AP II / TK2000 II and Prológica CP-400 Color clone era), 293 curated titles listed in README, WebAssembly + WebGL2 CRT shader, automated WASM core and Chromium browser boot checks.
+- `~/Projects/infinite-pc` (`akitaonrails/infinite-pc`): 27 exhibits in `src/catalog.json` (1981 to 2000, v86 and PCem), 266 prepared disk/CD images listed in README, 73 passing unit tests (`node --test scripts/test-*.mjs`), plus full Chromium compatibility audit (`docs/compatibility-audit.md`).
+- `~/Projects/infinite-mac` (`akitaonrails/infinite-mac`): self-hosted `workerd`/Docker fork of `mihaip/infinite-mac` adding 11 reproducibly built historical OS releases (A/UX 1.1.1 to 3.1.1, OPENSTEP 4.1, MkLinux DR3, BeOS R4.5.1/4.5.2, Mac OS 8.5.1 and 9.2.1, NetBSD 1.6.2).
+- `~/Projects/86Box-Enhanced` (`akitaonrails/86Box-Enhanced`): Wizard with 67 curated illustrated period PCs in `tools/preset-builder/catalog/catalog.json`, 26 unattended OS recipes in `tools/preset-builder/recipes/`, SHA-256 verified ROM download, Arch AUR `86box-enhanced`, Linux AppImages and portable Windows x64 zip.
+
+

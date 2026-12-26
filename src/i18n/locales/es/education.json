@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Educación: idiomas y taller infantil",
+    "description": "Sitios gratuitos y bilingües de japonés, coreano y mandarín con cuentos infantiles ilustrados y audio, además del Taller de Computación para familias."
+  },
+  "hero": {
+    "title": "Material de estudio que habría querido tener de joven.",
+    "lede": "Tres salas de lectura bilingües para japonés, coreano y mandarín basadas en cuentos infantiles ilustrados y audio pausado, más un taller práctico de computación para padres e hijos. Todo es gratis, de código abierto y corre en el navegador.",
+    "primary": "Ver sitios de idiomas",
+    "secondary": "Taller de Computación"
+  },
+  "why": {
+    "title": "Por qué la IA cambia el autoaprendizaje",
+    "lede": "La mayoría de los titulares sobre IA hablan de reemplazar trabajadores. Para mí, uno de los mejores usos de estas herramientas es crear material de estudio paciente y graduado que no existía cuando yo crecía.",
+    "paragraphs": [
+      "Cuando era joven en Brasil, conseguir libros infantiles graduados en japonés, coreano o mandarín con audio lento a juego y guías claras de lectura era casi imposible. Solo había manuales secos de gramática o material nativo pensado para adultos.",
+      "Con agentes de programación, modelos de imagen y síntesis de voz, una sola persona puede armar salas de lectura completas: decenas de cuentos clásicos del nivel inicial al intermedio, ilustrados página por página, con audio a ritmo de estudio y diccionarios interactivos. Cada sitio es abierto para que cualquiera corrija una frase, mejore una pronunciación o aporte nuevas lecciones."
+    ],
+    "stats": {
+      "languages": "salas de lectura de idiomas, en inglés y portugués",
+      "stories": "cuentos y lecturas ilustradas con audio a ritmo de estudio",
+      "labs": "laboratorios interactivos para padres e hijos en Computer Workshop"
+    },
+    "statsNote": "Contados en los repositorios el {date}."
+  },
+  "languages": {
+    "title": "Salas de lectura de idiomas",
+    "lede": "Cada sitio enseña primero el sistema de escritura y te lleva directo a cuentos infantiles ilustrados y relatos clásicos con audio pausado, desde principiante hasta intermedio.",
+    "contribute": "Contribuir en GitHub",
+    "items": {
+      "japanese": {
+        "badge": "{stories} cuentos ilustrados, {levels} niveles de lectura",
+        "name": "Frank Japanese",
+        "summary": "Una sala de lectura tranquila de japonés en inglés y portugués. Aprende Hiragana, Katakana y tus primeros kanji, y luego lee 53 cuentos populares y relatos clásicos ilustrados con audio VOICEVOX.",
+        "points": [
+          "53 cuentos ilustrados en cuatro niveles de lectura, desde Momotaro hasta Akutagawa, Miyazawa Kenji y Dazai",
+          "Furigana opcional sobre los kanji, pistas de ritmo de moras enfocadas en el oído y audio VOICEVOX a ritmo de estudio en cada pasaje",
+          "Tarjetas de kanji con significado, radical, componentes y lecturas on/kun, más una lista personal de vocabulario guardada en el navegador"
+        ],
+        "open": "Abrir Frank Japanese",
+        "shotAlt": "Frank Japanese mostrando Momotaro, el niño del melocotón: ilustración en acuarela de la abuela junto a un melocotón flotando en el río, con reproductor de audio y texto en japonés con furigana.",
+        "caption": "Momotaro en Frank Japanese: arte en acuarela, audio por pasaje, guía de pronunciación y furigana opcional."
+      },
+      "korean": {
+        "badge": "{stories} cuentos ilustrados, {levels} niveles de lectura",
+        "name": "Frank Korean",
+        "summary": "Un sitio bilingüe en inglés y portugués centrado en los bloques silábicos del Hangul y 65 relatos ilustrados coreanos, desde cuentos cortos ilustrados hasta leyendas clásicas.",
+        "points": [
+          "65 relatos ilustrados en cuatro niveles, desde cuentos para 5 a 6 años hasta leyendas clásicas para 13 años o más",
+          "Audio Sherpa-ONNX pregenerado a ritmo de estudio en cada pasaje, con reglas de cambio fonético y pistas de pronunciación",
+          "Toca cualquier palabra destacada para ver su significado, ejemplos y guardarla en tu lista de repaso en el navegador"
+        ],
+        "open": "Abrir Frank Korean",
+        "shotAlt": "Frank Korean mostrando Chunhyang y el inspector real: ilustración en acuarela de Chunhyang en un columpio junto a un pabellón, con reproductor de audio, texto en coreano y control de pronunciación.",
+        "caption": "Chunhyang en Frank Korean: pasajes ilustrados, vocabulario al tocar y audio a ritmo de estudio."
+      },
+      "mandarin": {
+        "badge": "{stories} lecturas ilustradas, {levels} rangos de edad",
+        "name": "Frank Mandarin",
+        "summary": "Caracteres simplificados y mandarín estándar en inglés y portugués, combinando 34 fábulas ilustradas y episodios clásicos con pinyin opcional, flechas de tono y audio claro.",
+        "points": [
+          "34 lecturas ilustradas en cuatro niveles, desde fábulas breves como La rana en el pozo hasta episodios de las cuatro novelas clásicas",
+          "Pinyin opcional sobre los caracteres, pistas visuales de tono con flechas de entonación y audio Sherpa-ONNX AISHELL-3 pregenerado",
+          "Toca las palabras para escucharlas aisladas, muestra traducciones bajo demanda y guarda vocabulario para repasar"
+        ],
+        "open": "Abrir Frank Mandarin",
+        "shotAlt": "Frank Mandarin mostrando La rana en el pozo: acuarela de una rana mirando hacia arriba desde un pozo de piedra, junto a un reproductor de audio, texto chino simplificado con pinyin y botón de traducción.",
+        "caption": "La rana en el pozo en Frank Mandarin: pinyin, guías de tono, audio y traducción bajo demanda."
+      }
+    }
+  },
+  "workshop": {
+    "title": "Computer Workshop",
+    "lede": "Una aplicación web estática y práctica para que los padres se sienten con sus hijos y enseñen cómo funciona de verdad una computadora, desde interruptores y compuertas lógicas hasta memoria, CPU y código simple.",
+    "homeAlt": "Pantalla principal de Computer Workshop: Parte 1 de 5, El último ferri, mostrando a Lumi, Tico y Nori alrededor de un banco morado Glowbox donde los niños conectan batería y lámpara, con botones de idioma y Guía para adultos arriba.",
+    "homeCaption": "El banco interactivo Glowbox: los niños ayudan a Lumi, Tico y Nori a armar una computadora sencilla pieza por pieza.",
+    "labAlt": "Lección 3 de 21 de Computer Workshop, Dos llaves abren la compuerta: interruptores interactivos para las llaves de Lumi y Tico junto a una compuerta ilustrada y la barra lateral con las 21 lecciones.",
+    "labCaption": "Lección 3 de 21: los niños predicen y prueban una compuerta AND antes de pasar a la memoria y a dibujar recorridos.",
+    "forParentsTitle": "Hecho para padres e hijos juntos",
+    "forParents": "Pensado para edades de {minAge} a {maxAge} años en inglés y portugués brasileño, con {labs} laboratorios interactivos. Cada lección incluye una Guía para adultos con ideas de preparación, explicaciones claras y preguntas para conversar con el niño.",
+    "points": [
+      "Arma una Glowbox paso a paso: interruptores, compuertas lógicas, memoria, una CPU de relojería y código de dibujo, con progreso guardado en el navegador",
+      "21 laboratorios interactivos agrupados desde iluminar la estación hasta enviar señales, guardar mensajes y trazar el camino a casa",
+      "Una Guía para adultos dentro de cada lección para que padres sin formación en ingeniería puedan explicar qué está pasando",
+      "Sin paso de compilación ni cuentas: ábrelo directo en GitHub Pages o ejecútalo con un servidor local sencillo"
+    ],
+    "open": "Abrir Computer Workshop",
+    "sample": "Probar lección 3: Dos llaves",
+    "source": "Contribuir en GitHub"
+  },
+  "contribute": {
+    "title": "Ayuda a mejorar estas lecciones",
+    "text": "Todos estos proyectos son obras en curso en GitHub. Si eres padre, docente, hablante nativo o estudiante y encuentras una traducción rara, un paso confuso, una lectura de furigana o pinyin que falte o una idea para un cuento o laboratorio nuevo, abre un issue o envía un pull request."
+  },
+  "next": [
+    {
+      "title": "Computación retro",
+      "text": "Micros de 8 bits, PCs clásicos y emuladores automatizados."
+    },
+    {
+      "title": "La IA y los estudiantes",
+      "text": "Por qué los fundamentos importan más que nunca al aprender."
+    },
+    {
+      "title": "Juegos",
+      "text": "Mi colección de juegos como código y mis lanzadores de carreras."
+    }
+  ]
+}

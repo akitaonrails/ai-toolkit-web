@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Retro computing: 8-bit, PCs and 86Box",
+    "description": "Infinite 8-Bit, Infinite PC, my Infinite Mac fork and 86Box-Enhanced: classic computers pre-configured and verified with hundreds of automated AI tests."
+  },
+  "hero": {
+    "title": "The computers I couldn't afford as a kid, all running at once.",
+    "lede": "Browser museums for 8-bit microcomputers, classic IBM PCs and vintage Macs, plus an enhanced 86Box fork with a setup wizard and unattended OS installers. Built so you click a machine and start using it instead of fighting BIOS files for a weekend.",
+    "primary": "Open Infinite 8-Bit",
+    "secondary": "Open Infinite PC"
+  },
+  "story": {
+    "title": "From wanting a TK2000 to automating every emulator",
+    "lede": "When I was a child in Brazil, I always wanted a TK2000 or a CP 400. I could not afford one. Now I can open a browser tab and play with every single one of those machines side by side.",
+    "paragraphs": [
+      "Growing up during Brazil's market reserve era, computers like the Microdigital TK2000 and the Prológica CP 400 Color were dreams behind a shop window. Emulators brought those machines back, yet configuring dozens of ROMs, memory timings, floppy formats and operating systems by hand stayed tedious and fragile.",
+      "AI coding agents changed the economics of that work. Instead of tweaking one config file at a time, I can write unattended OS builders and hundreds of real automated tests that boot every emulator on every configuration in headless Chromium or 86Box, verify keyboard input, removable disks and persistence, and catch regressions before a machine ever ships."
+    ],
+    "stats": {
+      "eightBit": "classic 8-bit systems in Infinite 8-Bit",
+      "pc": "browser PC exhibits in Infinite PC (1981 to 2000)",
+      "presets": "illustrated period PC presets in 86Box-Enhanced",
+      "recipes": "unattended OS installer recipes in 86Box-Enhanced"
+    },
+    "statsNote": "Counted across the repositories on {date}."
+  },
+  "links": {
+    "contribute": "Contribute on GitHub"
+  },
+  "eightbit": {
+    "title": "Infinite 8-Bit",
+    "lede": "Boot {machines} classic 8-bit microcomputers from 1977 to 1992 right in your browser via WebAssembly and WebGL2, with {titles} curated titles ready to mount.",
+    "timelineAlt": "Infinite 8-Bit 3D interactive timeline showing a BBC Micro Model B on a period desk in 1981 with a cassette poster on the wall and a timeline scrubber along the bottom.",
+    "timelineCaption": "The 3D interactive timeline: walk from 1977 to 1992 and click any microcomputer to power it on.",
+    "libraryAlt": "Commodore 64 CRT screen in Infinite 8-Bit with the box-art shelf carousel open underneath, showing The Last Ninja mounted alongside Impossible Mission, Turrican II, Boulder Dash and Maniac Mansion.",
+    "libraryCaption": "Box-art shelf carousels: click any tape, floppy or cartridge to mount and boot it on the recessed CRT.",
+    "hardwareAlt": "Machine Details drawer for the Commodore 64 showing an exploded cutaway of the chassis and motherboard, technical specs and links to The 8-Bit Guy documentaries.",
+    "hardwareCaption": "Inside the hardware: exploded motherboard cutaways, specs and curated documentaries for each machine.",
+    "points": [
+      "20 microcomputers including Commodore PET, VIC-20, C64, C128, ZX81, ZX Spectrum, BBC Micro, Apple IIe, Atari 800XL, MSX1, MSX2, Amstrad CPC, TRS-80 and Brazil's clone era (Unitron AP II / TK2000 II and Prológica CP-400 Color)",
+      "Recessed 3D monitor bezels with a customizable WebGL2 CRT shader, mechanical drive audio and toggleable hardware expansion cards",
+      "Format and save your own blank floppies and cassettes in browser storage, paste BASIC programs from your clipboard and remap vintage keys on a 3D-flipping visual keyboard",
+      "Verified with automated JavaScript, WASM core and real Chromium boot checks across every system"
+    ],
+    "open": "Open infinite8bit.org"
+  },
+  "pc": {
+    "title": "Infinite PC",
+    "lede": "Classic IBM-compatible PCs from 1981 to 2000 in the browser via v86 and PCem: {exhibits} configured exhibits and {disks} prepared disk and CD images.",
+    "timelineAlt": "Infinite PC 3D interactive timeline set in 1995 showing a beige Windows 95 desktop PC, CRT monitor, speaker, mouse and CD stack on a wooden desk.",
+    "timelineCaption": "Infinite PC's 1995 desk: click the Pentium 133 to boot Windows 95 right in your browser.",
+    "drawerAlt": "Windows 3.1 Program Manager running inside Infinite PC with the Software library drawer open to Microsoft Word 2.0c and its multi-disk floppy swapper.",
+    "drawerCaption": "Multi-disk software drawer: mount floppies and ISOs, swap disks mid-install and keep your changes on a personal saved hard disk.",
+    "points": [
+      "27 exhibits spanning PC DOS 1.00, Windows 1.01 to 2000, OS/2 Warp 3 and 4, Red Hat Linux 4.2, Linux-Mandrake 6.1, 386BSD, FreeBSD 3.5.1 and Solaris 2.6",
+      "Personal saved hard disk, blank My Floppies creator, multi-disk swapper and a FrogFind web bridge for vintage browsers",
+      "Backed by 73 unit tests and an automated Chromium catalog audit that verifies boot, desktop sign-in, removable media and IndexedDB resume across every exhibit"
+    ],
+    "open": "Open infinitepc.org"
+  },
+  "mac": {
+    "title": "Infinite Mac (homelab fork)",
+    "lede": "Both Infinite PC and Infinite 8-Bit were inspired by Mihai Parparita's Infinite Mac. My fork adapts it for self-hosting on a home NAS or Docker and adds {extras} reproducibly built historical OS releases.",
+    "catalogAlt": "Infinite Mac catalog grid showing Mac OS 8.1, BeOS Release 3, MkLinux DR3, Mac OS 8.5 and Mac OS 8.5.1 with Customize and Run buttons.",
+    "catalogCaption": "The expanded release catalog in my self-hosted fork, including classic Mac OS, BeOS and Unix releases.",
+    "openstepAlt": "OPENSTEP 4.1 running inside the Infinite Mac browser emulator, showing the File Viewer window, Workspace menu and NeXT dock icons.",
+    "openstepCaption": "OPENSTEP 4.1 running in the browser, built reproducibly by the fork's headless disk builder.",
+    "points": [
+      "All credit for the original platform goes to Mihai Parparita and infinitemac.org",
+      "Replaces the Cloudflare Workers and R2 pipeline with local workerd and Docker so you can host the entire library on your own NAS",
+      "Headless disk builders reproducibly add 11 historical releases: A/UX 1.1.1 to 3.1.1, OPENSTEP 4.1, MkLinux DR3, BeOS R4.5.1 and 4.5.2, Mac OS 8.5.1 and 9.2.1, and NetBSD 1.6.2"
+    ],
+    "upstream": "Visit infinitemac.org",
+    "fork": "My fork on GitHub"
+  },
+  "box86": {
+    "title": "86Box-Enhanced",
+    "lede": "My fork of 86Box focused on ease of use, wizards and automation. Pick one of {presets} illustrated period PCs, let the Wizard grey out incompatible OSes, and boot from a pre-installed library built by {recipes} unattended recipes.",
+    "computerAlt": "86Box-Enhanced Wizard screen titled Choose a computer, listing 1998 to 1999 desktops with an illustrated Pentium II 450 + Voodoo2 SLI rig and its full hardware specs.",
+    "computerCaption": "Step 1 of the Wizard: choose from 67 curated period PCs, each with its era hardware and custom illustration.",
+    "osAlt": "86Box-Enhanced Wizard screen titled Choose an operating system, highlighting pre-installed Windows 98 SE, Me, NT 4.0, 2000 and Red Hat Linux while greying out incompatible older OSes.",
+    "osCaption": "Step 2 of the Wizard: incompatible systems are greyed out with explanations, and ready-to-boot masters clone in seconds.",
+    "codeTitle": "Arch Linux (AUR)",
+    "points": [
+      "67 era-accurate PC presets from the 1981 IBM PC to 2000 Celeron and Pentium II desktops, with motherboard, CPU, video, sound and drives already matched",
+      "Incompatible OSes are greyed out with tooltips explaining why, and Download ROMs fetches the pinned 86Box ROM set with SHA-256 checks in one click",
+      "26 unattended OS recipes install DOS, Windows 1.0 to XP, OS/2 Warp, BeOS and Red Hat Linux automatically into a reusable preset library, up to four at a time on 16-core machines or on demand",
+      "Prebuilt Linux x86_64 and arm64 AppImages, Arch AUR packages and a portable Windows x64 zip on GitHub Releases"
+    ],
+    "releases": "Download releases",
+    "upstream": "Upstream 86Box"
+  },
+  "testing": {
+    "title": "Why AI automation matters here",
+    "lede": "Configuring one vintage machine is fun. Verifying over a hundred hardware and operating system combinations after every code change is where human patience runs out and automated testing shines.",
+    "points": [
+      "Infinite 8-Bit runs automated WASM core smoke tests, media format suites and headless Chromium boot checks across all 20 systems",
+      "Infinite PC audits every exhibit in a clean Chromium context to verify boot, guest sign-in, floppy and CD swaps, DHCP networking and Blob-backed IndexedDB resume",
+      "86Box-Enhanced drives real emulator installs end to end through 26 unattended recipes and catalog compatibility checks so every preset boots cleanly on the first try",
+      "Infinite Mac's headless builders turn multi-disc historical Unix and Mac OS installs into repeatable scripts instead of one-off manual disk images"
+    ]
+  },
+  "contribute": {
+    "title": "Try a machine and contribute on GitHub",
+    "text": "Every repository on this page is open source. If a vintage disk fails to boot, a keyboard layout feels off, you know a classic Brazilian or international title worth indexing, or you want to test a new 86Box preset on your platform, open an issue or send a pull request."
+  },
+  "next": [
+    {
+      "title": "Games",
+      "text": "My game collection as code and my racing launchers."
+    },
+    {
+      "title": "Education",
+      "text": "Bilingual language reading rooms and Computer Workshop."
+    },
+    {
+      "title": "The workflow",
+      "text": "The agents and skills that build and test these repos."
+    }
+  ]
+}

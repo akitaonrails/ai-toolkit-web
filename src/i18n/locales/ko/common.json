@@ -57,6 +57,14 @@
       "label": "게임",
       "note": "Omarchy 위에 코드로 관리하는 게임 컬렉션"
     },
+    "retro": {
+      "label": "레트로",
+      "note": "8비트, PC, Mac 브라우저 박물관과 86Box-Enhanced"
+    },
+    "education": {
+      "label": "교육",
+      "note": "일본어, 한국어, 중국어 읽기 방과 Computer Workshop"
+    },
     "follow": {
       "label": "팔로우"
     },
@@ -102,6 +110,8 @@
     "newsletter": "뉴스레터",
     "podcasts": "팟캐스트",
     "games": "퇴근 후",
+    "retro": "레트로 컴퓨팅",
+    "education": "교육",
     "setup": "작업 환경"
   },
   "code": {

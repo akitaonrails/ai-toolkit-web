@@ -35,5 +35,13 @@
   "launcherOutrun": "akitaonrails/rea-outrun-2006",
   "launcherDirt": "akitaonrails/rea-dirt",
   "launcherSegaRally": "akitaonrails/rea-sega-rally-revo",
-  "launcherDirtRally": "akitaonrails/rea-dirt-rally"
+  "launcherDirtRally": "akitaonrails/rea-dirt-rally",
+  "frankJapanese": "akitaonrails/frank-japanese",
+  "frankKorean": "akitaonrails/frank-korean",
+  "frankMandarin": "akitaonrails/frank-mandarin",
+  "frankWorkshop": "akitaonrails/frank-computer-workshop",
+  "infinite8bit": "akitaonrails/infinite-8bit",
+  "infinitePc": "akitaonrails/infinite-pc",
+  "infiniteMac": "akitaonrails/infinite-mac",
+  "box86Enhanced": "akitaonrails/86Box-Enhanced"
 }

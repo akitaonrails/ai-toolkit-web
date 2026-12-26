@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "レトロ計算機：8ビット、PC、86Box",
+    "description": "Infinite 8-Bit、Infinite PC、Infinite Macフォーク、86Box-Enhanced。数百の自動テストで事前設定・検証したクラシック計算機集。"
+  },
+  "hero": {
+    "title": "子どもの頃に買えなかったパソコンを、すべて同時に。",
+    "lede": "8ビットマイコン、クラシックIBM PC、往年のMacを動かすブラウザ博物館と、ウィザードと無人OSインストーラを備えた86Boxフォーク。週末中BIOSと戦う代わりに、クリックしてすぐ使えます。",
+    "primary": "Infinite 8-Bitを開く",
+    "secondary": "Infinite PCを開く"
+  },
+  "story": {
+    "title": "TK2000への憧れから全エミュレータの自動化へ",
+    "lede": "ブラジルで子どもだった頃、ずっとTK2000かCP 400が欲しくて買えませんでした。今ではブラウザのタブを開けば、あの機種すべてを並べて遊べます。",
+    "paragraphs": [
+      "ブラジルの市場保護政策の時代に育った私にとって、Microdigital TK2000やPrológica CP 400 Colorはショーウィンドウの向こうの憧れでした。エミュレータはそれらを蘇らせましたが、何十ものROMやメモリ設定、フロッピー形式、OSを手作業で整えるのは退屈で壊れやすい作業でした。",
+      "AIコーディングエージェントがこの手間の採算を変えました。設定ファイルを一つずつ直す代わりに、無人OSビルダーと何百もの実テストを書き、ヘッドレスChromiumや86Boxで全構成の起動、入力、リムーバブルメディア、永続保存を毎回検証しています。"
+    ],
+    "stats": {
+      "eightBit": "Infinite 8-Bitのクラシック8ビット機種",
+      "pc": "Infinite PCのブラウザPC展示（1981年から2000年）",
+      "presets": "86Box-Enhancedの挿絵付き時代別PCプリセット",
+      "recipes": "86Box-Enhancedの無人OSインストールレシピ"
+    },
+    "statsNote": "{date}に各リポジトリで集計。"
+  },
+  "links": {
+    "contribute": "GitHubで貢献する"
+  },
+  "eightbit": {
+    "title": "Infinite 8-Bit",
+    "lede": "1977年から1992年のクラシック8ビットマイコン{machines}機種をWebAssemblyとWebGL2でブラウザ起動。{titles}本の厳選ソフトをすぐマウントできます。",
+    "timelineAlt": "Infinite 8-Bitの3Dタイムライン画面。1981年の机に置かれたBBC Micro Model Bと壁のカセットポスター、下部の年表スライダー。",
+    "timelineCaption": "3Dインタラクティブ年表：1977年から1992年をたどり、クリック一つで電源を入れられます。",
+    "libraryAlt": "Infinite 8-BitのCommodore 64のCRT画面の下に開いたパッケージ棚。The Last NinjaのほかImpossible Mission、Turrican II、Boulder Dash、Maniac Mansionが並ぶ。",
+    "libraryCaption": "パッケージ棚カルーセル：テープ、フロッピー、カートリッジをクリックしてCRT上でそのまま起動。",
+    "hardwareAlt": "Commodore 64のMachine Detailsドロワー。筐体とマザーボードの分解図、仕様一覧、The 8-Bit Guyのドキュメンタリーリンクを表示。",
+    "hardwareCaption": "ハードウェアの内部：マザーボード分解図、技術仕様、関連ドキュメンタリーを機種ごとに収録。",
+    "points": [
+      "Commodore PET/VIC-20/C64/C128、ZX81、ZX Spectrum、BBC Micro、Apple IIe、Atari 800XL、MSX1/MSX2、Amstrad CPC、TRS-80、ブラジル互換機時代（Unitron AP II / TK2000 II、Prológica CP-400 Color）まで20機種",
+      "立体モニタ枠と調整可能なWebGL2 CRTシェーダ、ドライブ駆動音、着脱できる拡張カード",
+      "ブラウザ内に空フロッピーやカセットを作成・保存し、クリップボードからBASICを貼り付け、3D反転キーボードでキー割り当て変更が可能",
+      "全機種を対象にしたJavaScriptテスト、WASMコアのスモークテスト、Chromiumでの実起動チェックで検証"
+    ],
+    "open": "infinite8bit.orgを開く"
+  },
+  "pc": {
+    "title": "Infinite PC",
+    "lede": "1981年から2000年のIBM互換PCをv86とPCemでブラウザ実行。設定済み展示{exhibits}種と準備済みディスク・CDイメージ{disks}枚を備えています。",
+    "timelineAlt": "Infinite PCの1995年3Dタイムライン。木製の机の上にベージュのWindows 95デスクトップPC、CRTモニタ、スピーカー、マウス、CDの束がある。",
+    "timelineCaption": "Infinite PCの1995年の机：Pentium 133をクリックするとブラウザ内でWindows 95が起動します。",
+    "drawerAlt": "Infinite PC内で動くWindows 3.1のProgram Managerと、Microsoft Word 2.0cの複数枚フロッピー交換画面を開いたSoftware libraryドロワー。",
+    "drawerCaption": "複数ディスク対応ドロワー：フロッピーやISOをマウントし、インストール中に差し替えて個人ハードディスクへ保存。",
+    "points": [
+      "PC DOS 1.00、Windows 1.01から2000、OS/2 Warp 3と4、Red Hat Linux 4.2、Linux-Mandrake 6.1、386BSD、FreeBSD 3.5.1、Solaris 2.6まで27展示",
+      "ブラウザ保存の個人ハードディスク、空フロッピー作成、複数ディスク交換、古いブラウザ向けFrogFindウェブブリッジ",
+      "73本のユニットテストと、全展示の起動・ログイン・着脱メディア・IndexedDB再開を確かめるChromium自動監査"
+    ],
+    "open": "infinitepc.orgを開く"
+  },
+  "mac": {
+    "title": "Infinite Mac（ホームラボ向けフォーク）",
+    "lede": "Infinite PCもInfinite 8-BitもMihai Parparita氏のInfinite Macに着想を得ています。私のフォークは自宅NASやDockerでの自前運用に対応させ、再現可能なビルドで歴史的OSを{extras}種追加しました。",
+    "catalogAlt": "Infinite Macのカタログ一覧。Mac OS 8.1、BeOS Release 3、MkLinux DR3、Mac OS 8.5、Mac OS 8.5.1にCustomizeとRunボタンが並ぶ。",
+    "catalogCaption": "自宅ホスト向けフォークの拡張カタログ。クラシックMac OS、BeOS、Unix系を並べて起動可能。",
+    "openstepAlt": "Infinite Macのブラウザエミュレータ上で動くOPENSTEP 4.1。File Viewerウィンドウ、Workspaceメニュー、NeXTドックを表示。",
+    "openstepCaption": "フォークのヘッドレスディスクビルダーで再現構築し、ブラウザで動くOPENSTEP 4.1。",
+    "points": [
+      "元のプラットフォームの功績はすべてMihai Parparita氏とinfinitemac.orgにあります",
+      "Cloudflare WorkersとR2の構成をローカルworkerdとDockerへ置き換え、自宅NASだけで全体をホスト可能",
+      "ヘッドレスビルダーで11の歴史的リリースを再現追加：A/UX 1.1.1〜3.1.1、OPENSTEP 4.1、MkLinux DR3、BeOS R4.5.1/4.5.2、Mac OS 8.5.1と9.2.1、NetBSD 1.6.2"
+    ],
+    "upstream": "infinitemac.orgを見る",
+    "fork": "GitHubのフォークを見る"
+  },
+  "box86": {
+    "title": "86Box-Enhanced",
+    "lede": "使いやすさ、ウィザード、自動化に絞った86Boxのフォークです。挿絵付きの時代別PC{presets}種から選び、非対応OSを自動で除外し、{recipes}本の無人レシピで作ったライブラリからすぐ起動できます。",
+    "computerAlt": "86Box-Enhancedウィザードのコンピュータ選択画面。1998年から1999年のPC一覧と、Pentium II 450 + Voodoo2 SLIの挿絵・詳細仕様を表示。",
+    "computerCaption": "ウィザード手順1：時代ごとのハードウェアと挿絵を備えた67種の厳選PCから選択。",
+    "osAlt": "86Box-EnhancedウィザードのOS選択画面。インストール済みのWindows 98 SE、Me、NT 4.0、2000、Red Hat Linuxが有効で、非対応OSはグレー表示。",
+    "osCaption": "ウィザード手順2：動かないOSは理由付きでグレー表示され、作成済みディスクは数秒で複製。",
+    "codeTitle": "Arch Linux（AUR）",
+    "points": [
+      "1981年IBM PCから2000年Celeron・Pentium II機まで、マザーボード・CPU・映像・音源・ドライブを組み合わせ済みの67プリセット",
+      "非対応OSは理由のツールチップ付きでグレーアウト。Download ROMsはSHA-256検証付きで86Box ROM一式をワンクリック取得",
+      "26本の無人レシピがDOS、Windows 1.0からXP、OS/2 Warp、BeOS、Red Hat Linuxを再利用ライブラリへ自動構築（16コア機で最大4並列、または必要時構築）",
+      "GitHub ReleasesでLinux x86_64/arm64用AppImage、Arch AURパッケージ、Windows x64ポータブルzipを配布"
+    ],
+    "releases": "リリースを入手",
+    "upstream": "本家86Box"
+  },
+  "testing": {
+    "title": "ここでAI自動化が効く理由",
+    "lede": "古いマシンを1台組むのは楽しい作業です。しかしコード変更のたびに100を超えるハードウェアとOSの組み合わせを確かめる作業こそ、人の根気ではなく自動テストが輝く場所です。",
+    "points": [
+      "Infinite 8-Bitは全20機種でWASMコアのスモークテスト、メディア形式テスト、ヘッドレスChromiumの起動確認を自動実行",
+      "Infinite PCは毎回クリーンなChromium環境で起動、ログイン、フロッピー・CD交換、DHCP通信、Blob形式IndexedDB再開を監査",
+      "86Box-Enhancedは26本の無人レシピとカタログ整合チェックで実インストールを通し、どのプリセットも初回から確実に起動",
+      "Infinite Macのヘッドレスビルダーは複数枚ディスクの古いUnixやMac OS構築を一回限りの手作業から再現スクリプトへ変換"
+    ]
+  },
+  "contribute": {
+    "title": "マシンを試してGitHubで貢献する",
+    "text": "このページのリポジトリはすべてオープンソースです。古いディスクが起動しない、キー配列がおかしい、追加したい名作タイトルがある、自分の環境で86Boxの新プリセットを試したいといった場合は、IssueやPull Requestを歓迎します。"
+  },
+  "next": [
+    {
+      "title": "ゲーム",
+      "text": "コードで管理するゲーム集とレースゲームランチャー。"
+    },
+    {
+      "title": "教育",
+      "text": "二言語対応の語学読書室とComputer Workshop。"
+    },
+    {
+      "title": "ワークフロー",
+      "text": "これらを構築・検証するエージェントとスキル。"
+    }
+  ]
+}

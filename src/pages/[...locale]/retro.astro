@@ -1,0 +1,141 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHero from '@/components/PageHero.astro';
+import Section from '@/components/Section.astro';
+import Shot from '@/components/Shot.astro';
+import Stats from '@/components/Stats.astro';
+import CodeBlock from '@/components/CodeBlock.astro';
+import Callout from '@/components/Callout.astro';
+import RepoMeta from '@/components/RepoMeta.astro';
+import NextPages from '@/components/NextPages.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { repoUrl } from '@/data/site';
+import { retroProjects, retroStats } from '@/data/retro';
+import { localePaths, useI18n, withText } from '@/i18n';
+import eightBitTimeline from '@/assets/img/shots/retro/infinite-8bit-timeline.jpg';
+import eightBitLibrary from '@/assets/img/shots/retro/infinite-8bit-library.jpg';
+import eightBitHardware from '@/assets/img/shots/retro/infinite-8bit-hardware.jpg';
+import pcTimeline from '@/assets/img/shots/retro/infinite-pc-timeline.jpg';
+import pcDrawer from '@/assets/img/shots/retro/infinite-pc-drawer.jpg';
+import macCatalog from '@/assets/img/shots/retro/infinite-mac-catalog.jpg';
+import macOpenstep from '@/assets/img/shots/retro/infinite-mac-openstep.jpg';
+import boxComputer from '@/assets/img/shots/retro/86box-computer.jpg';
+import boxOs from '@/assets/img/shots/retro/86box-os.jpg';
+export const getStaticPaths = localePaths;
+
+const { t, raw, date, number } = useI18n(Astro, 'retro');
+type Text = { title: string; text: string };
+const next = withText(
+  [{ hue: 'copper', href: '/games/' }, { hue: 'patina', href: '/education/' }, { hue: 'amethyst', href: '/workflow/' }] as const,
+  raw<Text[]>('next'),
+);
+---
+<Base title={t('meta.title')} description={t('meta.description')}>
+  <PageHero pavilion="retro" hue="cerulean" kicker={t('kicker.retro')} title={t('hero.title')} lede={t('hero.lede')}>
+    <a href={retroProjects.infinite8bit.url} class="btn btn-primary">{t('hero.primary')}</a>
+    <a href={retroProjects.infinitePc.url} class="btn btn-ghost">{t('hero.secondary')}</a>
+  </PageHero>
+
+  <Section title={t('story.title')} lede={t('story.lede')} hue="cerulean" fill id="story">
+    <div class="grid gap-10 lg:grid-cols-[1.2fr_1fr] items-start">
+      <div class="grid gap-4 text-[1.06rem]">
+        {raw<string[]>('story.paragraphs').map((p) => <p>{p}</p>)}
+      </div>
+      <div>
+        <Stats cols={2} items={[
+          { n: retroStats.eightBitMachines, label: t('story.stats.eightBit') },
+          { n: retroStats.pcExhibits, label: t('story.stats.pc') },
+          { n: retroStats.boxPresets, label: t('story.stats.presets') },
+          { n: retroStats.boxRecipes, label: t('story.stats.recipes') },
+        ]} />
+        <p class="mt-4 font-sign text-sm text-muted">{t('story.statsNote', { date: date(retroStats.readOn) })}</p>
+      </div>
+    </div>
+  </Section>
+
+  <Section title={t('eightbit.title')} lede={t('eightbit.lede', { machines: number(retroStats.eightBitMachines), titles: number(retroStats.eightBitTitles) })} hue="cerulean" tint id="infinite-8bit">
+    <Shot src={eightBitTimeline} alt={t('eightbit.timelineAlt')} caption={t('eightbit.timelineCaption')} zoom={false} />
+    <div class="mt-8 grid gap-8 lg:grid-cols-2 items-start">
+      <Shot src={eightBitLibrary} alt={t('eightbit.libraryAlt')} caption={t('eightbit.libraryCaption')} zoom={false} />
+      <Shot src={eightBitHardware} alt={t('eightbit.hardwareAlt')} caption={t('eightbit.hardwareCaption')} zoom={false} />
+    </div>
+    <div class="mt-10 grid gap-10 lg:grid-cols-[1.25fr_1fr] items-start">
+      <ul class="ticks">{raw<string[]>('eightbit.points').map((p) => <li>{p}</li>)}</ul>
+      <div class="grid gap-5 content-start">
+        <div class="flex flex-wrap gap-3">
+          <a href={retroProjects.infinite8bit.url} class="btn btn-primary">{t('eightbit.open')}</a>
+          <a href={repoUrl(retroProjects.infinite8bit.repo)} class="btn btn-ghost">{t('links.contribute')}</a>
+        </div>
+        <RepoMeta id={retroProjects.infinite8bit.repo} />
+      </div>
+    </div>
+  </Section>
+
+  <Section title={t('pc.title')} lede={t('pc.lede', { exhibits: number(retroStats.pcExhibits), disks: number(retroStats.pcDisks) })} hue="cerulean" id="infinite-pc">
+    <div class="grid gap-8 lg:grid-cols-2 items-start">
+      <Shot src={pcTimeline} alt={t('pc.timelineAlt')} caption={t('pc.timelineCaption')} zoom={false} />
+      <Shot src={pcDrawer} alt={t('pc.drawerAlt')} caption={t('pc.drawerCaption')} zoom={false} />
+    </div>
+    <div class="mt-10 grid gap-10 lg:grid-cols-[1.25fr_1fr] items-start">
+      <ul class="ticks">{raw<string[]>('pc.points').map((p) => <li>{p}</li>)}</ul>
+      <div class="grid gap-5 content-start">
+        <div class="flex flex-wrap gap-3">
+          <a href={retroProjects.infinitePc.url} class="btn btn-primary">{t('pc.open')}</a>
+          <a href={repoUrl(retroProjects.infinitePc.repo)} class="btn btn-ghost">{t('links.contribute')}</a>
+        </div>
+        <RepoMeta id={retroProjects.infinitePc.repo} />
+      </div>
+    </div>
+  </Section>
+
+  <Section title={t('mac.title')} lede={t('mac.lede', { extras: number(retroStats.macExtras) })} hue="cerulean" tint id="infinite-mac">
+    <div class="grid gap-8 lg:grid-cols-2 items-start">
+      <Shot src={macCatalog} alt={t('mac.catalogAlt')} caption={t('mac.catalogCaption')} zoom={false} />
+      <Shot src={macOpenstep} alt={t('mac.openstepAlt')} caption={t('mac.openstepCaption')} zoom={false} />
+    </div>
+    <div class="mt-10 grid gap-10 lg:grid-cols-[1.25fr_1fr] items-start">
+      <ul class="ticks">{raw<string[]>('mac.points').map((p) => <li>{p}</li>)}</ul>
+      <div class="grid gap-5 content-start">
+        <div class="flex flex-wrap gap-3">
+          <a href={retroProjects.infiniteMac.upstream} class="btn btn-primary">{t('mac.upstream')}</a>
+          <a href={repoUrl(retroProjects.infiniteMac.repo)} class="btn btn-ghost">{t('mac.fork')}</a>
+        </div>
+        <RepoMeta id={retroProjects.infiniteMac.repo} />
+      </div>
+    </div>
+  </Section>
+
+  <Section title={t('box86.title')} lede={t('box86.lede', { presets: number(retroStats.boxPresets), recipes: number(retroStats.boxRecipes) })} hue="cerulean" id="86box-enhanced">
+    <div class="grid gap-8 lg:grid-cols-2 items-start">
+      <Shot src={boxComputer} alt={t('box86.computerAlt')} caption={t('box86.computerCaption')} zoom={false} />
+      <Shot src={boxOs} alt={t('box86.osAlt')} caption={t('box86.osCaption')} zoom={false} />
+    </div>
+    <div class="mt-10 grid gap-10 lg:grid-cols-[1.2fr_1fr] items-start">
+      <ul class="ticks">{raw<string[]>('box86.points').map((p) => <li>{p}</li>)}</ul>
+      <div class="grid gap-5 content-start">
+        <CodeBlock title={t('box86.codeTitle')} code={retroProjects.box86Enhanced.aurInstall} />
+        <div class="flex flex-wrap gap-3">
+          <a href={retroProjects.box86Enhanced.releases} class="btn btn-primary">{t('box86.releases')}</a>
+          <a href={repoUrl(retroProjects.box86Enhanced.repo)} class="btn btn-ghost">{t('links.contribute')}</a>
+          <a href={retroProjects.box86Enhanced.upstream} class="btn btn-ghost">{t('box86.upstream')}</a>
+        </div>
+        <RepoMeta id={retroProjects.box86Enhanced.repo} />
+      </div>
+    </div>
+  </Section>
+
+  <Section title={t('testing.title')} lede={t('testing.lede')} hue="cerulean" ink id="automation">
+    <ul class="ticks grid gap-4 md:grid-cols-2 !gap-x-12">
+      {raw<string[]>('testing.points').map((p) => <li>{p}</li>)}
+    </ul>
+  </Section>
+
+  <section class="wrap">
+    <Callout title={t('contribute.title')} hue="cerulean">
+      <p>{t('contribute.text')}</p>
+    </Callout>
+  </section>
+
+  <NextPages title={t('next.title')} items={next} />
+  <CtaBand />
+</Base>

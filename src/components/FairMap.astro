@@ -20,13 +20,17 @@ const S = (k: string) => t(`map.places.${k}.note`);
       </g>
       <ellipse class="rail" cx="600" cy="300" rx="310" ry="150" aria-hidden="true" />
       <g class="walks" aria-hidden="true">
-        <path d="M600 300 L 600 120 M600 300 L 245 165 M600 300 L 955 165 M600 300 L 200 330 M600 300 L 1000 330 M600 300 L 230 470 M600 300 L 970 470 M600 300 L 600 500" />
+        <path d="M600 300 L 600 120 M600 300 L 405 95 M600 300 L 245 165 M600 300 L 955 165 M600 300 L 200 330 M600 300 L 1000 330 M600 300 L 230 470 M600 300 L 970 470 M600 300 L 485 510 M600 300 L 710 510" />
       </g>
 
       <a href={href('/book/')} data-hue="jade">
         <path class="pav" d="M560 125 V 62 L 575 48 V 24 L 600 6 L 625 24 V 48 L 640 62 V 125 Z" />
         <path class="fin" d="M552 125 L 560 70 L 560 125Z M648 125 L 640 70 L 640 125Z" />
         <text class="name" x="662" y="62">{L('book')}</text><text class="note" x="662" y="82">{S('book')}</text>
+      </a>
+      <a href={href('/education/')} data-hue="patina">
+        <path class="pav" d="M372 104 V 66 L 405 46 L 438 66 V 104 Z" /><path class="fin" d="M388 104 V 78 H 422 V 104 Z" />
+        <text class="name" x="358" y="68" text-anchor="end">{L('schoolhouse')}</text><text class="note" x="358" y="88" text-anchor="end">{S('schoolhouse')}</text>
       </a>
       <a href={href('/agi/')} data-hue="pennant" aria-label={tc('nav.agi.label')}><path class="pav" d="M140 190 V 142 A 24 24 0 0 1 188 142 V 190 Z" /></a>
       <a href={href('/limits/')} data-hue="cerulean" aria-label={tc('nav.limits.label')}><path class="pav" d="M193 190 V 128 A 29 29 0 0 1 251 128 V 190 Z" /></a>
@@ -53,15 +57,19 @@ const S = (k: string) => t(`map.places.${k}.note`);
         <text class="name" x="80" y="530">{L('control')}</text><text class="note" x="80" y="550">{S('control')}</text>
       </a>
       <a href={href('/games/')} data-hue="copper">
-        <circle class="pav" cx="600" cy="510" r="32" /><circle class="core" cx="600" cy="510" r="13" />
-        <text class="name" x="648" y="505">{L('arcade')}</text><text class="note" x="648" y="525">{S('arcade')}</text>
+        <circle class="pav" cx="485" cy="510" r="30" /><circle class="core" cx="485" cy="510" r="12" />
+        <text class="name" x="442" y="505" text-anchor="end">{L('arcade')}</text><text class="note" x="442" y="525" text-anchor="end">{S('arcade')}</text>
+      </a>
+      <a href={href('/retro/')} data-hue="cerulean">
+        <rect class="pav" x="676" y="482" width="68" height="44" rx="4" /><rect class="core" x="688" y="492" width="44" height="24" rx="2" /><path class="fin" d="M686 530 h48 v6 h-48z" />
+        <text class="name" x="758" y="505">{L('museum')}</text><text class="note" x="758" y="525">{S('museum')}</text>
       </a>
       <a href={href('/#follow')}>
         <circle class="plaza" cx="600" cy="300" r="56" />
         <text class="plaza-num" x="600" y="317" text-anchor="middle">42</text>
         <text class="note" x="600" y="380" text-anchor="middle">{L('plaza')}</text>
       </a>
-      <g class="flags" aria-hidden="true"><path d="M360 570 v-40 l18 8 -18 8z" /><path d="M420 570 v-40 l18 8 -18 8z" /><path d="M780 570 v-40 l18 8 -18 8z" /><path d="M840 570 v-40 l18 8 -18 8z" /></g>
+      <g class="flags" aria-hidden="true"><path d="M310 572 v-34 l16 7 -16 7z" /><path d="M582 572 v-34 l16 7 -16 7z" /><path d="M880 572 v-34 l16 7 -16 7z" /></g>
     </svg>
   </nav>
   <p class="map-note">{t('map.note')}</p>

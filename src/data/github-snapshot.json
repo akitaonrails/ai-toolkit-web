@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-20T19:31:18.000Z",
+  "fetchedAt": "2026-12-26T17:43:27.563Z",
   "repos": {
     "usagebar": {
-      "stars": 841,
+      "stars": 856,
       "language": "Rust",
       "license": "MIT",
       "release": {
-        "tag": "v1.61.0",
-        "date": "2026-12-19T14:49:34Z"
+        "tag": "v1.63.0",
+        "date": "2026-12-25T03:52:38Z"
       }
     },
     "ghpending": {
@@ -24,32 +24,32 @@
       "language": "Rust",
       "license": "MIT",
       "release": {
-        "tag": "v0.16.0",
-        "date": "2026-11-02T18:07:10Z"
+        "tag": "v0.17.0",
+        "date": "2026-12-25T16:36:25Z"
       }
     },
     "skills": {
-      "stars": 361,
+      "stars": 384,
       "language": "Python",
       "license": null,
       "release": null
     },
     "memory": {
-      "stars": 17192,
+      "stars": 17336,
       "language": "Rust",
       "license": "MIT",
       "release": {
-        "tag": "v3.7.5",
-        "date": "2026-12-12T16:35:52Z"
+        "tag": "v3.8.2",
+        "date": "2026-12-25T05:44:51Z"
       }
     },
     "jail": {
-      "stars": 1585,
+      "stars": 1604,
       "language": "Rust",
       "license": "GPL-3.0",
       "release": {
-        "tag": "v3.10.0",
-        "date": "2026-12-19T14:22:24Z"
+        "tag": "v3.10.2",
+        "date": "2026-12-25T03:22:50Z"
       }
     },
     "benchmark": {
@@ -59,7 +59,7 @@
       "release": null
     },
     "distrobox": {
-      "stars": 513,
+      "stars": 515,
       "language": "Shell",
       "license": null,
       "release": null
@@ -74,7 +74,7 @@
       }
     },
     "frankmd": {
-      "stars": 595,
+      "stars": 601,
       "language": "JavaScript",
       "license": null,
       "release": {
@@ -83,12 +83,12 @@
       }
     },
     "sherlock": {
-      "stars": 314,
+      "stars": 316,
       "language": "Rust",
       "license": "GPL-3.0",
       "release": {
-        "tag": "v0.8.3",
-        "date": "2026-12-14T14:19:56Z"
+        "tag": "v0.8.4",
+        "date": "2026-12-25T15:58:20Z"
       }
     },
     "yomik": {
@@ -96,12 +96,12 @@
       "language": "Python",
       "license": "AGPL-3.0",
       "release": {
-        "tag": "v2.1.1",
-        "date": "2026-12-14T14:32:58Z"
+        "tag": "v2.1.2",
+        "date": "2026-12-25T15:38:51Z"
       }
     },
     "mega": {
-      "stars": 93,
+      "stars": 95,
       "language": "Rust",
       "license": "AGPL-3.0",
       "release": {
@@ -110,7 +110,7 @@
       }
     },
     "karaoke": {
-      "stars": 91,
+      "stars": 93,
       "language": "Dart",
       "license": null,
       "release": {
@@ -155,7 +155,7 @@
       }
     },
     "go": {
-      "stars": 27,
+      "stars": 29,
       "language": "JavaScript",
       "license": "MIT",
       "release": {
@@ -186,8 +186,8 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "release": {
-        "tag": "v0.18.0",
-        "date": "2026-12-20T15:21:41Z"
+        "tag": "v0.20.0",
+        "date": "2026-12-22T18:04:32Z"
       }
     },
     "launcherRadMobile": {
@@ -200,21 +200,21 @@
       }
     },
     "launcherInitialD": {
-      "stars": 58,
+      "stars": 63,
       "language": "Rust",
       "license": "GPL-3.0",
       "release": {
-        "tag": "v0.10.1",
-        "date": "2026-12-20T16:01:54Z"
+        "tag": "v0.11.1",
+        "date": "2026-12-25T04:16:16Z"
       }
     },
     "launcherSega": {
-      "stars": 18,
+      "stars": 19,
       "language": "Rust",
       "license": "GPL-3.0",
       "release": {
-        "tag": "v0.10.1",
-        "date": "2026-12-20T16:18:30Z"
+        "tag": "v0.11.1",
+        "date": "2026-12-25T04:22:47Z"
       }
     },
     "launcherNintendo": {
@@ -227,30 +227,30 @@
       }
     },
     "launcherWangan": {
-      "stars": 19,
+      "stars": 20,
       "language": "Rust",
       "license": "GPL-3.0",
       "release": {
-        "tag": "v0.10.1",
-        "date": "2026-12-20T15:53:09Z"
+        "tag": "v0.11.0",
+        "date": "2026-12-22T13:22:54Z"
       }
     },
     "launcherScreamer": {
-      "stars": 14,
+      "stars": 16,
       "language": "Rust",
       "license": "Apache-2.0",
       "release": {
-        "tag": "v0.9.3",
-        "date": "2026-12-06T19:16:59Z"
+        "tag": "v0.10.0",
+        "date": "2026-12-25T04:16:23Z"
       }
     },
     "launcherCmr1": {
-      "stars": 34,
+      "stars": 35,
       "language": "Rust",
       "license": "Apache-2.0",
       "release": {
-        "tag": "v0.13.1",
-        "date": "2026-12-19T15:46:32Z"
+        "tag": "v0.13.2",
+        "date": "2026-12-21T20:48:33Z"
       }
     },
     "cmr1Recomp": {
@@ -263,7 +263,7 @@
       }
     },
     "launcherCmr3": {
-      "stars": 24,
+      "stars": 25,
       "language": "Rust",
       "license": "Apache-2.0",
       "release": {
@@ -272,7 +272,7 @@
       }
     },
     "launcherCmr4": {
-      "stars": 18,
+      "stars": 19,
       "language": "Rust",
       "license": "Apache-2.0",
       "release": {
@@ -281,7 +281,7 @@
       }
     },
     "launcherCmr2005": {
-      "stars": 13,
+      "stars": 14,
       "language": "Rust",
       "license": "Apache-2.0",
       "release": {
@@ -290,12 +290,12 @@
       }
     },
     "launcherOutrun": {
-      "stars": 47,
+      "stars": 52,
       "language": "Rust",
       "license": "Apache-2.0",
       "release": {
-        "tag": "v0.6.1",
-        "date": "2026-12-20T15:20:28Z"
+        "tag": "v0.8.0",
+        "date": "2026-12-22T21:06:23Z"
       }
     },
     "launcherDirt": {
@@ -308,7 +308,7 @@
       }
     },
     "launcherSegaRally": {
-      "stars": 23,
+      "stars": 26,
       "language": "Rust",
       "license": "Apache-2.0",
       "release": {
@@ -323,6 +323,57 @@
       "release": {
         "tag": "v0.2.1",
         "date": "2026-11-21T04:16:50Z"
+      }
+    },
+    "frankJapanese": {
+      "stars": 9,
+      "language": "JavaScript",
+      "license": null,
+      "release": null
+    },
+    "frankKorean": {
+      "stars": 16,
+      "language": "JavaScript",
+      "license": null,
+      "release": null
+    },
+    "frankMandarin": {
+      "stars": 3,
+      "language": "CSS",
+      "license": null,
+      "release": null
+    },
+    "frankWorkshop": {
+      "stars": 29,
+      "language": "JavaScript",
+      "license": null,
+      "release": null
+    },
+    "infinite8bit": {
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "AGPL-3.0",
+      "release": null
+    },
+    "infinitePc": {
+      "stars": 19,
+      "language": "JavaScript",
+      "license": "AGPL-3.0",
+      "release": null
+    },
+    "infiniteMac": {
+      "stars": 4,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "release": null
+    },
+    "box86Enhanced": {
+      "stars": 4,
+      "language": "C",
+      "license": "GPL-2.0",
+      "release": {
+        "tag": "v7.0.r30447.ga6d16dfb6",
+        "date": "2026-12-25T23:25:19Z"
       }
     }
   }

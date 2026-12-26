@@ -223,12 +223,16 @@
   "map": {
     "title": "O mapa da feira",
     "lede": "Cada página deste site é um pavilhão. As informações ficam na Praça 42, no meio. Onde mais seria.",
-    "alt": "Um mapa do site desenhado como um parque de exposições dos anos 1960: caminhos saem da Praça 42, no meio, para a Torre do Livro, o Salão das Opiniões, o Salão das Máquinas, a Oficina, a Torre de Transmissão, a Casa da Imprensa, a Sala de Controle e o Fliperama, com um monotrilho em volta e uma lagoa.",
+    "alt": "Um mapa do site desenhado como um parque de exposições dos anos 1960: caminhos saem da Praça 42, no meio, para a Torre do Livro, a Escola, o Salão das Opiniões, o Salão das Máquinas, a Oficina, a Torre de Transmissão, a Casa da Imprensa, a Sala de Controle, o Fliperama e o Museu Retrô, com um monotrilho em volta e uma lagoa.",
     "note": "O mapa rola para os lados; todo pavilhão também está no menu.",
     "places": {
       "book": {
         "name": "Torre do Livro",
         "note": "Competent Enough, de graça"
+      },
+      "schoolhouse": {
+        "name": "A Escola",
+        "note": "Idiomas e oficina infantil"
       },
       "opinions": {
         "name": "Salão das Opiniões",
@@ -257,6 +261,10 @@
       "arcade": {
         "name": "O Fliperama",
         "note": "Jogos, fora do expediente"
+      },
+      "museum": {
+        "name": "Museu Retrô",
+        "note": "8 bits, PCs e 86Box"
       },
       "plaza": {
         "name": "Informações"

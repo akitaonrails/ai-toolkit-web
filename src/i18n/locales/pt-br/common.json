@@ -57,6 +57,14 @@
       "label": "Games",
       "note": "Minha coleção de games como código, no Omarchy"
     },
+    "retro": {
+      "label": "Retrô",
+      "note": "Museus no navegador para 8 bits, PC e Mac, mais 86Box-Enhanced"
+    },
+    "education": {
+      "label": "Educação",
+      "note": "Leitura em japonês, coreano e mandarim, e Oficina do Computador"
+    },
     "follow": {
       "label": "Me siga"
     },
@@ -102,6 +110,8 @@
     "newsletter": "Newsletter",
     "podcasts": "Podcasts",
     "games": "Fora do expediente",
+    "retro": "Computação retrô",
+    "education": "Educação",
     "setup": "Setup"
   },
   "code": {

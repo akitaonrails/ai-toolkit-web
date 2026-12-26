@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Computación retro: 8 bits, PCs y 86Box",
+    "description": "Infinite 8-Bit, Infinite PC, mi fork de Infinite Mac y 86Box-Enhanced: equipos clásicos preconfigurados y verificados con cientos de pruebas."
+  },
+  "hero": {
+    "title": "Las computadoras que no pude comprar de niño, todas encendidas a la vez.",
+    "lede": "Museos en el navegador para microcomputadoras de 8 bits, PCs IBM clásicos y Macs antiguos, además de un fork de 86Box con asistente y recetas automáticas de instalación. Pensado para hacer clic en una máquina y usarla en vez de pelear con archivos de BIOS todo el fin de semana.",
+    "primary": "Abrir Infinite 8-Bit",
+    "secondary": "Abrir Infinite PC"
+  },
+  "story": {
+    "title": "De desear un TK2000 a automatizar cada emulador",
+    "lede": "Cuando era niño en Brasil, siempre quise un TK2000 o un CP 400. No podía pagarlo. Hoy puedo abrir una pestaña del navegador y jugar con todas esas máquinas una al lado de la otra.",
+    "paragraphs": [
+      "Creciendo durante la reserva de mercado en Brasil, equipos como el Microdigital TK2000 y el Prológica CP 400 Color eran sueños detrás de un escaparate. Los emuladores trajeron esas máquinas de vuelta, pero configurar a mano decenas de ROMs, tiempos de memoria, formatos de disquete y sistemas operativos seguía siendo lento y frágil.",
+      "Los agentes de código con IA cambiaron la economía de ese trabajo. En lugar de retocar un archivo de configuración a la vez, puedo escribir instaladores desatendidos y cientos de pruebas reales automatizadas que arrancan cada emulador en cada configuración en Chromium headless o en 86Box, verifican teclado, discos extraíbles y persistencia y atrapan regresiones antes de publicar."
+    ],
+    "stats": {
+      "eightBit": "sistemas clásicos de 8 bits en Infinite 8-Bit",
+      "pc": "exhibiciones de PC en el navegador en Infinite PC (1981 a 2000)",
+      "presets": "PCs de época ilustrados en 86Box-Enhanced",
+      "recipes": "recetas automáticas de instalación de SO en 86Box-Enhanced"
+    },
+    "statsNote": "Contados en los repositorios el {date}."
+  },
+  "links": {
+    "contribute": "Contribuir en GitHub"
+  },
+  "eightbit": {
+    "title": "Infinite 8-Bit",
+    "lede": "Arranca {machines} microcomputadoras clásicas de 8 bits de 1977 a 1992 directo en tu navegador con WebAssembly y WebGL2, con {titles} títulos curados listos para montar.",
+    "timelineAlt": "Línea de tiempo interactiva 3D de Infinite 8-Bit mostrando un BBC Micro Model B sobre un escritorio de 1981 con un póster de casete en la pared y selector temporal abajo.",
+    "timelineCaption": "La línea de tiempo 3D: recorre de 1977 a 1992 y haz clic en cualquier microcomputadora para encenderla.",
+    "libraryAlt": "Pantalla CRT del Commodore 64 en Infinite 8-Bit con el estante de portadas abierto debajo, mostrando The Last Ninja montado junto a Impossible Mission, Turrican II, Boulder Dash y Maniac Mansion.",
+    "libraryCaption": "Estantes de portadas: haz clic en cualquier cinta, disquete o cartucho para montarlo y arrancarlo en el CRT.",
+    "hardwareAlt": "Panel de detalles de máquina del Commodore 64 con vista despiezada del chasis y la placa base, especificaciones técnicas y enlaces a documentales de The 8-Bit Guy.",
+    "hardwareCaption": "Por dentro del hardware: placas base despiezadas, especificaciones y documentales curados de cada máquina.",
+    "points": [
+      "20 microcomputadoras incluyendo Commodore PET, VIC-20, C64, C128, ZX81, ZX Spectrum, BBC Micro, Apple IIe, Atari 800XL, MSX1, MSX2, Amstrad CPC, TRS-80 y la era de los clones brasileños (Unitron AP II / TK2000 II y Prológica CP-400 Color)",
+      "Marcos de monitor 3D con shader CRT WebGL2 personalizable, sonido mecánico de unidades y tarjetas de expansión activables",
+      "Formatea y guarda tus propios disquetes y casetes en blanco en el navegador, pega programas BASIC desde el portapapeles y remapea teclas en un teclado visual 3D",
+      "Verificado con pruebas automatizadas en JavaScript, núcleos WASM y arranque real en Chromium para cada sistema"
+    ],
+    "open": "Abrir infinite8bit.org"
+  },
+  "pc": {
+    "title": "Infinite PC",
+    "lede": "PCs clásicos compatibles con IBM de 1981 a 2000 en el navegador con v86 y PCem: {exhibits} máquinas configuradas y {disks} imágenes preparadas de disquetes y CDs.",
+    "timelineAlt": "Línea de tiempo 3D de Infinite PC en 1995 mostrando un PC beige con Windows 95, monitor CRT, altavoz, ratón y pila de CDs sobre un escritorio de madera.",
+    "timelineCaption": "El escritorio de 1995 en Infinite PC: haz clic en el Pentium 133 para arrancar Windows 95 en tu navegador.",
+    "drawerAlt": "Administrador de Programas de Windows 3.1 corriendo en Infinite PC con la gaveta de biblioteca de software abierta en Microsoft Word 2.0c y su cambiador de disquetes.",
+    "drawerCaption": "Gaveta de software multidisco: monta disquetes e ISOs, cambia discos durante la instalación y conserva tus cambios en un disco duro personal.",
+    "points": [
+      "27 exhibiciones desde PC DOS 1.00, Windows 1.01 a 2000, OS/2 Warp 3 y 4, Red Hat Linux 4.2, Linux-Mandrake 6.1, 386BSD, FreeBSD 3.5.1 y Solaris 2.6",
+      "Disco duro personal guardado en el navegador, creador de disquetes en blanco, cambiador multidisco y puente web FrogFind para navegadores clásicos",
+      "Respaldado por 73 pruebas unitarias y una auditoría automatizada en Chromium que comprueba arranque, inicio de sesión, medios extraíbles y reanudación en IndexedDB"
+    ],
+    "open": "Abrir infinitepc.org"
+  },
+  "mac": {
+    "title": "Infinite Mac (fork para homelab)",
+    "lede": "Tanto Infinite PC como Infinite 8-Bit se inspiraron en el Infinite Mac de Mihai Parparita. Mi fork lo adapta para alojarlo en un NAS casero o Docker y añade {extras} sistemas históricos construidos de forma reproducible.",
+    "catalogAlt": "Cuadrícula de catálogo de Infinite Mac mostrando Mac OS 8.1, BeOS Release 3, MkLinux DR3, Mac OS 8.5 y Mac OS 8.5.1 con botones Customize y Run.",
+    "catalogCaption": "El catálogo ampliado en mi fork autoalojado, con Mac OS clásico, BeOS y sistemas Unix.",
+    "openstepAlt": "OPENSTEP 4.1 corriendo dentro del emulador de navegador de Infinite Mac, mostrando File Viewer, el menú Workspace y los iconos del dock NeXT.",
+    "openstepCaption": "OPENSTEP 4.1 corriendo en el navegador, generado de forma reproducible por el constructor headless de discos del fork.",
+    "points": [
+      "Todo el crédito de la plataforma original corresponde a Mihai Parparita y a infinitemac.org",
+      "Reemplaza el flujo de Cloudflare Workers y R2 por workerd local y Docker para alojar toda la biblioteca en tu propio NAS",
+      "Los constructores headless de discos añaden de forma reproducible 11 lanzamientos históricos: A/UX 1.1.1 a 3.1.1, OPENSTEP 4.1, MkLinux DR3, BeOS R4.5.1 y 4.5.2, Mac OS 8.5.1 y 9.2.1, y NetBSD 1.6.2"
+    ],
+    "upstream": "Visitar infinitemac.org",
+    "fork": "Mi fork en GitHub"
+  },
+  "box86": {
+    "title": "86Box-Enhanced",
+    "lede": "Mi fork de 86Box enfocado en la facilidad de uso, asistentes y automatización. Elige uno de {presets} PCs de época ilustrados, deja que el Asistente desactive los sistemas incompatibles y arranca desde una biblioteca creada por {recipes} recetas automáticas.",
+    "computerAlt": "Pantalla del Asistente de 86Box-Enhanced titulada Choose a computer, listando escritorios de 1998 a 1999 con un Pentium II 450 + Voodoo2 SLI ilustrado y sus especificaciones de hardware.",
+    "computerCaption": "Paso 1 del Asistente: elige entre 67 PCs de época curados, cada uno con su hardware fiel e ilustración propia.",
+    "osAlt": "Pantalla del Asistente de 86Box-Enhanced titulada Choose an operating system, resaltando Windows 98 SE, Me, NT 4.0, 2000 y Red Hat Linux preinstalados y atenuando sistemas incompatibles.",
+    "osCaption": "Paso 2 del Asistente: los sistemas incompatibles se atenúan con explicaciones y los discos listos se clonan en segundos.",
+    "codeTitle": "Arch Linux (AUR)",
+    "points": [
+      "67 presets de PCs fieles a su época, desde el IBM PC de 1981 hasta equipos Celeron y Pentium II del 2000, con placa base, CPU, video, sonido y unidades ya combinados",
+      "Los sistemas incompatibles se atenúan con notas que explican por qué, y Download ROMs descarga el conjunto fijado de ROMs de 86Box con verificación SHA-256 en un clic",
+      "26 recetas desatendidas instalan DOS, Windows 1.0 a XP, OS/2 Warp, BeOS y Red Hat Linux automáticamente en una biblioteca reutilizable, hasta cuatro en paralelo en equipos de 16 núcleos o bajo demanda",
+      "AppImages precompilados para Linux x86_64 y arm64, paquetes en Arch AUR y zip portátil para Windows x64 en GitHub Releases"
+    ],
+    "releases": "Descargar versiones",
+    "upstream": "86Box original"
+  },
+  "testing": {
+    "title": "Por qué la automatización con IA importa aquí",
+    "lede": "Configurar una máquina antigua es entretenido. Verificar más de cien combinaciones de hardware y sistema operativo tras cada cambio de código es donde se agota la paciencia humana y brillan las pruebas automatizadas.",
+    "points": [
+      "Infinite 8-Bit ejecuta pruebas rápidas de núcleos WASM, suites de formatos de medios y verificaciones de arranque en Chromium headless en los 20 sistemas",
+      "Infinite PC audita cada exhibición en un contexto limpio de Chromium para comprobar arranque, inicio de sesión, cambios de disquete y CD, red DHCP y reanudación en IndexedDB con Blob",
+      "86Box-Enhanced ejecuta instalaciones reales de extremo a extremo con 26 recetas desatendidas y verificaciones de compatibilidad de catálogo para que cada preset arranque a la primera",
+      "Los constructores headless de Infinite Mac convierten instalaciones históricas de múltiples discos en scripts repetibles en lugar de imágenes manuales irrepetibles"
+    ]
+  },
+  "contribute": {
+    "title": "Prueba una máquina y contribuye en GitHub",
+    "text": "Todos los repositorios de esta página son de código abierto. Si un disco antiguo falla al arrancar, un mapa de teclado se siente raro, conoces un título clásico brasileño o internacional digno de indexar o quieres probar un nuevo preset de 86Box en tu equipo, abre un issue o envía un pull request."
+  },
+  "next": [
+    {
+      "title": "Juegos",
+      "text": "Mi colección de juegos como código y mis lanzadores de carreras."
+    },
+    {
+      "title": "Educación",
+      "text": "Salas de lectura bilingües y Computer Workshop."
+    },
+    {
+      "title": "El flujo de trabajo",
+      "text": "Los agentes y skills que construyen y prueban estos repos."
+    }
+  ]
+}
