@@ -14,8 +14,9 @@ const { t, date, number } = useI18n(Astro, 'podcasts');
 const talks = new Set(['U3bZavG8qQY']);
 // schema.org VideoObject for each appearance, so search engines can show them as videos.
 const toIso = (d: string) => { const p = d.split(':').map(Number); const [h, m, s] = p.length === 3 ? p : [0, ...p]; return `PT${h ? `${h}H` : ''}${m}M${s}S`; };
+const toUploadDate = (d: string) => (d.includes('T') ? d : `${d}T00:00:00-03:00`);
 const schema = [{ '@type': 'ItemList', itemListElement: [...videos.tv, ...videos.appearances].map((v, i) => ({ '@type': 'ListItem', position: i + 1, item: {
-  '@type': 'VideoObject', name: v.title, description: t(`items.${v.id}`), uploadDate: v.date, duration: toIso(v.duration),
+  '@type': 'VideoObject', name: v.title, description: t(`items.${v.id}`), uploadDate: toUploadDate(v.date), duration: toIso(v.duration),
   thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}`,
 } })) }];
 const compact = (n: number) => number(n, { notation: 'compact', maximumFractionDigits: 1 });
