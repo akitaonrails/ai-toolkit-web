@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "title": "2026년 GitHub 공개 프로젝트 89개",
+    "description": "2026년에 GitHub에 공개한 모든 저장소와 유지보수 포크를 8개 분야로 정리하고 각 프로젝트마다 짧은 설명을 붙였습니다."
+  },
+  "hero": {
+    "title": "2026년에 GitHub에 올린 모든 프로젝트.",
+    "lede": "2026년 한 해 동안 github.com/akitaonrails에서 만든 공개 프로젝트와 유지보수 포크를 분야별로 정리하고, 각각 한 줄 설명을 달아 둔 목록입니다.",
+    "primary": "카탈로그 보기",
+    "secondary": "GitHub 전체 저장소"
+  },
+  "overview": {
+    "title": "에이전트와 함께 만든 한 해",
+    "lede": "매일 쓰는 개발 도구와 자체 호스팅 앱부터 레이싱 런처, 레트로 컴퓨터 박물관, 언어 읽기 방, 벤치마크까지.",
+    "stats": {
+      "repos": "2026년 공개 프로젝트 (원본 {originals}개, 유지보수 포크 {forks}개)",
+      "categories": "한 해 작업을 묶은 카테고리",
+      "stars": "이 저장소들의 총 스타 수",
+      "languages": "주요 프로그래밍 언어"
+    },
+    "statsNote": "{date} 기준 GitHub 공개 API에서 집계했습니다. 비공개 저장소와 수정 없는 업스트림 미러는 제외했습니다."
+  },
+  "filter": {
+    "jumpLabel": "카테고리로 이동",
+    "label": "프로젝트 필터",
+    "placeholder": "이름, 언어, 주제로 필터링...",
+    "showingAll": "전체 {n}개 프로젝트 표시 중",
+    "showingMatch": "일치하는 프로젝트 {n}개 표시 중",
+    "empty": "일치하는 프로젝트가 없습니다"
+  },
+  "categoryCount": "{n}개 프로젝트",
+  "starsLabel": "GitHub 스타 {n}개",
+  "forkTag": "포크",
+  "categories": {
+    "agents": {
+      "title": "AI 에이전트, 메모리, 일상 도구",
+      "lede": "매일 쓰는 샌드박스, 장기 메모리, 할당량 모니터, 터미널 대시보드, 로컬 AI 실행 도구들.",
+      "more": "워크플로 보기"
+    },
+    "frank": {
+      "title": "Frank 앱과 자체 호스팅 유틸리티",
+      "lede": "메모장부터 만화 리더와 노래방까지, 제 일상 불편을 해결하려고 만든 작은 앱과 CLI 도구들.",
+      "more": "Frank 전시관 보기"
+    },
+    "gaming": {
+      "title": "게임, 런처, 역컴파일 실험",
+      "lede": "Ansible 게임 컨테이너, 공개 레이싱 및 아케이드 런처 13종, 런처 SDK, 게임 이식과 에뮬레이터 수정.",
+      "more": "게임 전시관 보기"
+    },
+    "retro": {
+      "title": "레트로 컴퓨팅과 에뮬레이터",
+      "lede": "8비트 컴퓨터, 클래식 PC, 옛 Mac을 돌리는 브라우저 박물관과 자동화한 86Box 포크.",
+      "more": "레트로 컴퓨팅 보기"
+    },
+    "education": {
+      "title": "교육과 언어 학습",
+      "lede": "학습 속도 음성이 붙은 이중 언어 동화책 읽기 방과 부모가 아이와 함께 쓰는 컴퓨터 공방.",
+      "more": "교육 페이지 보기"
+    },
+    "benchmarks": {
+      "title": "벤치마크, 연구, 앱 감사",
+      "lede": "LLM 코딩 및 비코딩 벤치마크, 소형 모델 학습 실험, 인기 모바일 앱의 개인정보 역공학 감사.",
+      "more": "블로그와 벤치마크 보기"
+    },
+    "desktop": {
+      "title": "Linux 데스크톱, 언어, 라이브러리",
+      "lede": "Omarchy 실험, Linux에서 macOS 앱 실행, 실험 언어, 터미널 UI 라이브러리, 패키지 탭.",
+      "more": "작업 환경 보기"
+    },
+    "sites": {
+      "title": "책, 강연 슬라이드, 웹사이트",
+      "lede": "무료 책 저장소, 콘퍼런스 기조연설 슬라이드, 국가별 통계 대시보드, 각 프로젝트 공식 사이트.",
+      "more": "무료 책 읽기"
+    }
+  },
+  "repos": {
+    "ai-memory": "코딩 에이전트를 위한 장기 위키 메모리와 에이전트 간 인계 도구.",
+    "ai-jail": "AI 코딩 에이전트를 안전한 경계 안에서 실행하는 경량 OS 샌드박스.",
+    "ai-usagebar": "38개 AI 제공자의 할당량과 초기화 시각을 보여 주는 상단 바, TUI, 트레이 앱.",
+    "my-skills": "PR 감사, 이슈 정리, 릴리스를 자동화하는 개인 에이전트 스킬 모음.",
+    "FrankClaw": "OpenClaw를 Rust로 이식 중인 프로젝트.",
+    "clock-tui": "NERV 테마와 명령어 위젯을 갖춘 유지보수 터미널 시계 대시보드.",
+    "ghpending": "추적 중인 저장소의 열린 PR, 이슈, 경고를 모아 주는 Rust CLI.",
+    "distrobox-llm": "호스트에서 CUDA와 로컬 LLM 패키지를 격리하는 Distrobox 컨테이너.",
+    "google-calendar-tui": "GNOME 계정과 연동해 다가오는 Google 캘린더 일정을 보여 주는 TUI.",
+    "aitrepreneur-docker": "Aitrepreneur의 로컬 AI 레시피를 자동화한 Docker 빌드 모음.",
+    "frank-media-generation": "로컬 이미지 생성 모델용 자체 호스팅 Rust 웹 UI.",
+    "ComfyUI-Easy-Install": "Arch Linux 설치 스크립트를 추가한 포터블 ComfyUI 설치기 포크.",
+    "FrankMD": "자체 호스팅 Rails 마크다운 편집기 및 노트 정리 도구.",
+    "frank_investigator": "기사 편향성과 주장을 점검하는 실험적 뉴스 감사 앱.",
+    "FrankSherlock": "AI 분류로 사진과 파일을 시각 설명으로 찾는 로컬 검색기.",
+    "FrankYomik": "원본 그림 위에 직접 번역을 입히는 자동 만화, 만화책 번역기.",
+    "frank_fbi": "사기 및 피싱 이메일을 검사하고 분석하는 스캐너.",
+    "FrankMega": "Rust로 다시 작성한 홈 서버용 자체 호스팅 파일 다운로드 서비스.",
+    "frank_karaoke": "YouTube 영상을 점수판 노래방 앱으로 바꾸는 Flutter 래퍼.",
+    "easy-ffmpeg": "자주 쓰는 ffmpeg 명령을 간편하게 감싼 Crystal CLI 도구.",
+    "github-visualize": "GitHub 저장소를 애니메이션으로 시각화하는 웹 인터페이스.",
+    "tvclipboard": "휴대전화 클립보드 텍스트를 원격 PC로 붙여 넣는 로컬 Go 서비스.",
+    "frank_scanlation": "번역 만화를 읽는 크로스 플랫폼 Tauri 데스크톱 리더.",
+    "frank_mangaplus": "Manga Plus를 Linux, macOS, Windows에서 읽게 해 주는 데스크톱 앱.",
+    "easy-subtitle": "자막 처리 도구 Subservient의 Crystal 이식판.",
+    "frank_type": "MonkeyType에서 영감을 받은 자체 호스팅 Rails 타자 연습 앱.",
+    "frank_go": "Sabaki에서 파생된 초보자용 바둑 연습 앱.",
+    "FrankMDFast": "FrankMD를 빠르게 재구현한 Rust 버전.",
+    "frank_lyrics": "가사가 있는 YouTube 노래방 구간 반복을 돕는 Chrome 확장 프로그램.",
+    "frank_geary": "자동 완성과 깔끔한 사이드바를 더한 Geary 메일 클라이언트 포크.",
+    "distrobox-gaming": "Steam, Wine, 에뮬레이터를 격리하는 멱등 Ansible 게임 컨테이너.",
+    "rea-launcher-sdk": "레트로 게임 런처를 만드는 Rust SDK와 에이전트 플레이북.",
+    "rea-teknoparrot-initial-d-series": "이니셜 D 아케이드 스테이지 11편을 묶은 오픈 로더 허브.",
+    "rea-outrun-2006": "OutRun 2006용 4K 화질, 트윅, 전체 오디오 지원 현대 런처.",
+    "omarchy-games-menu": "Omarchy용 QuickShell 및 Rust 전체 화면 게임 런처.",
+    "nes-to-sms": "NES ROM을 세가 마스터 시스템으로 직접 변환하는 실험.",
+    "rea-colin-mcrae": "HD AI 아트를 곁들인 Colin McRae Rally (1998) 4K 와이드 런처.",
+    "rea-sega-rally-revo": "Sega Rally Revo의 미세 끊김을 고친 클린룸 런처.",
+    "rea-colin-mcrae-3": "Colin McRae Rally 3용 와이드스크린 및 DRM 제거 런처.",
+    "rea-teknoparrot-wangan-series": "완간 미드나이트 맥시멈 튠 아케이드용 오픈 로더 허브.",
+    "rea-colin-mcrae-4": "dgVoodoo로 16:9를 지원하는 Colin McRae Rally 04 런처.",
+    "rea-teknoparrot-sega-series": "세가 클래식 레이싱 아케이드 7종을 묶은 오픈 로더 허브.",
+    "shadPS4": "DriveClub 31단계 리드백 수정 조사를 기록한 PS4 에뮬레이터 포크.",
+    "playmate-fun-to-drive": "80년대 장난감 운전대에서 영감을 받은 Rust, Bevy 브라우저 레이서.",
+    "rea-screamer-trilogy": "Screamer 3부작을 3dfx Glide와 와이드스크린으로 돌리는 런처.",
+    "rea-colin-mcrae-2005": "GOG 직접 설치와 DXVK를 지원하는 Colin McRae Rally 2005 런처.",
+    "bros35-ai": "AI 플레이어를 추가한 Super Mario Bros. 35 PC 재컴파일 포크.",
+    "rea-colin-mcrae-recomp": "Colin McRae Rally의 Rust 정적 재컴파일 실험.",
+    "rea-dirt": "멀티스레드 충돌 수정과 4K를 지원하는 Colin McRae: DiRT 런처.",
+    "rea-rad-mobile": "와이드스크린, 270도 핸들, 포스 피드백을 지원하는 Rad Mobile 런처.",
+    "rea-godot-streets-of-rage-2": "메가드라이브 베어 너클 2 ROM의 Godot 4 이식 실험.",
+    "rea-research": "1:1 게임 재컴파일을 위한 사후 분석, 청사진, 에이전트 스킬 모음.",
+    "rea-dirt-rally": "Linux 실행 충돌 수정과 구형 라이브러리를 묶은 DiRT Rally 런처.",
+    "GT-Enhanced": "그란 투리스모 (PS1) 정적 재컴파일의 UI 및 Linux 개선 포크.",
+    "infinite-pc": "1981년부터 2000년까지의 IBM 호환 PC 27종을 브라우저에서 실행.",
+    "86Box-Enhanced": "시대별 PC 프리셋 67종과 무인 OS 레시피 26개를 더한 86Box 포크.",
+    "infinite-mac": "홈랩용 자체 호스팅 Infinite Mac 포크에 역사적 OS 11종 추가.",
+    "infinite-8bit": "1977년부터 1992년까지의 8비트 컴퓨터 20종을 WebAssembly로 부팅.",
+    "frank-computer-workshop": "8~11세 부모와 아이를 위한 Glowbox 작업대와 21개 대화형 실습.",
+    "frank-korean": "65편의 삽화 한국 전래 동화와 음성이 있는 이중 언어 한글 읽기 방.",
+    "frank-japanese": "53편의 삽화 이야기와 후리가나, 음성이 있는 이중 언어 일본어 읽기 방.",
+    "frank-mandarin": "34편의 삽화 읽기 자료와 병음, 음성이 있는 이중 언어 중국어 읽기 방.",
+    "llm-coding-benchmark": "OpenCode로 오픈 웨이트와 상용 LLM을 비교하는 자동 벤치마크.",
+    "tiktok_analysis": "역컴파일한 TikTok APK의 개인정보와 텔레메트리를 Claude로 분석.",
+    "microgpt": "초소형 GPT 모델 학습 과정을 보여 주는 교육용 저장소.",
+    "govbr_analysis": "역컴파일한 Gov.br Android APK의 소스 코드 감사.",
+    "llm-opensource-benchmark": "소비자용 하드웨어에서 로컬 오픈 소스 LLM을 측정하는 벤치마크.",
+    "jev-docs-benchmarks": "Jev 계열 도구에 대한 문서 조사와 벤치마크.",
+    "instagram-analysis": "REA 기반 역컴파일로 Instagram APK의 추적 동작을 분석.",
+    "autohaus-reverse-engineer": "구형 AutoHaus 홈 오토메이션 Android 앱 역공학 분석.",
+    "vibe-coding-benchmarks": "프로그래밍 언어 선택이 LLM 정확도에 영향을 주는지 검증한 7개 언어 벤치마크.",
+    "llm-non-coding-benchmark": "회계 및 법률 업무에서 LLM을 시험하는 실험적 벤치마크.",
+    "clash_of_kings_analysis": "역컴파일한 Clash of Kings Android APK 코드 분석.",
+    "pact-lang": "사람의 가독성을 배제하고 AI에 맞춘 실험적 프로그래밍 언어.",
+    "NW-Omarchy": "BSPWM으로 Omarchy를 X11과 XLibre로 옮겨 보는 실험.",
+    "WSM-Linux": "macOS 앱을 Linux 데스크톱 통합 창으로 실행하는 런타임 포크.",
+    "ratatui-bubbletea": "Charm BubbleTea의 감성을 Rust Ratatui로 옮긴 라이브러리.",
+    "omarchy-cheatsheets": "tmux, Neovim 등 CLI 도구용 Omarchy 스타일 치트시트 뷰어.",
+    "pact-web": "Pact Lang용으로 시험 제작한 웹 프레임워크.",
+    "homebrew-tap": "macOS와 Linux에 제 Rust CLI 도구를 설치하는 Homebrew 탭.",
+    "pact-runtime": "Pact Lang용 런타임 지원 라이브러리.",
+    "bend-tests": "병렬 언어 Bend에 대한 짧은 실험 노트 모음.",
+    "scoop-bucket": "Windows에서 ai-usagebar를 배포하는 Scoop 버킷.",
+    "ai-book-2026": "무료 책 Competent Enough의 원고 소스와 빌드 파이프라인.",
+    "worldreports": "각국 공식 경제 및 인구 통계를 읽기 쉬운 슬라이드로 정리한 모음.",
+    "ai-toolkit-web": "바로 이 사이트: Astro로 6개 언어로 만든 Akita's AI Lair.",
+    "tropicalruby-2026": "Tropical Ruby 2026 기조연설 슬라이드.",
+    "ai-memory-web": "ai-memory 공식 문서 및 소개 사이트 (aimemory.sh).",
+    "ai-jail-web": "ai-jail 공식 소개 사이트 (aijail.io)."
+  },
+  "scope": {
+    "title": "여기에 포함된 기준",
+    "text": "이 페이지에는 2026년 github.com/akitaonrails에 생성된 공개 저장소와 제가 직접 커밋을 올린 유지보수 포크만 담았습니다. 비공개 저장소와 풀 리퀘스트용으로 남긴 수정 없는 업스트림 미러는 제외했습니다."
+  },
+  "next": [
+    {
+      "title": "워크플로",
+      "text": "매일 수십 개 저장소에서 에이전트를 돌리는 방법."
+    },
+    {
+      "title": "레트로 컴퓨팅",
+      "text": "Infinite 8-Bit, Infinite PC, Infinite Mac, 86Box-Enhanced."
+    },
+    {
+      "title": "교육",
+      "text": "이중 언어 읽기 방과 Computer Workshop."
+    }
+  ]
+}

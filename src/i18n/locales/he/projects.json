@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "title": "פרויקטי 2026: 89 מאגרים ב-GitHub",
+    "description": "כל 89 המאגרים הציבוריים והפורקים המתוחזקים שפרסמתי ב-GitHub בשנת 2026, מחולקים ל-8 קטגוריות עם תיאור קצר וברור לכל פרויקט."
+  },
+  "hero": {
+    "title": "כל מה שפרסמתי ב-GitHub ב-2026.",
+    "lede": "מדריך מסודר של כל הפרויקטים הציבוריים והפורקים המתוחזקים שבניתי ב-github.com/akitaonrails בשנת 2026, מחולקים לפי תחומים עם תיאור קצר בשורה אחת לכל מאגר.",
+    "primary": "לעבור לקטלוג",
+    "secondary": "כל המאגרים ב-GitHub"
+  },
+  "overview": {
+    "title": "שנה של בנייה עם סוכנים",
+    "lede": "מכלי פיתוח יומיומיים ואפליקציות לאירוח עצמי ועד משגרי משחקי מרוצים, מוזיאוני מחשוב רטרו, אתרי שפות ובנצ'מרקים.",
+    "stats": {
+      "repos": "פרויקטים ציבוריים מ-2026 ({originals} מאגרים מקוריים, {forks} פורקים מתוחזקים)",
+      "categories": "קטגוריות המכסות את כל השנה",
+      "stars": "כוכבים מצטברים במאגרים האלה",
+      "languages": "שפות תכנות עיקריות"
+    },
+    "statsNote": "נשלף מה-API הציבורי של GitHub בתאריך {date}. מאגרים פרטיים והעתקים שלא שונו אינם כלולים."
+  },
+  "filter": {
+    "jumpLabel": "קפיצה לקטגוריה",
+    "label": "סינון פרויקטים",
+    "placeholder": "סננו לפי שם, שפה או נושא...",
+    "showingAll": "מציג את כל {n} הפרויקטים",
+    "showingMatch": "מציג {n} פרויקטים תואמים",
+    "empty": "אין פרויקטים התואמים לסינון"
+  },
+  "categoryCount": "{n} פרויקטים",
+  "starsLabel": "{n} כוכבים ב-GitHub",
+  "forkTag": "פורק",
+  "categories": {
+    "agents": {
+      "title": "סוכני AI, זיכרון וכלים יומיומיים",
+      "lede": "סביבות בידוד, זיכרון מתמשך, מוני מכסות, לוחות טרמינל והרצת AI מקומית שאני משתמש בהם כל יום.",
+      "more": "לתהליך העבודה"
+    },
+    "frank": {
+      "title": "אפליקציות Frank וכלים לאירוח עצמי",
+      "lede": "אפליקציות קטנות וכלי CLI שנבנו לפתור צרכים אישיים שלי, מעורך פתקים ועד קוראי מנגה וקריוקי.",
+      "more": "לביתן Frank"
+    },
+    "gaming": {
+      "title": "משחקים, משגרים ופירוק משחקים",
+      "lede": "קונטיינר ה-Ansible למשחקים, 13 משגרים ציבוריים למשחקי מרוצים וארקייד, ה-SDK, פורטים ותיקוני אמולטורים.",
+      "more": "לביתן המשחקים"
+    },
+    "retro": {
+      "title": "מחשוב רטרו ואמולטורים",
+      "lede": "מוזיאוני דפדפן למחשבי 8 ביט, PC קלאסיים ומאקים ישנים, לצד פורק אוטומטי של 86Box.",
+      "more": "למחשוב רטרו"
+    },
+    "education": {
+      "title": "חינוך ולימוד שפות",
+      "lede": "חדרי קריאה דו לשוניים עם ספרי ילדים ושמע בקצב לימוד, לצד סדנת מחשבים מעשית להורים ולילדים.",
+      "more": "לעמוד החינוך"
+    },
+    "benchmarks": {
+      "title": "בנצ'מרקים, מחקר וביקורות אפליקציות",
+      "lede": "בנצ'מרקים ל-LLM בקוד ומחוצה לו, ניסויי מודלים קטנים וניתוחי פרטיות של אפליקציות מובייל נפוצות.",
+      "more": "לבלוג ולבנצ'מרק"
+    },
+    "desktop": {
+      "title": "דסקטופ Linux, שפות וספריות",
+      "lede": "ניסויים ב-Omarchy, הרצת אפליקציות macOS על Linux, שפות ניסיוניות, ספריות טרמינל ומאגרי חבילות.",
+      "more": "לסטאפ שלי"
+    },
+    "sites": {
+      "title": "ספר, הרצאות ואתרים",
+      "lede": "מאגר הספר החינמי שלי, מצגות כנסים, לוחות נתוני מדינות ואתרי הבית של הפרויקטים.",
+      "more": "לקרוא את הספר בחינם"
+    }
+  },
+  "repos": {
+    "ai-memory": "זיכרון ויקי ארוך טווח והעברת הקשר בין סוכני קוד.",
+    "ai-jail": "סביבת בידוד קלה ברמת מערכת ההפעלה להרצת סוכני AI.",
+    "ai-usagebar": "ווידג'ט סרגל, TUI ואפליקציית מגש למעקב מכסות ב-38 ספקי AI.",
+    "my-skills": "סקילז אישיים לסוכנים לבדיקת PRs, ניהול תקלות ושחרור גרסאות.",
+    "FrankClaw": "פורטינג בתהליך של OpenClaw ל-Rust.",
+    "clock-tui": "שעון טרמינל מתוחזק עם ערכות NERV וווידג'טים של פקודות.",
+    "ghpending": "כלי CLI ב-Rust המרכז PRs, תקלות והתראות פתוחות במאגרים.",
+    "distrobox-llm": "קונטיינר Distrobox המבודד חבילות CUDA וכלי LLM מקומיים.",
+    "google-calendar-tui": "ממשק טרמינל להצגת פגישות קרובות מ-Google Calendar דרך GNOME.",
+    "aitrepreneur-docker": "בניות Docker אוטומטיות למתכוני AI מקומיים של Aitrepreneur.",
+    "frank-media-generation": "ממשק ווב ב-Rust לאירוח עצמי של מודלי יצירת תמונות מקומיים.",
+    "ComfyUI-Easy-Install": "פורק למתקין ComfyUI הנייד עם סקריפט ההתקנה שלי ל-Arch Linux.",
+    "FrankMD": "עורך Markdown לאירוח עצמי ב-Rails ומארגן פתקים.",
+    "frank_investigator": "מערכת ניסיונית לבדיקת הטיות וטענות בכתבות חדשות.",
+    "FrankSherlock": "חיפוש קבצים ותמונות מקומיים לפי תיאור חזותי בעזרת AI.",
+    "FrankYomik": "מתרגם אוטומטי למנגה ומנהווה העורך ישירות מעל האיור המקורי.",
+    "frank_fbi": "סורק ומנתח מיילים של הונאה ופישינג.",
+    "FrankMega": "שירות הורדות לאירוח ביתי, שנכתב מחדש ב-Rust.",
+    "frank_karaoke": "אפליקציית Flutter העוטפת את YouTube לקריוקי עם ניקוד.",
+    "easy-ffmpeg": "מעטפת CLI ידידותית ב-Crystal לפקודות ffmpeg נפוצות.",
+    "github-visualize": "ממשק ווב מונפש להמחשת מאגרי ה-GitHub שלכם.",
+    "tvclipboard": "שירות Go מקומי להדבקת טקסט מהטלפון למחשב מרוחק.",
+    "frank_scanlation": "קורא דסקטופ רב-פלטפורמות ב-Tauri למנגה מתורגמת.",
+    "frank_mangaplus": "אפליקציית דסקטופ המביאה את Manga Plus ל-Linux, macOS ו-Windows.",
+    "easy-subtitle": "פורטינג של Subservient ל-Crystal לעבודה עם כתוביות.",
+    "frank_type": "אפליקציית תרגול הקלדה לאירוח עצמי ב-Rails בהשראת MonkeyType.",
+    "frank_go": "אפליקציית תרגול Go (באדוק) למתחילים המבוססת על Sabaki.",
+    "FrankMDFast": "מימוש מחדש ומהיר של FrankMD בשפת Rust.",
+    "frank_lyrics": "תוסף Chrome לחזרה על שורות קריוקי ב-YouTube עם מילים.",
+    "frank_geary": "פורק מתוחזק ללקוח המייל Geary עם השלמה אוטומטית וסרגל נקי.",
+    "distrobox-gaming": "קונטיינר Ansible אידמפוטנטי המבודד Steam, Wine ואמולטורים.",
+    "rea-launcher-sdk": "SDK ב-Rust ומדריך לסוכנים לבניית משגרים למשחקי רטרו.",
+    "rea-teknoparrot-initial-d-series": "מרכז טוענים פתוחים ל-11 משחקי Initial D Arcade Stage.",
+    "rea-outrun-2006": "משגר 4K מודרני עם תיקונים ושמע מלא עבור OutRun 2006.",
+    "omarchy-games-menu": "משגר משחקים במסך מלא ב-QuickShell ו-Rust עבור Omarchy.",
+    "nes-to-sms": "ניסויים בתרגום ישיר של קובצי ROM של NES ל-Sega Master System.",
+    "rea-colin-mcrae": "משגר 4K במסך רחב עבור Colin McRae Rally (1998) עם גרפיקת HD.",
+    "rea-sega-rally-revo": "משגר עם תיקון נקי לקרטועים עבור Sega Rally Revo.",
+    "rea-colin-mcrae-3": "משגר במסך רחב וללא DRM עבור Colin McRae Rally 3.",
+    "rea-teknoparrot-wangan-series": "מרכז טוענים פתוחים למשחקי הארקייד Wangan Midnight Maximum Tune.",
+    "rea-colin-mcrae-4": "משגר 16:9 עם dgVoodoo עבור Colin McRae Rally 04.",
+    "rea-teknoparrot-sega-series": "מרכז טוענים פתוחים לשבע מכונות מרוצים קלאסיות של סגה.",
+    "shadPS4": "פורק לאמולטור PS4 המתעד חקירת תיקון ב-31 שלבים ל-DriveClub.",
+    "playmate-fun-to-drive": "משחק מרוצים לדפדפן ב-Rust ו-Bevy בהשראת צעצועי שנות ה-80.",
+    "rea-screamer-trilogy": "משגר 3dfx Glide ומסך רחב לטרילוגיית Screamer.",
+    "rea-colin-mcrae-2005": "מתקין GOG ישיר ומשגר DXVK עבור Colin McRae Rally 2005.",
+    "bros35-ai": "פורק לקומפילציית PC של Super Mario Bros. 35 עם שחקני AI.",
+    "rea-colin-mcrae-recomp": "ניסיון קומפילציה סטטית ב-Rust למשחק Colin McRae Rally.",
+    "rea-dirt": "תיקון קריסת ריבוי תהליכונים ומשגר 4K עבור Colin McRae: DiRT.",
+    "rea-rad-mobile": "משגר מסך רחב, הגה 270 מעלות ו-force feedback עבור Rad Mobile.",
+    "rea-godot-streets-of-rage-2": "ניסיון המרת ROM של Streets of Rage 2 לפרויקט Godot 4.",
+    "rea-research": "תחקירים, תבניות וסקילז לסוכנים לקומפילציות משחקים 1:1.",
+    "rea-dirt-rally": "תיקון קריסת הפעלה ב-Linux וספריות כלולות עבור DiRT Rally.",
+    "GT-Enhanced": "שיפורי ממשק ו-Linux בקומפילציה הסטטית של Gran Turismo (PS1).",
+    "infinite-pc": "27 מחשבי IBM PC קלאסיים (1981 עד 2000) הרצים בדפדפן.",
+    "86Box-Enhanced": "פורק ל-86Box עם 67 פרופילי תקופה ו-26 מתכוני התקנה אוטומטיים.",
+    "infinite-mac": "פורק לאירוח ביתי של Infinite Mac המוסיף 11 מערכות היסטוריות.",
+    "infinite-8bit": "20 מחשבי 8 ביט קלאסיים (1977 עד 1992) ב-WebAssembly ו-WebGL2.",
+    "frank-computer-workshop": "שולחן Glowbox ו-21 מעבדות להורים וילדים בגילי 8 עד 11.",
+    "frank-korean": "חדר קריאה דו לשוני להאנגול עם 65 אגדות קוריאניות מאוירות ושמע.",
+    "frank-japanese": "חדר קריאה דו לשוני ליפנית עם 53 סיפורים מאוירים ופוריגאנה.",
+    "frank-mandarin": "חדר קריאה דו לשוני למנדרינית עם 34 קטעים מאוירים ופיניין.",
+    "llm-coding-benchmark": "בנצ'מרק OpenCode אוטומטי המשווה מודלי LLM פתוחים ומסחריים.",
+    "tiktok_analysis": "ניתוח פרטיות וטלמטריה של APK מפורק של TikTok בעזרת Claude.",
+    "microgpt": "מאגר לימודי קטן המדגים אימון של מודל GPT זעיר.",
+    "govbr_analysis": "ביקורת קוד מקור של קובץ ה-APK המפורק של אפליקציית Gov.br.",
+    "llm-opensource-benchmark": "בנצ'מרק בחומרה ביתית המתמקד במודלי LLM מקומיים פתוחים.",
+    "jev-docs-benchmarks": "מחקר תיעוד ובנצ'מרקים לכלים בסגנון Jev.",
+    "instagram-analysis": "פירוק מבוסס REA הבוחן מה אפליקציית Instagram עוקבת אחריו.",
+    "autohaus-reverse-engineer": "הנדסה לאחור של אפליקציית Android ישנה לבית חכם AutoHaus.",
+    "vibe-coding-benchmarks": "בנצ'מרק בשבע שפות הבודק אם בחירת השפה משפיעה על דיוק LLM.",
+    "llm-non-coding-benchmark": "בנצ'מרק ניסיוני ל-LLM במשימות משפטיות וראיית חשבון.",
+    "clash_of_kings_analysis": "ניתוח קוד של קובץ ה-APK המפורק של Clash of Kings.",
+    "pact-lang": "שפת תכנות ניסיונית המיועדת ל-AI ומתעלמת מנוחות אנושית.",
+    "NW-Omarchy": "ניסוי הבאת Omarchy אל X11 ו-XLibre עם BSPWM.",
+    "WSM-Linux": "פורק סביבת ריצה ל-Linux להרצת אפליקציות macOS בחלונות משולבים.",
+    "ratatui-bubbletea": "מראה ותחושה של BubbleTea שהועברו ל-Ratatui ב-Rust.",
+    "omarchy-cheatsheets": "מציג דפי קיצורים בסגנון Omarchy עבור tmux, Neovim וכלי CLI.",
+    "pact-web": "אב טיפוס לפריימוורק ווב הכתוב עבור שפת Pact.",
+    "homebrew-tap": "מאגר Homebrew להתקנת כלי ה-CLI שלי ב-Rust על macOS ו-Linux.",
+    "pact-runtime": "ספריית תמיכה בזמן ריצה עבור שפת Pact.",
+    "bend-tests": "פנקס ניסויים קצרים עם השפה המקבילית Bend.",
+    "scoop-bucket": "דלי Scoop ל-Windows להפצת ai-usagebar.",
+    "ai-book-2026": "קוד המקור ותהליך הבנייה של הספר החינמי Competent Enough.",
+    "worldreports": "נתונים כלכליים ודמוגרפיים רשמיים של מדינות בשקופיות קריאות.",
+    "ai-toolkit-web": "האתר הזה: Akita's AI Lair, בנוי ב-Astro בשש שפות.",
+    "tropicalruby-2026": "שקופיות הרצאת הפתיחה מ-Tropical Ruby 2026.",
+    "ai-memory-web": "אתר התיעוד והנחיתה הרשמי של ai-memory (aimemory.sh).",
+    "ai-jail-web": "אתר הנחיתה הרשמי של ai-jail (aijail.io)."
+  },
+  "scope": {
+    "title": "מה כלול בעמוד הזה",
+    "text": "העמוד כולל רק מאגרים ציבוריים שנוצרו ב-github.com/akitaonrails במהלך 2026, ופורקים שבהם הוספתי קומיטים משלי. מאגרים פרטיים והעתקים שלא שונו מ-pull requests אינם מופיעים כאן."
+  },
+  "next": [
+    {
+      "title": "תהליך העבודה",
+      "text": "איך אני מריץ סוכנים על עשרות מאגרים בכל יום."
+    },
+    {
+      "title": "מחשוב רטרו",
+      "text": "Infinite 8-Bit, Infinite PC, Infinite Mac ו-86Box-Enhanced."
+    },
+    {
+      "title": "חינוך",
+      "text": "חדרי קריאה דו לשוניים לשפות וסדנת Computer Workshop."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "title": "Proyectos 2026: 89 repos en GitHub",
+    "description": "Todos los repositorios públicos y forks mantenidos que publiqué en GitHub en 2026, organizados en 8 categorías con una breve descripción."
+  },
+  "hero": {
+    "title": "Todo lo que publiqué en GitHub en 2026.",
+    "lede": "Un directorio organizado de todos los proyectos públicos y forks mantenidos que construí en github.com/akitaonrails durante 2026, agrupados por tema con una descripción de una línea para cada uno.",
+    "primary": "Explorar el catálogo",
+    "secondary": "Todos los repositorios en GitHub"
+  },
+  "overview": {
+    "title": "Un año publicando con agentes",
+    "lede": "Desde herramientas diarias de desarrollo y apps autoalojadas hasta lanzadores de carreras, museos de computación retro, lectores de idiomas y benchmarks.",
+    "stats": {
+      "repos": "proyectos públicos de 2026 ({originals} originales, {forks} forks mantenidos)",
+      "categories": "categorías que cubren todo el año",
+      "stars": "estrellas combinadas en estos repositorios",
+      "languages": "lenguajes de programación principales"
+    },
+    "statsNote": "Leído desde la API pública de GitHub el {date}. Se excluyen repositorios privados y espejos sin cambios."
+  },
+  "filter": {
+    "jumpLabel": "Ir a una categoría",
+    "label": "Filtrar proyectos",
+    "placeholder": "Filtrar por nombre, lenguaje o tema...",
+    "showingAll": "Mostrando los {n} proyectos",
+    "showingMatch": "Mostrando {n} proyectos coincidentes",
+    "empty": "Ningún proyecto coincide con ese filtro"
+  },
+  "categoryCount": "{n} proyectos",
+  "starsLabel": "{n} estrellas en GitHub",
+  "forkTag": "fork",
+  "categories": {
+    "agents": {
+      "title": "Agentes de IA, memoria y herramientas diarias",
+      "lede": "Sandboxes, memoria persistente, monitores de cuota, paneles de terminal y entornos locales de IA que uso a diario.",
+      "more": "Ver el flujo de trabajo"
+    },
+    "frank": {
+      "title": "Apps Frank y utilidades autoalojadas",
+      "lede": "Pequeñas aplicaciones y CLIs creadas para resolver necesidades propias, desde editores de notas hasta lectores de manga y karaoke.",
+      "more": "Ver el pabellón Frank"
+    },
+    "gaming": {
+      "title": "Juegos, lanzadores y descompilaciones",
+      "lede": "Mi contenedor Ansible de juegos, 13 lanzadores públicos de carreras y arcade, el SDK de lanzadores, ports y parches de emuladores.",
+      "more": "Ver el pabellón Juegos"
+    },
+    "retro": {
+      "title": "Computación retro y emuladores",
+      "lede": "Museos en el navegador para micros de 8 bits, PCs clásicos y Macs antiguos, además de un fork automatizado de 86Box.",
+      "more": "Ver Computación retro"
+    },
+    "education": {
+      "title": "Educación y aprendizaje de idiomas",
+      "lede": "Salas de lectura bilingües con cuentos infantiles y audio pausado, más un taller práctico de computación para familias.",
+      "more": "Ver Educación"
+    },
+    "benchmarks": {
+      "title": "Benchmarks, investigación y auditorías",
+      "lede": "Benchmarks de LLMs para código y otros campos, estudios de modelos pequeños y auditorías de privacidad de apps móviles.",
+      "more": "Ver Blog y benchmark"
+    },
+    "desktop": {
+      "title": "Escritorio Linux, lenguajes y bibliotecas",
+      "lede": "Experimentos con Omarchy, apps de macOS en Linux, lenguajes experimentales, bibliotecas TUI y repositorios de paquetes.",
+      "more": "Ver mi Setup"
+    },
+    "sites": {
+      "title": "Libro, charlas y sitios web",
+      "lede": "El repositorio de mi libro gratuito, diapositivas de conferencias, paneles de datos de países y los sitios de estos proyectos.",
+      "more": "Leer el libro gratis"
+    }
+  },
+  "repos": {
+    "ai-memory": "Memoria wiki a largo plazo y traspasos entre agentes de programación.",
+    "ai-jail": "Sandbox ligero del sistema operativo para ejecutar agentes con límites seguros.",
+    "ai-usagebar": "Widget de barra, TUI y app de bandeja para cuotas de 38 proveedores de IA.",
+    "my-skills": "Skills personales de agentes para auditorías de PR, issues y lanzamientos.",
+    "FrankClaw": "Port en curso de OpenClaw a Rust.",
+    "clock-tui": "Reloj de terminal mantenido con temas NERV y widgets de comandos.",
+    "ghpending": "CLI en Rust que lista PRs, issues y alertas abiertas en tus repositorios.",
+    "distrobox-llm": "Contenedor Distrobox que aísla paquetes CUDA y herramientas de LLMs locales.",
+    "google-calendar-tui": "Interfaz de terminal con próximos eventos de Google Calendar vía GNOME.",
+    "aitrepreneur-docker": "Compilaciones Docker automatizadas para recetas locales de IA de Aitrepreneur.",
+    "frank-media-generation": "Interfaz web autoalojada en Rust para modelos locales de generación de imágenes.",
+    "ComfyUI-Easy-Install": "Fork del instalador portátil de ComfyUI con mi script para Arch Linux.",
+    "FrankMD": "Editor Markdown web autoalojado en Rails y organizador de notas.",
+    "frank_investigator": "App experimental de auditoría periodística para analizar sesgos y afirmaciones.",
+    "FrankSherlock": "Búsqueda local de archivos y fotos por descripción visual con IA.",
+    "FrankYomik": "Traductor automático de manga y manhwa que edita sobre el arte original.",
+    "frank_fbi": "Escáner y analizador de correos de estafa y phishing.",
+    "FrankMega": "Servicio autoalojado de descargas para servidor casero, reescrito en Rust.",
+    "frank_karaoke": "App Flutter sobre YouTube que convierte videos en karaoke con puntaje.",
+    "easy-ffmpeg": "CLI amigable en Crystal que simplifica comandos frecuentes de ffmpeg.",
+    "github-visualize": "Interfaz web animada para visualizar tus repositorios de GitHub.",
+    "tvclipboard": "Servicio local en Go para pegar texto del teléfono en una PC remota.",
+    "frank_scanlation": "Lector de escritorio multiplataforma en Tauri para manga traducido.",
+    "frank_mangaplus": "App de escritorio que lleva Manga Plus a Linux, macOS y Windows.",
+    "easy-subtitle": "Port de Subservient en Crystal para procesar subtítulos.",
+    "frank_type": "App autoalojada en Rails para practicar mecanografía estilo MonkeyType.",
+    "frank_go": "App para principiantes de Go (Baduk) derivada de Sabaki.",
+    "FrankMDFast": "Reimplementación rápida de FrankMD en Rust.",
+    "frank_lyrics": "Extensión de Chrome para repetir versos de karaoke en YouTube con letras.",
+    "frank_geary": "Fork mantenido del cliente Geary con autocompletado y barra lateral limpia.",
+    "distrobox-gaming": "Contenedor Ansible idempotente que aísla Steam, Wine y emuladores.",
+    "rea-launcher-sdk": "SDK en Rust y guía para agentes destinada a crear lanzadores retro.",
+    "rea-teknoparrot-initial-d-series": "Hub de cargadores abiertos para 11 juegos Initial D Arcade Stage.",
+    "rea-outrun-2006": "Lanzador moderno en 4K con parches y audio completo para OutRun 2006.",
+    "omarchy-games-menu": "Lanzador a pantalla completa en QuickShell y Rust para Omarchy.",
+    "nes-to-sms": "Experimentos traduciendo ROMs de NES directamente a Sega Master System.",
+    "rea-colin-mcrae": "Lanzador 4K panorámico para Colin McRae Rally (1998) con arte HD.",
+    "rea-sega-rally-revo": "Lanzador con corrección de microtirones para Sega Rally Revo.",
+    "rea-colin-mcrae-3": "Lanzador panorámico y sin DRM para Colin McRae Rally 3.",
+    "rea-teknoparrot-wangan-series": "Hub de cargadores abiertos para arcades Wangan Midnight Maximum Tune.",
+    "rea-colin-mcrae-4": "Lanzador 16:9 con dgVoodoo para Colin McRae Rally 04.",
+    "rea-teknoparrot-sega-series": "Hub de cargadores abiertos para siete arcades clásicos de carreras de Sega.",
+    "shadPS4": "Fork del emulador de PS4 documentando una corrección en 31 fases para DriveClub.",
+    "playmate-fun-to-drive": "Juego arcade de navegador en Rust y Bevy inspirado en juguetes de los 80.",
+    "rea-screamer-trilogy": "Lanzador 3dfx Glide y panorámico Hor+ para la trilogía Screamer.",
+    "rea-colin-mcrae-2005": "Instalador directo de GOG y lanzador DXVK para Colin McRae Rally 2005.",
+    "bros35-ai": "Fork de la recompilación para PC de Super Mario Bros. 35 con jugadores de IA.",
+    "rea-colin-mcrae-recomp": "Intento experimental de recompilación estática en Rust de Colin McRae Rally.",
+    "rea-dirt": "Corrección de cierre multihilo y lanzador 4K para Colin McRae: DiRT.",
+    "rea-rad-mobile": "Lanzador panorámico con volante de 270 grados y force feedback para Rad Mobile.",
+    "rea-godot-streets-of-rage-2": "Experimento portando la ROM de Genesis de Streets of Rage 2 a Godot 4.",
+    "rea-research": "Postmortems, planos y skills de agentes para recompilaciones 1:1 de juegos.",
+    "rea-dirt-rally": "Corrección de arranque en Linux y bibliotecas incluidas para DiRT Rally.",
+    "GT-Enhanced": "Ajustes de interfaz y Linux sobre la recompilación estática de Gran Turismo (PS1).",
+    "infinite-pc": "27 PCs clásicos compatibles con IBM (1981 a 2000) corriendo en el navegador.",
+    "86Box-Enhanced": "Fork de 86Box con 67 perfiles de PCs de época y 26 recetas automáticas.",
+    "infinite-mac": "Fork para homelab de Infinite Mac que añade 11 sistemas históricos.",
+    "infinite-8bit": "20 microcomputadoras clásicas de 8 bits (1977 a 1992) en WebAssembly y WebGL2.",
+    "frank-computer-workshop": "Banco interactivo Glowbox y 21 laboratorios para padres e hijos de 8 a 11 años.",
+    "frank-korean": "Sala bilingüe de Hangul con 65 cuentos coreanos ilustrados y audio.",
+    "frank-japanese": "Sala bilingüe de japonés con 53 cuentos ilustrados y furigana.",
+    "frank-mandarin": "Sala bilingüe de mandarín con 34 lecturas ilustradas y pinyin.",
+    "llm-coding-benchmark": "Benchmark automatizado con OpenCode comparando LLMs abiertos y comerciales.",
+    "tiktok_analysis": "Análisis de privacidad y telemetría del APK descompilado de TikTok con Claude.",
+    "microgpt": "Repositorio educativo mínimo que muestra cómo entrenar un pequeño modelo GPT.",
+    "govbr_analysis": "Auditoría de código fuente del APK Android descompilado de Gov.br.",
+    "llm-opensource-benchmark": "Benchmark en hardware doméstico enfocado en LLMs locales abiertos.",
+    "jev-docs-benchmarks": "Estudio de documentación y benchmarks para herramientas estilo Jev.",
+    "instagram-analysis": "Descompilación con REA examinando qué rastrea la app de Instagram.",
+    "autohaus-reverse-engineer": "Ingeniería inversa de una app Android obsoleta de domótica AutoHaus.",
+    "vibe-coding-benchmarks": "Benchmark en siete lenguajes probando si el lenguaje influye en los LLMs.",
+    "llm-non-coding-benchmark": "Benchmark experimental de LLMs en tareas de contabilidad y derecho.",
+    "clash_of_kings_analysis": "Análisis de código del APK Android descompilado de Clash of Kings.",
+    "pact-lang": "Lenguaje experimental pensado para IA, sin priorizar la lectura humana.",
+    "NW-Omarchy": "Experimento portando Omarchy a X11 y XLibre con BSPWM.",
+    "WSM-Linux": "Fork de runtime Linux para ejecutar apps de macOS con ventanas integradas.",
+    "ratatui-bubbletea": "Estética y flujo de BubbleTea portados a Ratatui en Rust.",
+    "omarchy-cheatsheets": "Visor de hojas de referencia estilo Omarchy para tmux, Neovim y CLIs.",
+    "pact-web": "Prototipo de framework web escrito para Pact Lang.",
+    "homebrew-tap": "Tap de Homebrew para instalar mis herramientas CLI en Rust en macOS y Linux.",
+    "pact-runtime": "Biblioteca de soporte en ejecución para Pact Lang.",
+    "bend-tests": "Cuaderno de pruebas sueltas con el lenguaje paralelo Bend.",
+    "scoop-bucket": "Bucket de Scoop en Windows para distribuir ai-usagebar.",
+    "ai-book-2026": "Fuente y pipeline de publicación del libro gratuito Competent Enough.",
+    "worldreports": "Estadísticas económicas y demográficas oficiales de países en diapositivas.",
+    "ai-toolkit-web": "Este sitio: Akita's AI Lair, construido con Astro en seis idiomas.",
+    "tropicalruby-2026": "Diapositivas de la charla magistral en Tropical Ruby 2026.",
+    "ai-memory-web": "Documentación oficial y sitio del proyecto ai-memory (aimemory.sh).",
+    "ai-jail-web": "Sitio oficial de presentación de ai-jail (aijail.io)."
+  },
+  "scope": {
+    "title": "Qué incluye esta lista",
+    "text": "Esta página incluye solo repositorios públicos creados en github.com/akitaonrails durante 2026, además de forks donde publiqué commits propios. Se omiten los repositorios privados y los espejos intactos de pull requests."
+  },
+  "next": [
+    {
+      "title": "El flujo de trabajo",
+      "text": "Cómo trabajo con agentes en decenas de repositorios cada día."
+    },
+    {
+      "title": "Computación retro",
+      "text": "Infinite 8-Bit, Infinite PC, Infinite Mac y 86Box-Enhanced."
+    },
+    {
+      "title": "Educación",
+      "text": "Salas de lectura bilingües y Computer Workshop."
+    }
+  ]
+}

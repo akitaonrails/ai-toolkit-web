@@ -38,6 +38,10 @@
       "label": "פרויקטי Frank",
       "note": "ניסויים לצרכים שלי"
     },
+    "projects": {
+      "label": "פרויקטי 2026",
+      "note": "כל 89 המאגרים הציבוריים שבניתי ב-GitHub ב-2026"
+    },
     "writing": {
       "label": "בלוג ובנצ׳מרק",
       "note": "הבלוג ובנצ׳מרק ה-LLM"
@@ -106,6 +110,7 @@
     "usagebar": "ai-usagebar",
     "ghpending": "ghpending",
     "tclock": "tclock",
+    "projects": "קטלוג 2026",
     "writing": "כתיבה",
     "newsletter": "ניוזלטר",
     "podcasts": "פודקאסטים",

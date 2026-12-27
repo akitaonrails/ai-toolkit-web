@@ -38,6 +38,10 @@
       "label": "Frankプロジェクト",
       "note": "自分の困りごとを解決する実験"
     },
+    "projects": {
+      "label": "2026年のプロジェクト",
+      "note": "2026年に作ったGitHub公開リポジトリ89件"
+    },
     "writing": {
       "label": "ブログとベンチマーク",
       "note": "ブログとLLMベンチマーク"
@@ -106,6 +110,7 @@
     "usagebar": "ai-usagebar",
     "ghpending": "ghpending",
     "tclock": "tclock",
+    "projects": "2026カタログ",
     "writing": "執筆",
     "newsletter": "ニュースレター",
     "podcasts": "ポッドキャスト",

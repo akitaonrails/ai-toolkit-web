@@ -286,4 +286,9 @@ Added on 2026-12-26. Covers Infinite 8-Bit (`https://infinite8bit.org/`), Infini
 - `~/Projects/infinite-mac` (`akitaonrails/infinite-mac`): self-hosted `workerd`/Docker fork of `mihaip/infinite-mac` adding 11 reproducibly built historical OS releases (A/UX 1.1.1 to 3.1.1, OPENSTEP 4.1, MkLinux DR3, BeOS R4.5.1/4.5.2, Mac OS 8.5.1 and 9.2.1, NetBSD 1.6.2).
 - `~/Projects/86Box-Enhanced` (`akitaonrails/86Box-Enhanced`): Wizard with 67 curated illustrated period PCs in `tools/preset-builder/catalog/catalog.json`, 26 unattended OS recipes in `tools/preset-builder/recipes/`, SHA-256 verified ROM download, Arch AUR `86box-enhanced`, Linux AppImages and portable Windows x64 zip.
 
+## 17. 2026 GitHub Projects (`/projects/`)
+
+Added on 2026-12-26. Categorized directory of all 89 public repositories and actively maintained forks created under `github.com/akitaonrails` during 2026 (81 original repositories + 8 maintained forks with own commits, excluding private repositories and 9 untouched upstream PR mirrors). Snapshot fetched via `gh api --paginate "/users/akitaonrails/repos?type=public&per_page=100"` on 2026-12-26 into `src/data/projects2026.json`, wrapped by `src/data/projects2026.ts`, descriptions in `en/projects.json`.
+
+
 

@@ -38,6 +38,10 @@
       "label": "Frank 프로젝트",
       "note": "제 가려운 곳을 긁는 실험들"
     },
+    "projects": {
+      "label": "2026년 프로젝트",
+      "note": "2026년에 만든 GitHub 공개 저장소 89개"
+    },
     "writing": {
       "label": "블로그와 벤치마크",
       "note": "블로그와 LLM 벤치마크"
@@ -106,6 +110,7 @@
     "usagebar": "ai-usagebar",
     "ghpending": "ghpending",
     "tclock": "tclock",
+    "projects": "2026 카탈로그",
     "writing": "글",
     "newsletter": "뉴스레터",
     "podcasts": "팟캐스트",

@@ -1,0 +1,213 @@
+---
+import Base from '@/layouts/Base.astro';
+import PageHero from '@/components/PageHero.astro';
+import Section from '@/components/Section.astro';
+import Stats from '@/components/Stats.astro';
+import Callout from '@/components/Callout.astro';
+import NextPages from '@/components/NextPages.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { projects2026, githubRepoUrl } from '@/data/projects2026';
+import { AUTHOR_ID } from '@/lib/schema';
+import { localePaths, useI18n, withText } from '@/i18n';
+export const getStaticPaths = localePaths;
+
+const { t, raw, date, number, href } = useI18n(Astro, 'projects');
+type Text = { title: string; text: string };
+const next = withText(
+  [{ hue: 'amethyst', href: '/workflow/' }, { hue: 'cerulean', href: '/retro/' }, { hue: 'patina', href: '/education/' }] as const,
+  raw<Text[]>('next'),
+);
+
+const schema = [
+  {
+    '@type': 'ItemList',
+    numberOfItems: projects2026.totalRepos,
+    itemListElement: projects2026.categories.flatMap((c) => c.repos).map((r, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      item: {
+        '@type': 'SoftwareSourceCode',
+        name: r.name,
+        description: t(`repos.${r.name}`),
+        codeRepository: githubRepoUrl(r.name),
+        url: githubRepoUrl(r.name),
+        programmingLanguage: r.lang,
+        dateCreated: r.created,
+        author: { '@id': AUTHOR_ID },
+      },
+    })),
+  },
+];
+---
+<Base title={t('meta.title')} description={t('meta.description')} pageType="CollectionPage" schema={schema}>
+  <PageHero pavilion="projects" hue="mauve" kicker={t('kicker.projects')} title={t('hero.title')} lede={t('hero.lede')}>
+    <a href="#catalog" class="btn btn-primary">{t('hero.primary')}</a>
+    <a href={projects2026.githubAll} class="btn btn-ghost">{t('hero.secondary')}</a>
+  </PageHero>
+
+  <Section title={t('overview.title')} lede={t('overview.lede')} hue="mauve" fill id="catalog">
+    <Stats cols={4} items={[
+      { n: projects2026.totalRepos, label: t('overview.stats.repos', { originals: number(projects2026.originals), forks: number(projects2026.forks) }) },
+      { n: projects2026.categories.length, label: t('overview.stats.categories') },
+      { n: projects2026.totalStars, label: t('overview.stats.stars') },
+      { n: projects2026.languagesCount, label: t('overview.stats.languages') },
+    ]} />
+    <p class="mt-4 font-sign text-sm text-muted">{t('overview.statsNote', { date: date(projects2026.snapshotDate) })}</p>
+
+    <div class="cat-controls mt-10">
+      <nav class="cat-jumps" aria-label={t('filter.jumpLabel')}>
+        {projects2026.categories.map((cat) => (
+          <a href={`#cat-${cat.id}`} class="cat-chip" data-hue={cat.hue}>
+            <span class="dot" aria-hidden="true"></span>
+            <span>{t(`categories.${cat.id}.title`)}</span>
+            <span class="cat-count">{number(cat.repos.length)}</span>
+          </a>
+        ))}
+      </nav>
+      <div class="cat-search">
+        <label for="project-filter" class="sr-only">{t('filter.label')}</label>
+        <input
+          id="project-filter"
+          type="search"
+          class="filter-input"
+          placeholder={t('filter.placeholder')}
+          autocomplete="off"
+          data-filter-input
+        />
+        <p class="font-sign text-sm text-muted" data-filter-status data-all={t('filter.showingAll', { n: number(projects2026.totalRepos) })} data-match={t('filter.showingMatch')} data-empty={t('filter.empty')}>
+          {t('filter.showingAll', { n: number(projects2026.totalRepos) })}
+        </p>
+      </div>
+    </div>
+  </Section>
+
+  {projects2026.categories.map((cat, idx) => (
+    <section id={`cat-${cat.id}`} class:list={['band scroll-mt-16', idx % 2 === 0 && 'bg-tint']} data-hue={cat.hue} data-cat-section>
+      <div class="wrap">
+        <div class="cat-head">
+          <div>
+            <div class="kicker"><span class="dot" aria-hidden="true"></span>{t('categoryCount', { n: number(cat.repos.length) })}</div>
+            <h2 class="text-3xl mt-2">{t(`categories.${cat.id}.title`)}</h2>
+            <p class="lede mt-3">{t(`categories.${cat.id}.lede`)}</p>
+          </div>
+          {cat.page && (
+            <a href={href(cat.page)} class="btn btn-ghost shrink-0">{t(`categories.${cat.id}.more`)}</a>
+          )}
+        </div>
+
+        <ul class="proj-grid mt-10">
+          {cat.repos.map((r) => (
+            <li data-proj-card data-search={`${r.name} ${r.lang} ${r.fork ? 'fork' : ''} ${t(`repos.${r.name}`)}`.toLowerCase()}>
+              <a href={githubRepoUrl(r.name)} class="cell proj-card">
+                <span class="proj-top">
+                  <span class="proj-name">{r.name}</span>
+                  <span class="proj-stars" aria-label={t('starsLabel', { n: number(r.stars) })}>
+                    <span class="dot" aria-hidden="true"></span>{number(r.stars)}
+                  </span>
+                </span>
+                <span class="proj-desc">{t(`repos.${r.name}`)}</span>
+                <span class="proj-meta">
+                  <span>{r.lang}</span>
+                  {r.fork && <span class="proj-tag">{t('forkTag')}</span>}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  ))}
+
+  <section class="wrap">
+    <Callout title={t('scope.title')} hue="mauve">
+      <p>{t('scope.text')}</p>
+    </Callout>
+  </section>
+
+  <NextPages title={t('next.title')} items={next} />
+  <CtaBand />
+</Base>
+
+<script>
+  const input = document.querySelector<HTMLInputElement>('[data-filter-input]');
+  const status = document.querySelector<HTMLElement>('[data-filter-status]');
+  const sections = [...document.querySelectorAll<HTMLElement>('[data-cat-section]')];
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-proj-card]')];
+
+  if (input && status) {
+    const update = () => {
+      const q = input.value.trim().toLowerCase();
+      const terms = q ? q.split(/\s+/) : [];
+      let shown = 0;
+      for (const card of cards) {
+        const hay = card.dataset.search || '';
+        const ok = terms.every((term) => hay.includes(term));
+        card.hidden = !ok;
+        if (ok) shown++;
+      }
+      for (const sec of sections) {
+        const hasVisible = sec.querySelector('[data-proj-card]:not([hidden])') !== null;
+        sec.hidden = !hasVisible;
+      }
+      if (!q) status.textContent = status.dataset.all || '';
+      else if (shown === 0) status.textContent = status.dataset.empty || '';
+      else status.textContent = (status.dataset.match || '{n}').replace('{n}', String(shown));
+    };
+    input.addEventListener('input', update);
+  }
+</script>
+
+<style>
+  .cat-controls { display: grid; gap: 1.5rem; }
+  .cat-jumps { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+  .cat-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-block-size: 2.5rem;
+    padding: 0.4rem 0.85rem;
+    border: 1px solid var(--line);
+    border-radius: 0.2rem;
+    background: var(--surface);
+    font-family: var(--font-sign);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--text);
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .cat-chip:hover { border-color: var(--hue-vivid); background: var(--hue-soft); }
+  .cat-count { color: var(--muted); font-weight: 400; }
+  .cat-search { display: flex; flex-wrap: wrap; gap: 0.9rem 1.25rem; align-items: center; }
+  .filter-input {
+    inline-size: min(24rem, 100%);
+    min-block-size: 2.75rem;
+    padding: 0.5rem 0.9rem;
+    border: 1.5px solid var(--line);
+    border-radius: 0.2rem;
+    background: var(--surface);
+    color: var(--text);
+    font-family: var(--font-sign);
+    font-size: 1rem;
+  }
+  .filter-input:focus-visible { outline: 2px solid var(--v-brass); outline-offset: 2px; border-color: var(--v-brass); }
+  .cat-head { display: flex; flex-wrap: wrap; gap: 1.25rem 2rem; justify-content: space-between; align-items: flex-end; }
+  .proj-grid { display: grid; gap: 1rem; }
+  @media (min-width: 44rem) { .proj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 68rem) { .proj-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .proj-grid > li { display: flex; }
+  .proj-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    inline-size: 100%;
+    padding: 1.1rem 1.2rem;
+    text-decoration: none;
+  }
+  .proj-top { display: flex; gap: 0.75rem; justify-content: space-between; align-items: baseline; }
+  .proj-name { font-family: var(--font-mono); font-size: 0.96rem; font-weight: 700; color: var(--text); overflow-wrap: anywhere; }
+  .proj-stars { display: inline-flex; align-items: center; gap: 0.4rem; flex: none; font-family: var(--font-sign); font-size: var(--text-sm); font-weight: 600; color: var(--muted); }
+  .proj-stars .dot { inline-size: 0.42rem; block-size: 0.42rem; }
+  .proj-desc { color: var(--muted); font-size: 0.95rem; line-height: 1.48; }
+  .proj-meta { margin-block-start: auto; padding-block-start: 0.35rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-family: var(--font-sign); font-size: var(--text-sm); color: var(--hue); }
+  .proj-tag { padding: 0.05rem 0.45rem; border: 1px solid var(--hue-vivid); border-radius: 0.15rem; font-size: 0.78rem; color: var(--hue); }
+</style>

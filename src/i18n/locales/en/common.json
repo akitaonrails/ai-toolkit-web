@@ -38,6 +38,10 @@
       "label": "Frank projects",
       "note": "Experiments that scratch my own itches"
     },
+    "projects": {
+      "label": "2026 projects",
+      "note": "All 89 public GitHub repos I built in 2026"
+    },
     "writing": {
       "label": "Blog & benchmark",
       "note": "The blog and the LLM benchmark"
@@ -106,6 +110,7 @@
     "usagebar": "ai-usagebar",
     "ghpending": "ghpending",
     "tclock": "tclock",
+    "projects": "2026 catalog",
     "writing": "Writing",
     "newsletter": "Newsletter",
     "podcasts": "Podcasts",

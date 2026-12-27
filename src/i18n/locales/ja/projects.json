@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "title": "2026年のGitHub公開プロジェクト89選",
+    "description": "2026年にgithub.com/akitaonrailsで公開した全89件のリポジトリと保守フォークを8分野に整理し、各プロジェクトを一言で紹介する一覧です。"
+  },
+  "hero": {
+    "title": "2026年にGitHubで公開したものすべて。",
+    "lede": "2026年にgithub.com/akitaonrailsで作った公開プロジェクトと保守フォークを分野ごとに整理し、それぞれ一言の説明を添えたディレクトリです。",
+    "primary": "カタログを見る",
+    "secondary": "GitHubの全リポジトリ"
+  },
+  "overview": {
+    "title": "エージェントと作り続けた一年",
+    "lede": "日々の開発ツールや自宅サーバ向けアプリから、レースゲームランチャー、レトロ計算機博物館、語学リーダー、ベンチマークまで。",
+    "stats": {
+      "repos": "2026年の公開プロジェクト（独自{originals}件・保守フォーク{forks}件）",
+      "categories": "一年分を整理したカテゴリ",
+      "stars": "対象リポジトリの合計スター数",
+      "languages": "主なプログラミング言語"
+    },
+    "statsNote": "{date}にGitHub公開APIから取得。非公開リポジトリと未変更のミラーフォークは除いています。"
+  },
+  "filter": {
+    "jumpLabel": "カテゴリへ移動",
+    "label": "プロジェクトを絞り込む",
+    "placeholder": "名前・言語・キーワードで絞り込み...",
+    "showingAll": "全{n}件を表示中",
+    "showingMatch": "{n}件が一致",
+    "empty": "一致するプロジェクトはありません"
+  },
+  "categoryCount": "{n}件",
+  "starsLabel": "GitHubスター{n}件",
+  "forkTag": "フォーク",
+  "categories": {
+    "agents": {
+      "title": "AIエージェント・メモリ・日常ツール",
+      "lede": "毎日使うサンドボックス、長期メモリ、クォータ監視、端末ダッシュボード、ローカルAI実行環境。",
+      "more": "ワークフローを見る"
+    },
+    "frank": {
+      "title": "Frankアプリとセルフホストツール",
+      "lede": "メモ帳から漫画リーダーやカラオケまで、自分のかゆい所に手を届かせるために作った小さなアプリとCLI。",
+      "more": "Frankパビリオンへ"
+    },
+    "gaming": {
+      "title": "ゲーム・ランチャー・逆コンパイル",
+      "lede": "Ansibleのゲーム環境、13本の公開レース・アーケードランチャー、SDK、移植実験、エミュレータ修正。",
+      "more": "ゲームパビリオンへ"
+    },
+    "retro": {
+      "title": "レトロコンピューティングとエミュレータ",
+      "lede": "8ビット機・クラシックPC・往年のMacのブラウザ博物館と、自動化した86Boxフォーク。",
+      "more": "レトロ計算機を見る"
+    },
+    "education": {
+      "title": "教育と語学学習",
+      "lede": "学習ペースの音声付き児童書リーダーと、親子でコンピュータの仕組みを学ぶワークショップ。",
+      "more": "教育ページを見る"
+    },
+    "benchmarks": {
+      "title": "ベンチマーク・研究・アプリ解析",
+      "lede": "LLMのコーディングおよび非コーディング評価、小型モデル学習実験、人気モバイルアプリのプライバシー解析。",
+      "more": "ブログとベンチマークへ"
+    },
+    "desktop": {
+      "title": "Linuxデスクトップ・言語・ライブラリ",
+      "lede": "Omarchyの実験、Linux上でのmacOSアプリ実行、実験的言語、TUIライブラリ、パッケージタップ。",
+      "more": "作業環境を見る"
+    },
+    "sites": {
+      "title": "書籍・講演スライド・Webサイト",
+      "lede": "無料書籍のソース、基調講演スライド、各国の統計ダッシュボード、各プロジェクトの公式サイト。",
+      "more": "無料書籍を読む"
+    }
+  },
+  "repos": {
+    "ai-memory": "コーディングエージェント向けの長期Wikiメモリと引き継ぎ基盤。",
+    "ai-jail": "AIエージェントを安全な境界内で動かす軽量OSサンドボックス。",
+    "ai-usagebar": "38のAIプロバイダの残量とリセット時刻を追うバー・TUI・トレイアプリ。",
+    "my-skills": "PR監査・Issue整理・リリースを回す個人用エージェントスキル集。",
+    "FrankClaw": "OpenClawをRustへ移植中のプロジェクト。",
+    "clock-tui": "NERVテーマとコマンドウィジェットを備えた保守版端末時計。",
+    "ghpending": "追跡リポジトリの未解決PR・Issue・警告を一覧するRust製CLI。",
+    "distrobox-llm": "ホストからCUDAとローカルLLM環境を分離するDistrobox設定。",
+    "google-calendar-tui": "GNOMEアカウント連携でGoogleカレンダー予定を表示するTUI。",
+    "aitrepreneur-docker": "AitrepreneurのローカルAIレシピをDocker化した自動化集。",
+    "frank-media-generation": "ローカル画像生成モデル向けのセルフホストRust Web UI。",
+    "ComfyUI-Easy-Install": "Arch Linux向け導入スクリプトを加えたComfyUIインストーラのフォーク。",
+    "FrankMD": "セルフホスト型のRails製Markdownエディタとノート整理アプリ。",
+    "frank_investigator": "記事の偏りや主張を検証する実験的なニュース監査アプリ。",
+    "FrankSherlock": "AI分類で写真やファイルを内容の説明文から検索するローカル検索。",
+    "FrankYomik": "原画の上に直接訳文を重ねる自動漫画・マンファ翻訳ツール。",
+    "frank_fbi": "詐欺・フィッシングメールを検査し分析するスキャナ。",
+    "FrankMega": "自宅サーバ向けダウンロード管理サービス（Rust書き直し版）。",
+    "frank_karaoke": "YouTube動画を採点付きカラオケにするFlutterアプリ。",
+    "easy-ffmpeg": "よく使うffmpeg操作を簡潔に書けるCrystal製CLIラッパー。",
+    "github-visualize": "GitHubリポジトリをアニメーション表示するWebインターフェース。",
+    "tvclipboard": "スマホから離れたPCのクリップボードへ送るローカルGoサービス。",
+    "frank_scanlation": "翻訳漫画をPCで読むクロスプラットフォームTauriアプリ。",
+    "frank_mangaplus": "Manga PlusをLinux・macOS・Windowsで読めるデスクトップアプリ。",
+    "easy-subtitle": "字幕処理ツールSubservientのCrystal移植版。",
+    "frank_type": "MonkeyTypeに着想を得たRails製セルフホストタイピング練習アプリ。",
+    "frank_go": "Sabaki由来の初心者向け囲碁練習アプリ。",
+    "FrankMDFast": "FrankMDを高速に再実装したRust版。",
+    "frank_lyrics": "歌詞付きYouTube動画のフレーズ反復を助けるChrome拡張。",
+    "frank_geary": "自動補完とすっきりしたサイドバーを加えたGearyメールのフォーク。",
+    "distrobox-gaming": "Steam・Wine・エミュレータを隔離管理する冪等なAnsible環境。",
+    "rea-launcher-sdk": "レトロゲームランチャーを作るRust SDKとエージェント手順書。",
+    "rea-teknoparrot-initial-d-series": "頭文字Dアーケード11作をオープンローダーでまとめるハブ。",
+    "rea-outrun-2006": "OutRun 2006向けの4K対応・修正込みモダンランチャー。",
+    "omarchy-games-menu": "Omarchy向けのQuickShellとRust製フルスクリーンゲームランチャー。",
+    "nes-to-sms": "NESのROMをセガ・マスターシステムへ直接変換する実験。",
+    "rea-colin-mcrae": "Colin McRae Rally（1998）の4Kワイド画面・HD素材ランチャー。",
+    "rea-sega-rally-revo": "Sega Rally Revoの微細カクつきを修正するランチャー。",
+    "rea-colin-mcrae-3": "Colin McRae Rally 3向けのワイド画面・DRM解除ランチャー。",
+    "rea-teknoparrot-wangan-series": "湾岸ミッドナイト系アーケード向けオープンローダーハブ。",
+    "rea-colin-mcrae-4": "dgVoodooで16:9対応させるColin McRae Rally 04ランチャー。",
+    "rea-teknoparrot-sega-series": "セガの名作レースアーケード7作をまとめるオープンハブ。",
+    "shadPS4": "DriveClubの31段階リードバック調査を記録したPS4エミュレータフォーク。",
+    "playmate-fun-to-drive": "80年代の玩具ハンドルに着想を得たRust・Bevy製ブラウザレースゲーム。",
+    "rea-screamer-trilogy": "Screamer三部作を3dfx Glideとワイド画面で動かすランチャー。",
+    "rea-colin-mcrae-2005": "GOG直接導入とDXVK対応を備えたColin McRae Rally 2005ランチャー。",
+    "bros35-ai": "AIプレイヤーを加えたSuper Mario Bros. 35 PC再コンパイルのフォーク。",
+    "rea-colin-mcrae-recomp": "Colin McRae RallyのRust静的再コンパイル実験。",
+    "rea-dirt": "多スレッドクラッシュ修正と4K対応のColin McRae: DiRTランチャー。",
+    "rea-rad-mobile": "真ワイド画面・270度ハンドル・FFB対応のRad Mobileランチャー。",
+    "rea-godot-streets-of-rage-2": "メガドライブ版ベア・ナックルIIのGodot 4移植実験。",
+    "rea-research": "1:1ゲーム再コンパイルの事後分析・設計図・エージェントスキル集。",
+    "rea-dirt-rally": "Linux起動クラッシュ修正と旧ライブラリ同梱のDiRT Rallyランチャー。",
+    "GT-Enhanced": "初代グランツーリスモ静的再コンパイルへのUIとLinux改善。",
+    "infinite-pc": "1981年から2000年のIBM互換PC27種をブラウザで起動。",
+    "86Box-Enhanced": "67種の時代別PCプリセットと26本の無人OSレシピを加えた86Boxフォーク。",
+    "infinite-mac": "自宅NAS運用向けに11の歴史的OSを追加したInfinite Macフォーク。",
+    "infinite-8bit": "1977年から1992年の8ビットマイコン20機種をWebAssemblyで起動。",
+    "frank-computer-workshop": "8歳から11歳の親子向けGlowbox作業台と21本の対話ラボ。",
+    "frank-korean": "65編の挿絵入り韓国民話と音声で学ぶ二言語ハングル読書室。",
+    "frank-japanese": "53編の挿絵入り物語とふりがな・音声で学ぶ二言語日本語読書室。",
+    "frank-mandarin": "34編の挿絵入り読み物とピンイン・音声で学ぶ二言語中国語読書室。",
+    "llm-coding-benchmark": "OpenCodeで公開モデルと商用モデルを比較する自動ベンチマーク。",
+    "tiktok_analysis": "逆コンパイルしたTikTok APKのプライバシー・通信挙動をClaudeで解析。",
+    "microgpt": "極小GPTモデルの学習手順を学ぶための教育用リポジトリ。",
+    "govbr_analysis": "逆コンパイルしたGov.br Android APKのソースコード監査。",
+    "llm-opensource-benchmark": "一般向けハードウェアでローカルOSSモデルを測るベンチマーク。",
+    "jev-docs-benchmarks": "Jev系ツールのドキュメント調査とベンチマーク。",
+    "instagram-analysis": "Instagram APKの追跡挙動をREAで逆コンパイル解析。",
+    "autohaus-reverse-engineer": "旧式AutoHausホームオートメーションAndroidアプリのリバース解析。",
+    "vibe-coding-benchmarks": "言語の違いがLLM精度に影響するかを7言語で検証したベンチマーク。",
+    "llm-non-coding-benchmark": "会計・法務タスクでLLMを測る実験的ベンチマーク。",
+    "clash_of_kings_analysis": "逆コンパイルしたClash of Kings Android APKのコード解析。",
+    "pact-lang": "人間への読みやすさを度外視したAI専用設計の実験言語。",
+    "NW-Omarchy": "OmarchyをBSPWMでX11とXLibreへ移植する実験。",
+    "WSM-Linux": "macOSアプリをLinuxデスクトップ上で統合実行するフォーク。",
+    "ratatui-bubbletea": "CharmのBubbleTeaの質感をRustのRatatuiへ移植したライブラリ。",
+    "omarchy-cheatsheets": "tmuxやNeovimなど開発ツール向けのOmarchy風チートシート。",
+    "pact-web": "Pact Lang向けに試作したWebフレームワーク。",
+    "homebrew-tap": "macOS・Linux向けに自作Rust CLIを配布するHomebrewタップ。",
+    "pact-runtime": "Pact Lang向けのランタイムサポートライブラリ。",
+    "bend-tests": "並列言語Bendの小さな実験メモ集。",
+    "scoop-bucket": "Windows向けにai-usagebarを配布するScoopバケット。",
+    "ai-book-2026": "無料書籍『Competent Enough』の原稿ソースとビルドパイプライン。",
+    "worldreports": "各国の公式経済・人口統計を読みやすいスライドにまとめたサイト集。",
+    "ai-toolkit-web": "このサイト『Akita's AI Lair』（Astro製・6言語対応）。",
+    "tropicalruby-2026": "Tropical Ruby 2026の基調講演スライド。",
+    "ai-memory-web": "ai-memoryの公式ドキュメント兼紹介サイト（aimemory.sh）。",
+    "ai-jail-web": "ai-jailの公式紹介サイト（aijail.io）。"
+  },
+  "scope": {
+    "title": "掲載の対象について",
+    "text": "このページには2026年にgithub.com/akitaonrailsで作成した公開リポジトリと、自分でコミットを重ねた保守フォークのみを載せています。非公開リポジトリやPull Request用の未変更フォークは除いています。"
+  },
+  "next": [
+    {
+      "title": "ワークフロー",
+      "text": "数十のリポジトリで毎日エージェントを回す手順。"
+    },
+    {
+      "title": "レトロコンピューティング",
+      "text": "Infinite 8-Bit、Infinite PC、Infinite Mac、86Box-Enhanced。"
+    },
+    {
+      "title": "教育",
+      "text": "二言語対応の語学読書室とComputer Workshop。"
+    }
+  ]
+}

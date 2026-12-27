@@ -29,6 +29,7 @@ Each page is a pavilion: its color (`hue` in `nav`), the pattern its hero wears 
 | Broadcast Tower | `/podcasts/` | jade | waves | a needle tower sending radio rings |
 | The Workshop | `/workflow/` | amethyst | gears | robots on an assembly line, a foreman at the console |
 | Inventor's laboratory | `/frank/` | amethyst | blueprint | bell jars, a Tesla coil |
+| Catalog Hall | `/projects/` | mauve | shelves | curved mauve archive shelves, brass index cabinets and glass display domes |
 | Hall of Machines: gauges | `/ai-usagebar/` | cerulean | radio | a wall of brass pressure gauges |
 | Hall of Machines: post office | `/ghpending/` | jade | fans | pneumatic tubes and cubbyholes |
 | Hall of Machines: clock tower | `/clock-tui/` | pennant | chevrons | a deco clock tower with segment digits |

@@ -26,6 +26,7 @@ export const nav: NavLink[] = [
   { id: 'ghpending', href: '/ghpending/', hue: 'jade' },
   { id: 'tclock', href: '/clock-tui/', hue: 'pennant' },
   { id: 'frank', href: '/frank/', hue: 'amethyst' },
+  { id: 'projects', href: '/projects/', hue: 'mauve' },
   { id: 'book', href: '/book/', hue: 'jade' },
   { id: 'agi', href: '/agi/', hue: 'pennant' },
   { id: 'limits', href: '/limits/', hue: 'cerulean' },
@@ -55,6 +56,7 @@ export const pavilions: Record<string, { motif: Motif; poster: string }> = {
   ghpending: { motif: 'fans', poster: 'poster-ghpending' },
   tclock: { motif: 'chevrons', poster: 'poster-tclock' },
   frank: { motif: 'blueprint', poster: 'poster-frank' },
+  projects: { motif: 'shelves', poster: 'poster-projects' },
   newsletter: { motif: 'radio', poster: 'poster-newsletter' },
   podcasts: { motif: 'waves', poster: 'poster-podcasts' },
   games: { motif: 'checker', poster: 'poster-games' },
@@ -65,7 +67,7 @@ export const pavilions: Record<string, { motif: Motif; poster: string }> = {
 // Pages outside the top bar: listed in the footer and llms.txt, linked from related pages.
 export const extras: NavLink[] = [];
 /** In the top bar these pages sit under one "Tools" menu, placed where the first of them appears in `nav`. */
-export const toolIds = ['usagebar', 'ghpending', 'tclock', 'frank'];
+export const toolIds = ['usagebar', 'ghpending', 'tclock', 'frank', 'projects'];
 /** Dropdown groups in the top bar (and headings in the drawer). Each sits where its first page appears in `nav`;
     `label` is the catalog key of the button. Tools also lists the external sites after its own pages. */
 export const navGroups: { id: string; label: string; ids: string[]; external?: boolean }[] = [

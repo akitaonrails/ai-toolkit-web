@@ -1,0 +1,591 @@
+{
+  "snapshotDate": "2026-12-26",
+  "totalRepos": 89,
+  "totalStars": 25447,
+  "originals": 81,
+  "forks": 8,
+  "categories": [
+    {
+      "id": "agents",
+      "repos": [
+        {
+          "name": "ai-memory",
+          "stars": 17348,
+          "lang": "Rust",
+          "created": "2026-05-21"
+        },
+        {
+          "name": "ai-jail",
+          "stars": 1605,
+          "lang": "Rust",
+          "created": "2026-03-01"
+        },
+        {
+          "name": "ai-usagebar",
+          "stars": 856,
+          "lang": "Rust",
+          "created": "2026-05-24"
+        },
+        {
+          "name": "my-skills",
+          "stars": 385,
+          "lang": "Python",
+          "created": "2026-07-10"
+        },
+        {
+          "name": "FrankClaw",
+          "stars": 133,
+          "lang": "Rust",
+          "created": "2026-03-10"
+        },
+        {
+          "name": "clock-tui",
+          "stars": 89,
+          "lang": "Rust",
+          "fork": true,
+          "created": "2026-06-07"
+        },
+        {
+          "name": "ghpending",
+          "stars": 60,
+          "lang": "Rust",
+          "created": "2026-05-23"
+        },
+        {
+          "name": "distrobox-llm",
+          "stars": 30,
+          "lang": "Shell",
+          "created": "2026-04-23"
+        },
+        {
+          "name": "google-calendar-tui",
+          "stars": 27,
+          "lang": "Rust",
+          "created": "2026-06-07"
+        },
+        {
+          "name": "aitrepreneur-docker",
+          "stars": 23,
+          "lang": "Shell",
+          "created": "2026-07-08"
+        },
+        {
+          "name": "frank-media-generation",
+          "stars": 12,
+          "lang": "Rust",
+          "created": "2026-12-09"
+        },
+        {
+          "name": "ComfyUI-Easy-Install",
+          "stars": 9,
+          "lang": "Shell",
+          "fork": true,
+          "created": "2026-01-21"
+        }
+      ]
+    },
+    {
+      "id": "frank",
+      "repos": [
+        {
+          "name": "FrankMD",
+          "stars": 601,
+          "lang": "JavaScript",
+          "created": "2026-01-30"
+        },
+        {
+          "name": "frank_investigator",
+          "stars": 327,
+          "lang": "Ruby",
+          "created": "2026-03-25"
+        },
+        {
+          "name": "FrankSherlock",
+          "stars": 317,
+          "lang": "Rust",
+          "created": "2026-02-23"
+        },
+        {
+          "name": "FrankYomik",
+          "stars": 220,
+          "lang": "Python",
+          "created": "2026-02-26"
+        },
+        {
+          "name": "frank_fbi",
+          "stars": 124,
+          "lang": "Ruby",
+          "created": "2026-03-08"
+        },
+        {
+          "name": "FrankMega",
+          "stars": 95,
+          "lang": "Rust",
+          "created": "2026-02-21"
+        },
+        {
+          "name": "frank_karaoke",
+          "stars": 94,
+          "lang": "Dart",
+          "created": "2026-04-05"
+        },
+        {
+          "name": "easy-ffmpeg",
+          "stars": 82,
+          "lang": "Crystal",
+          "created": "2026-03-08"
+        },
+        {
+          "name": "github-visualize",
+          "stars": 75,
+          "lang": "Ruby",
+          "created": "2026-07-09"
+        },
+        {
+          "name": "tvclipboard",
+          "stars": 68,
+          "lang": "Go",
+          "created": "2026-01-27"
+        },
+        {
+          "name": "frank_scanlation",
+          "stars": 65,
+          "lang": "JavaScript",
+          "created": "2026-07-09"
+        },
+        {
+          "name": "frank_mangaplus",
+          "stars": 52,
+          "lang": "Rust",
+          "created": "2026-05-29"
+        },
+        {
+          "name": "easy-subtitle",
+          "stars": 38,
+          "lang": "Crystal",
+          "created": "2026-03-08"
+        },
+        {
+          "name": "frank_go",
+          "stars": 29,
+          "lang": "JavaScript",
+          "created": "2026-07-03"
+        },
+        {
+          "name": "frank_type",
+          "stars": 29,
+          "lang": "JavaScript",
+          "created": "2026-06-14"
+        },
+        {
+          "name": "FrankMDFast",
+          "stars": 17,
+          "lang": "Rust",
+          "created": "2026-11-04"
+        },
+        {
+          "name": "frank_lyrics",
+          "stars": 14,
+          "lang": "JavaScript",
+          "created": "2026-07-10"
+        },
+        {
+          "name": "frank_geary",
+          "stars": 10,
+          "lang": "Vala",
+          "created": "2026-07-12"
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "repos": [
+        {
+          "name": "distrobox-gaming",
+          "stars": 516,
+          "lang": "Shell",
+          "created": "2026-04-11"
+        },
+        {
+          "name": "rea-launcher-sdk",
+          "stars": 67,
+          "lang": "Rust",
+          "created": "2026-11-02"
+        },
+        {
+          "name": "rea-teknoparrot-initial-d-series",
+          "stars": 63,
+          "lang": "Rust",
+          "created": "2026-11-14"
+        },
+        {
+          "name": "rea-outrun-2006",
+          "stars": 52,
+          "lang": "Rust",
+          "created": "2026-11-02"
+        },
+        {
+          "name": "omarchy-games-menu",
+          "stars": 40,
+          "lang": "Rust",
+          "created": "2026-09-15"
+        },
+        {
+          "name": "nes-to-sms",
+          "stars": 39,
+          "lang": "Rust",
+          "created": "2026-09-05"
+        },
+        {
+          "name": "rea-colin-mcrae",
+          "stars": 35,
+          "lang": "Rust",
+          "created": "2026-10-29"
+        },
+        {
+          "name": "rea-sega-rally-revo",
+          "stars": 26,
+          "lang": "Rust",
+          "created": "2026-11-02"
+        },
+        {
+          "name": "rea-colin-mcrae-3",
+          "stars": 25,
+          "lang": "Rust",
+          "created": "2026-11-01"
+        },
+        {
+          "name": "rea-teknoparrot-wangan-series",
+          "stars": 20,
+          "lang": "Rust",
+          "created": "2026-11-13"
+        },
+        {
+          "name": "rea-colin-mcrae-4",
+          "stars": 19,
+          "lang": "Rust",
+          "created": "2026-11-01"
+        },
+        {
+          "name": "rea-teknoparrot-sega-series",
+          "stars": 19,
+          "lang": "Rust",
+          "created": "2026-11-14"
+        },
+        {
+          "name": "shadPS4",
+          "stars": 18,
+          "lang": "C++",
+          "fork": true,
+          "created": "2026-04-20"
+        },
+        {
+          "name": "playmate-fun-to-drive",
+          "stars": 16,
+          "lang": "Rust",
+          "created": "2026-10-17"
+        },
+        {
+          "name": "rea-screamer-trilogy",
+          "stars": 16,
+          "lang": "Rust",
+          "created": "2026-11-01"
+        },
+        {
+          "name": "bros35-ai",
+          "stars": 14,
+          "lang": "C",
+          "fork": true,
+          "created": "2026-11-30"
+        },
+        {
+          "name": "rea-colin-mcrae-2005",
+          "stars": 14,
+          "lang": "Rust",
+          "created": "2026-11-02"
+        },
+        {
+          "name": "rea-colin-mcrae-recomp",
+          "stars": 12,
+          "lang": "Rust",
+          "created": "2026-10-30"
+        },
+        {
+          "name": "rea-dirt",
+          "stars": 10,
+          "lang": "Shell",
+          "created": "2026-11-01"
+        },
+        {
+          "name": "rea-godot-streets-of-rage-2",
+          "stars": 6,
+          "lang": "GDScript",
+          "created": "2026-12-01"
+        },
+        {
+          "name": "rea-rad-mobile",
+          "stars": 6,
+          "lang": "Rust",
+          "created": "2026-11-10"
+        },
+        {
+          "name": "rea-dirt-rally",
+          "stars": 5,
+          "lang": "Rust",
+          "created": "2026-11-02"
+        },
+        {
+          "name": "rea-research",
+          "stars": 5,
+          "lang": "Python",
+          "created": "2026-12-08"
+        },
+        {
+          "name": "GT-Enhanced",
+          "stars": 2,
+          "lang": "C++",
+          "fork": true,
+          "created": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "retro",
+      "repos": [
+        {
+          "name": "infinite-pc",
+          "stars": 19,
+          "lang": "JavaScript",
+          "created": "2026-12-24"
+        },
+        {
+          "name": "86Box-Enhanced",
+          "stars": 10,
+          "lang": "C",
+          "fork": true,
+          "created": "2026-12-23"
+        },
+        {
+          "name": "infinite-mac",
+          "stars": 4,
+          "lang": "TypeScript",
+          "fork": true,
+          "created": "2026-12-23"
+        },
+        {
+          "name": "infinite-8bit",
+          "stars": 2,
+          "lang": "JavaScript",
+          "created": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "repos": [
+        {
+          "name": "frank-computer-workshop",
+          "stars": 29,
+          "lang": "JavaScript",
+          "created": "2026-12-12"
+        },
+        {
+          "name": "frank-korean",
+          "stars": 16,
+          "lang": "JavaScript",
+          "created": "2026-12-12"
+        },
+        {
+          "name": "frank-japanese",
+          "stars": 9,
+          "lang": "JavaScript",
+          "created": "2026-12-12"
+        },
+        {
+          "name": "frank-mandarin",
+          "stars": 3,
+          "lang": "CSS",
+          "created": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "benchmarks",
+      "repos": [
+        {
+          "name": "llm-coding-benchmark",
+          "stars": 382,
+          "lang": "Python",
+          "created": "2026-04-05"
+        },
+        {
+          "name": "tiktok_analysis",
+          "stars": 85,
+          "lang": "Java",
+          "created": "2026-07-08"
+        },
+        {
+          "name": "microgpt",
+          "stars": 40,
+          "lang": "Python",
+          "created": "2026-10-14"
+        },
+        {
+          "name": "govbr_analysis",
+          "stars": 15,
+          "lang": "Other",
+          "created": "2026-07-08"
+        },
+        {
+          "name": "llm-opensource-benchmark",
+          "stars": 14,
+          "lang": "Python",
+          "created": "2026-10-27"
+        },
+        {
+          "name": "jev-docs-benchmarks",
+          "stars": 13,
+          "lang": "Python",
+          "created": "2026-10-10"
+        },
+        {
+          "name": "instagram-analysis",
+          "stars": 11,
+          "lang": "Java",
+          "created": "2026-11-05"
+        },
+        {
+          "name": "autohaus-reverse-engineer",
+          "stars": 8,
+          "lang": "Python",
+          "created": "2026-02-06"
+        },
+        {
+          "name": "vibe-coding-benchmarks",
+          "stars": 7,
+          "lang": "Python",
+          "created": "2026-10-11"
+        },
+        {
+          "name": "llm-non-coding-benchmark",
+          "stars": 5,
+          "lang": "Python",
+          "created": "2026-10-27"
+        },
+        {
+          "name": "clash_of_kings_analysis",
+          "stars": 3,
+          "lang": "Java",
+          "created": "2026-07-08"
+        }
+      ]
+    },
+    {
+      "id": "desktop",
+      "repos": [
+        {
+          "name": "pact-lang",
+          "stars": 56,
+          "lang": "Rust",
+          "created": "2026-02-09"
+        },
+        {
+          "name": "NW-Omarchy",
+          "stars": 45,
+          "lang": "Shell",
+          "created": "2026-04-29"
+        },
+        {
+          "name": "WSM-Linux",
+          "stars": 39,
+          "lang": "C++",
+          "fork": true,
+          "created": "2026-12-02"
+        },
+        {
+          "name": "ratatui-bubbletea",
+          "stars": 32,
+          "lang": "Rust",
+          "created": "2026-06-08"
+        },
+        {
+          "name": "omarchy-cheatsheets",
+          "stars": 17,
+          "lang": "Rust",
+          "created": "2026-10-12"
+        },
+        {
+          "name": "pact-web",
+          "stars": 9,
+          "lang": "Rust",
+          "created": "2026-02-10"
+        },
+        {
+          "name": "homebrew-tap",
+          "stars": 8,
+          "lang": "Ruby",
+          "created": "2026-03-01"
+        },
+        {
+          "name": "pact-runtime",
+          "stars": 4,
+          "lang": "Rust",
+          "created": "2026-02-10"
+        },
+        {
+          "name": "bend-tests",
+          "stars": 3,
+          "lang": "C",
+          "created": "2026-09-19"
+        },
+        {
+          "name": "scoop-bucket",
+          "stars": 3,
+          "lang": "Other",
+          "created": "2026-09-20"
+        }
+      ]
+    },
+    {
+      "id": "sites",
+      "repos": [
+        {
+          "name": "ai-book-2026",
+          "stars": 442,
+          "lang": "Ruby",
+          "created": "2026-10-13"
+        },
+        {
+          "name": "worldreports",
+          "stars": 107,
+          "lang": "Python",
+          "created": "2026-10-21"
+        },
+        {
+          "name": "ai-toolkit-web",
+          "stars": 72,
+          "lang": "Astro",
+          "created": "2026-09-23"
+        },
+        {
+          "name": "tropicalruby-2026",
+          "stars": 27,
+          "lang": "HTML",
+          "created": "2026-04-02"
+        },
+        {
+          "name": "ai-memory-web",
+          "stars": 19,
+          "lang": "Astro",
+          "created": "2026-09-20"
+        },
+        {
+          "name": "ai-jail-web",
+          "stars": 10,
+          "lang": "Astro",
+          "created": "2026-09-21"
+        }
+      ]
+    }
+  ]
+}

@@ -38,6 +38,10 @@
       "label": "Projetos Frank",
       "note": "Experimentos pras minhas próprias coceiras"
     },
+    "projects": {
+      "label": "Projetos de 2026",
+      "note": "Todos os 89 repos públicos no GitHub em 2026"
+    },
     "writing": {
       "label": "Blog e benchmark",
       "note": "O blog e o benchmark de LLMs"
@@ -106,6 +110,7 @@
     "usagebar": "ai-usagebar",
     "ghpending": "ghpending",
     "tclock": "tclock",
+    "projects": "Catálogo 2026",
     "writing": "Textos",
     "newsletter": "Newsletter",
     "podcasts": "Podcasts",
